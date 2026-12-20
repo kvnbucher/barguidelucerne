@@ -218,7 +218,7 @@ async function init() {
   }
   bind(); buildFilters(); renderList();
   if (location.hash === '#karte') setView('map');
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('service-worker.js').catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('service-worker.js', { updateViaCache: 'none' }).catch(() => {});
 }
 init();
 
