@@ -3,7 +3,7 @@
   "titel": "Luzern Bar-Finder",
   "quelle": "Luzerner Bar-Karten (Video, A1–P4) + Web-Recherche + manuelle Ergänzungen",
   "stand": "2026-12-20",
-  "anzahl": 64,
+  "anzahl": 65,
   "hinweis": "Werte wie Schlägereipotenzial oder Absturzgefahr stammen von den Karten (humoristisch). Felder mit null/«Unbekannt» konnten nicht sicher verifiziert werden.",
   "kategorien": {
    "A": "Alkibeiz",
@@ -3300,6 +3300,53 @@
     "lng": 8.308008,
     "genau": true
    }
+  },
+  {
+   "id": "matrix-bar",
+   "name": "Matrix Bar",
+   "kurzname": "Matrix Bar",
+   "aka": "früher am Bundesplatz",
+   "karte": null,
+   "karteRef": null,
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Drinks",
+   "quartier": "Hirschmatt / Neustadt",
+   "adresse": "Hirschmattstrasse 40, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matrix%20Bar%2C%20Hirschmattstrasse%2040%2C%206003%20Luzern",
+   "website": "https://matrixluzern.ch",
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Mi–Do 17–00:30, Fr–Sa 17–02:30, So 16–22",
+   "reservation": "nein",
+   "tags": [
+    "afterwork",
+    "bier",
+    "cocktails",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "kollegen",
+    "lebendig",
+    "spaet",
+    "spiele"
+   ],
+   "highlights": [
+    "Darts, Beer Pong & Töggelikasten",
+    "Neuer Standort an der Hirschmattstrasse",
+    "Entspannte Stimmung"
+   ],
+   "fazit": "Lockere Spiel-Bar mit Darts, Beer Pong und Töggelikasten – ideal für eine gesellige Runde mit Freunden oder Kollegen.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.barnews.ch/en/bars-lokale/matrix-bar-luzern/14661/"
+   ],
+   "geo": {
+    "lat": 47.047359,
+    "lng": 8.307389,
+    "genau": true
+   },
+   "manuellErgaenzt": true
   },
   {
    "id": "la-bestia",
