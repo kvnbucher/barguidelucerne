@@ -1,5 +1,5 @@
 /* Offline-Cache: immer zuerst Netzwerk (aktuelle Version), Cache nur ohne Empfang. */
-const VERSION = 'gf-v11';
+const VERSION = 'gf-v12';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'data/locations.json', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {

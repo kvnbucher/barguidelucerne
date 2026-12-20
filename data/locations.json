@@ -3,7 +3,7 @@
   "titel": "Luzern Bar-Finder",
   "quelle": "Luzerner Bar-Karten (Video, A1–P4) + Web-Recherche + manuelle Ergänzungen",
   "stand": "2026-12-20",
-  "anzahl": 65,
+  "anzahl": 66,
   "hinweis": "Werte wie Schlägereipotenzial oder Absturzgefahr stammen von den Karten (humoristisch). Felder mit null/«Unbekannt» konnten nicht sicher verifiziert werden.",
   "kategorien": {
    "A": "Alkibeiz",
@@ -3492,6 +3492,48 @@
    "geo": {
     "lat": 47.041866,
     "lng": 8.310901,
+    "genau": true
+   },
+   "manuellErgaenzt": true
+  },
+  {
+   "id": "bar-capitol",
+   "name": "Bar Capitol",
+   "kurzname": "Bar Capitol",
+   "aka": null,
+   "karte": null,
+   "karteRef": null,
+   "status": "offen",
+   "kategorie": "Cocktailbar",
+   "kueche": "Cocktails (Klassiker, Eigenkreationen, Saisonkarte), über 365 Spirituosen, Bier & Wein",
+   "quartier": "Neustadt / Zentralstrasse",
+   "adresse": "Zentralstrasse 45a, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bar%20Capitol%2C%20Zentralstrasse%2045a%2C%206003%20Luzern",
+   "website": "https://barcapitol.ch",
+   "telefon": "+41 41 210 96 36",
+   "preisniveau": 3,
+   "oeffnungszeiten": "So–Mi 16–24, Do–Sa 16–02",
+   "reservation": null,
+   "tags": [
+    "afterwork",
+    "cocktails",
+    "gemuetlich",
+    "spaet"
+   ],
+   "highlights": [
+    "Klassiker, Eigenkreationen und wechselnde Saisonkarte",
+    "Über 365 Spirituosen",
+    "Seit Juni 2023 innen rauchfrei"
+   ],
+   "fazit": "Cocktailbar an der Zentralstrasse mit Klassikern, Eigenkreationen und über 365 Spirituosen – täglich ab 16 Uhr, Do–Sa bis 2 Uhr.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://barcapitol.ch/bar",
+    "https://barcapitol.ch/kontakt"
+   ],
+   "geo": {
+    "lat": 47.045734,
+    "lng": 8.309964,
     "genau": true
    },
    "manuellErgaenzt": true
