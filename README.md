@@ -1,4 +1,4 @@
-# Luzern Gastro-Finder
+# Luzern Bar-Finder
 
 Mobile-first PWA mit Luzerner Bars, Cafés und Clubs (Kartenset A1–P4), ergänzt um **Flora** (ex ROK Klub) und **Bar 59**, angereichert mit Web-Recherche (Stand Dez. 2026).
 

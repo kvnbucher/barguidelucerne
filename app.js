@@ -1,4 +1,4 @@
-/* Luzern Gastro-Finder – Karteikarten, Vanilla JS, kein Backend. */
+/* Luzern Bar-Finder – Karteikarten, Vanilla JS, kein Backend. */
 'use strict';
 
 const $ = (s, el = document) => el.querySelector(s);

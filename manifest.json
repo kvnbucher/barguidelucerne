@@ -1,6 +1,6 @@
 {
-  "name": "Luzern Gastro-Finder",
-  "short_name": "Gastro LU",
+  "name": "Luzern Bar-Finder",
+  "short_name": "Bar-Finder",
   "description": "Bars, Cafés und Clubs in Luzern als Karteikarten und Karte.",
   "lang": "de-CH",
   "start_url": "./",
