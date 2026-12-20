@@ -1,9 +1,9 @@
 {
  "meta": {
   "titel": "Luzern Gastro-Finder",
-  "quelle": "Luzerner Bar-Quartett (Video, 64 Karten A1–P4) + manuelle Ergänzungen",
+  "quelle": "Luzerner Bar-Quartett (Video, 64 Karten A1–P4; Smash, Bruch Bar und Maison Bardot entfernt, da nicht auffindbar) + manuelle Ergänzungen",
   "stand": "2026-12-20",
-  "anzahl": 66,
+  "anzahl": 63,
   "hinweis": "Quartett-Werte stammen von den Karten (humoristisch). Felder mit null/«Unbekannt» konnten nicht sicher verifiziert werden.",
   "kategorien": {
    "A": "Alkibeiz",
@@ -188,47 +188,6 @@
     "lng": 8.310631,
     "genau": true
    }
-  },
-  {
-   "id": "smash",
-   "name": "Smash",
-   "kurzname": "Smash",
-   "quartett": {
-    "code": "A4",
-    "kategorie": "Alkibeiz",
-    "name": "Smash",
-    "eroeffnung": 1985,
-    "letzteRunde": "22:45",
-    "distanzDowntownM": 2700,
-    "preis": 1,
-    "schlaegerei": 1,
-    "absturz": 1,
-    "alsGeschlossenMarkiert": false
-   },
-   "status": "offen",
-   "kategorie": "Beiz/Bar",
-   "kueche": "Unbekannt",
-   "quartier": "Stadtrand (ca. 2,7 km vom Zentrum)",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smash%2C%20Luzern",
-   "website": null,
-   "telefon": null,
-   "preisniveau": 1,
-   "oeffnungszeiten": null,
-   "reservation": null,
-   "tags": [
-    "bier",
-    "guenstig",
-    "ruhig"
-   ],
-   "highlights": [
-    "Laut Karte: früh Schluss (22:45)",
-    "Sehr günstig"
-   ],
-   "fazit": "Konnte online nicht eindeutig zugeordnet werden (evtl. Restaurant einer Sportanlage). Angaben stammen nur von der Quartettkarte.",
-   "verifiziert": "niedrig",
-   "quellen": [],
-   "geo": null
   },
   {
    "id": "alpineum",
@@ -2810,49 +2769,6 @@
    }
   },
   {
-   "id": "bruch-bar",
-   "name": "Bruch Bar",
-   "kurzname": "Bruch Bar",
-   "quartett": {
-    "code": "N1",
-    "kategorie": "Diasporataverne",
-    "name": "Bruch Bar",
-    "eroeffnung": 2008,
-    "letzteRunde": "03:45",
-    "distanzDowntownM": 750,
-    "preis": 1,
-    "schlaegerei": 2,
-    "absturz": 4,
-    "alsGeschlossenMarkiert": false
-   },
-   "status": "offen",
-   "kategorie": "Bar",
-   "kueche": "Unbekannt",
-   "quartier": "Bruchquartier",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bruch%20Bar%2C%20Luzern",
-   "website": null,
-   "telefon": null,
-   "preisniveau": 1,
-   "oeffnungszeiten": null,
-   "reservation": null,
-   "tags": [
-    "bier",
-    "freunde",
-    "guenstig",
-    "party",
-    "spaet",
-    "sport_tv"
-   ],
-   "highlights": [
-    "Sehr günstig laut Karte"
-   ],
-   "fazit": "Günstige Quartierbar im Bruch; online nur wenig verifizierbar.",
-   "verifiziert": "niedrig",
-   "quellen": [],
-   "geo": null
-  },
-  {
    "id": "bei-miguel",
    "name": "Bar bei Miguel",
    "kurzname": "bei Miguel",
@@ -3215,53 +3131,6 @@
     "lng": 8.306013,
     "genau": true
    }
-  },
-  {
-   "id": "maison-bardot",
-   "name": "Maison Bardot",
-   "kurzname": "Maison Bardot",
-   "quartett": {
-    "code": "P1",
-    "kategorie": "Luxusproblem",
-    "name": "Maison Bardot",
-    "eroeffnung": 2022,
-    "letzteRunde": "01:45",
-    "distanzDowntownM": 800,
-    "preis": 5,
-    "schlaegerei": 2,
-    "absturz": 1,
-    "alsGeschlossenMarkiert": false
-   },
-   "status": "offen",
-   "kategorie": "Champagner-/Cocktailbar",
-   "kueche": "Champagner & mehr",
-   "quartier": "Zentrum (ca. 800 m vom Down Town)",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maison%20Bardot%2C%20Luzern",
-   "website": null,
-   "telefon": null,
-   "preisniveau": 4,
-   "oeffnungszeiten": "Di–Do 16–00:30, Fr–Sa 16–02",
-   "reservation": "empfohlen",
-   "tags": [
-    "apero",
-    "champagner",
-    "cocktails",
-    "date",
-    "gehoben",
-    "ruhig",
-    "schick"
-   ],
-   "highlights": [
-    "Champagne & More",
-    "Glamouröses Interieur mit Discokugeln"
-   ],
-   "fazit": "Glamouröse Champagnerbar – teuer, aber friedlich und stilvoll: klassische Date- oder Feierlaune-Adresse.",
-   "verifiziert": "mittel",
-   "quellen": [
-    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/maison-bardot"
-   ],
-   "geo": null
   },
   {
    "id": "l-arbre",
