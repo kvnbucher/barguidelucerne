@@ -3,7 +3,7 @@
   "titel": "Luzern Bar-Finder",
   "quelle": "Luzerner Bar-Karten (Video, A1–P4) + Web-Recherche + manuelle Ergänzungen",
   "stand": "2026-12-20",
-  "anzahl": 63,
+  "anzahl": 64,
   "hinweis": "Werte wie Schlägereipotenzial oder Absturzgefahr stammen von den Karten (humoristisch). Felder mit null/«Unbekannt» konnten nicht sicher verifiziert werden.",
   "kategorien": {
    "A": "Alkibeiz",
@@ -3300,6 +3300,56 @@
     "lng": 8.308008,
     "genau": true
    }
+  },
+  {
+   "id": "la-bestia",
+   "name": "La Bestia – Pizza Pizza",
+   "kurzname": "La Bestia",
+   "aka": null,
+   "karte": null,
+   "karteRef": null,
+   "status": "offen",
+   "kategorie": "Restaurant/Pizzeria",
+   "kueche": "Italienisch, Pizza (auch glutenfrei), italienischer Wein & Bier",
+   "quartier": "Hirschmatt / Frankenstrasse",
+   "adresse": "Frankenstrasse 6a, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La%20Bestia%20%E2%80%93%20Pizza%20Pizza%2C%20Frankenstrasse%206a%2C%206003%20Luzern",
+   "website": "https://www.labestia-luzern.ch",
+   "telefon": "+41 41 220 24 06",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Mo–Do 11:30–23, Fr–Sa 11:30–24, So 11:30–22",
+   "reservation": "empfohlen (abends oft voll)",
+   "tags": [
+    "bier",
+    "date",
+    "essen",
+    "freunde",
+    "gemuetlich",
+    "gruppe",
+    "kollegen",
+    "mittag",
+    "pizza",
+    "terrasse",
+    "vegan",
+    "wein"
+   ],
+   "highlights": [
+    "Gilt als eine der besten Pizzerien Luzerns",
+    "Italienischer Marmor trifft Campingstühle",
+    "Glutenfreie Option, Terrasse"
+   ],
+   "fazit": "Beliebte Pizzeria nahe Bahnhof mit handwerklichen Pizzen aus zwei Öfen – ideal für ein unkompliziertes Essen mit Freunden, Kollegen oder als Date. Abends besser reservieren.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.myswitzerland.com/en-gb/experiences/food-wine/restaurant/la-bestia-pizza-pizza/",
+    "https://www.guidle.com/en/restaurants/lucerne/la-bestia-pizza-pizza_AUrNYcT"
+   ],
+   "geo": {
+    "lat": 47.049229,
+    "lng": 8.30838,
+    "genau": true
+   },
+   "manuellErgaenzt": true
   },
   {
    "id": "flora",
