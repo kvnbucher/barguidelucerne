@@ -1,7 +1,7 @@
 {
   "name": "Luzern Gastro-Finder",
   "short_name": "Gastro LU",
-  "description": "Alle Lokale des Luzerner Bar-Quartetts als durchsuchbare Karteikarten.",
+  "description": "Bars, Cafés und Clubs in Luzern als Karteikarten und Karte.",
   "lang": "de-CH",
   "start_url": "./",
   "scope": "./",

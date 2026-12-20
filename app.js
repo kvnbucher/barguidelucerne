@@ -65,17 +65,17 @@ function renderList() {
     if (state.preis.size && !state.preis.has(String(l.preisniveau))) return false;
     for (const a of state.anlass) if (!l.tags.includes(a)) return false;
     if (words.length) {
-      const hay = norm([l.name, l.kurzname, l.aka, l.quartier, l.adresse, l.kueche, l.kategorie, l.highlights.join(' '), l.fazit, l.tags.join(' '), l.quartett?.kategorie, l.quartett?.code].join(' '));
+      const hay = norm([l.name, l.kurzname, l.aka, l.quartier, l.adresse, l.kueche, l.kategorie, l.highlights.join(' '), l.fazit, l.tags.join(' '), l.karte?.kategorie, l.karte?.code].join(' '));
       if (!words.every((w) => hay.includes(w))) return false;
     }
     return true;
-  }).sort((a, b) => (a.quartett?.code || 'Z').localeCompare(b.quartett?.code || 'Z') || a.name.localeCompare(b.name));
+  }).sort((a, b) => (a.karte?.code || 'Z').localeCompare(b.karte?.code || 'Z') || a.name.localeCompare(b.name));
   const nf = state.art.size + state.preis.size + state.anlass.size + (state.status !== 'offen' ? 1 : 0);
   $('#filter-count').textContent = nf ? `(${nf})` : '';
   $('#list-count').textContent = `${list.length} Lokal${list.length === 1 ? '' : 'e'}`;
   $('#list-results').innerHTML = list.map((l) => `
     <li class="card" tabindex="0" data-id="${esc(l.id)}">
-      <h3><span>${esc(l.name)}</span><span class="code">${esc(l.quartett?.code || 'Neu')}</span></h3>
+      <h3><span>${esc(l.name)}</span><span class="code">${esc(l.karte?.code || 'Neu')}</span></h3>
       <p class="meta">${metaLine(l)}</p>
       <p>${esc(l.fazit)}</p>
       <div class="tagline">${l.status !== 'offen' ? `<span class="tag closed">${l.status === 'umbenannt' ? 'umbenannt' : 'geschlossen'}</span>` : ''}${
@@ -141,7 +141,7 @@ function setView(v) {
 function dots(n, max = 5) { return '●'.repeat(n) + '○'.repeat(max - n); }
 function openDetail(id) {
   const l = DATA.find((x) => x.id === id); if (!l) return;
-  const c = l.quartett;
+  const c = l.karte;
   const ref = l.ersetztDurch ? DATA.find((x) => x.id === l.ersetztDurch) : null;
   const telHref = l.telefon ? 'tel:' + l.telefon.replace(/[^\d+]/g, '') : null;
   $('#detail-body').innerHTML = `
@@ -165,14 +165,14 @@ function openDetail(id) {
       <dt>Passt zu</dt><dd>${l.tags.map((t) => TAG_TEXT[t]).filter(Boolean).map(esc).join(', ')}</dd>
       <dt>Datenlage</dt><dd>${{ hoch: 'gut verifiziert', mittel: 'teilweise verifiziert', niedrig: 'kaum verifizierbar' }[l.verifiziert]}</dd>
     </dl>
-    ${c ? `<div class="qt"><h4>Quartett-Karte ${esc(c.code)} · ${esc(c.kategorie)}</h4>
+    ${c ? `<div class="qt"><h4>Steckbrief · ${esc(c.kategorie)}</h4>
       <div class="bar"><span>Eröffnungsjahr</span><span>${c.eroeffnung}</span></div>
       <div class="bar"><span>Letzte Runde</span><span>${esc(c.letzteRunde)} Uhr</span></div>
       <div class="bar"><span>Down Town Distanz</span><span>${c.distanzDowntownM} m</span></div>
       <div class="bar"><span>Preisklasse</span><span class="dots">${dots(c.preis)}</span></div>
       <div class="bar"><span>Schlägereipotenzial</span><span class="dots">${dots(c.schlaegerei)}</span></div>
       <div class="bar"><span>Absturzgefahr</span><span class="dots">${dots(c.absturz)}</span></div></div>`
-      : l.quartettRef ? `<div class="qt"><h4>Nicht im Quartett</h4><p class="meta">Nachfolger der Karte ${esc(l.quartettRef)}.</p></div>` : `<div class="qt"><h4>Nicht im Quartett</h4><p class="meta">Manuell ergänzt.</p></div>`}
+      : ''}
     ${l.quellen.length ? `<p class="src">Quellen: ${l.quellen.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace('www.', ''))}</a>`).join(', ')}</p>` : ''}`;
   const d = $('#detail');
   if (!d.open) d.showModal();

@@ -1,10 +1,10 @@
 {
  "meta": {
   "titel": "Luzern Gastro-Finder",
-  "quelle": "Luzerner Bar-Quartett (Video, 64 Karten A1–P4; Smash, Bruch Bar und Maison Bardot entfernt, da nicht auffindbar) + manuelle Ergänzungen",
+  "quelle": "Luzerner Bar-Karten (Video, A1–P4) + Web-Recherche + manuelle Ergänzungen",
   "stand": "2026-12-20",
   "anzahl": 63,
-  "hinweis": "Quartett-Werte stammen von den Karten (humoristisch). Felder mit null/«Unbekannt» konnten nicht sicher verifiziert werden.",
+  "hinweis": "Werte wie Schlägereipotenzial oder Absturzgefahr stammen von den Karten (humoristisch). Felder mit null/«Unbekannt» konnten nicht sicher verifiziert werden.",
   "kategorien": {
    "A": "Alkibeiz",
    "B": "Hipstermagnet",
@@ -29,7 +29,7 @@
    "id": "absacker-stubli",
    "name": "Brooklyn Bar – Absacker-Stübli",
    "kurzname": "Absacker Stübli",
-   "quartett": {
+   "karte": {
     "code": "A1",
     "kategorie": "Alkibeiz",
     "name": "Absacker Stübli",
@@ -84,7 +84,7 @@
    "id": "caffe-spettacolo",
    "name": "Caffè Spettacolo (Bahnhof Luzern)",
    "kurzname": "Caffè Spettacolo",
-   "quartett": {
+   "karte": {
     "code": "A2",
     "kategorie": "Alkibeiz",
     "name": "Caffè Spettacolo",
@@ -137,7 +137,7 @@
    "id": "weggismatt",
    "name": "Restaurant Weggismatt (Rotsee Weggismatt)",
    "kurzname": "Weggismatt",
-   "quartett": {
+   "karte": {
     "code": "A3",
     "kategorie": "Alkibeiz",
     "name": "Weggismatt",
@@ -193,7 +193,7 @@
    "id": "alpineum",
    "name": "Alpineum Kaffeehaus°Bistro°Bar",
    "kurzname": "Alpineum",
-   "quartett": {
+   "karte": {
     "code": "B1",
     "kategorie": "Hipstermagnet",
     "name": "Alpineum",
@@ -253,7 +253,7 @@
    "id": "kaffee-kind",
    "name": "Kaffee Kind",
    "kurzname": "Kaffee Kind",
-   "quartett": {
+   "karte": {
     "code": "B2",
     "kategorie": "Hipstermagnet",
     "name": "Kaffee Kind",
@@ -311,7 +311,7 @@
    "id": "hafenbar-zur-metzgerhalle",
    "name": "Hafenbar zur Metzgerhalle",
    "kurzname": "Hafenbar zur Metzgerhalle",
-   "quartett": {
+   "karte": {
     "code": "B3",
     "kategorie": "Hipstermagnet",
     "name": "Hafenbar zur Metzgerhalle",
@@ -369,7 +369,7 @@
    "id": "fritz",
    "name": "Fritz Bar",
    "kurzname": "Fritz",
-   "quartett": {
+   "karte": {
     "code": "B4",
     "kategorie": "Hipstermagnet",
     "name": "Fritz",
@@ -421,7 +421,7 @@
    "id": "anfield",
    "name": "Anfield Pub",
    "kurzname": "Anfield",
-   "quartett": {
+   "karte": {
     "code": "C1",
     "kategorie": "Spielhölle",
     "name": "Anfield",
@@ -474,7 +474,7 @@
    "id": "tresor",
    "name": "Tresor",
    "kurzname": "Tresor",
-   "quartett": {
+   "karte": {
     "code": "C2",
     "kategorie": "Spielhölle",
     "name": "Tresor",
@@ -507,7 +507,7 @@
    "highlights": [
     "Auf der Karte mit † (geschlossen) markiert"
    ],
-   "fazit": "Auf der Quartettkarte als geschlossen markiert – nur noch historischer Eintrag.",
+   "fazit": "Als geschlossen markiert (†) – nur noch historischer Eintrag.",
    "verifiziert": "mittel",
    "quellen": [
     "https://www.local.ch/fr/q/luzern/getraenke"
@@ -518,7 +518,7 @@
    "id": "casino",
    "name": "Grand Casino Luzern",
    "kurzname": "Casino",
-   "quartett": {
+   "karte": {
     "code": "C3",
     "kategorie": "Spielhölle",
     "name": "Casino",
@@ -576,7 +576,7 @@
    "id": "gameorama",
    "name": "Gameorama Luzern",
    "kurzname": "Gameorama",
-   "quartett": {
+   "karte": {
     "code": "C4",
     "kategorie": "Spielhölle",
     "name": "Gameorama",
@@ -635,7 +635,7 @@
    "id": "jodlerwirt",
    "name": "Jodlerwirt – die Schlagerbeiz",
    "kurzname": "Jodlerwirt",
-   "quartett": {
+   "karte": {
     "code": "D1",
     "kategorie": "Bauerntreff",
     "name": "Jodlerwirt",
@@ -692,7 +692,7 @@
    "id": "roadhouse",
    "name": "Roadhouse",
    "kurzname": "Roadhouse",
-   "quartett": {
+   "karte": {
     "code": "D2",
     "kategorie": "Bauerntreff",
     "name": "Roadhouse",
@@ -750,7 +750,7 @@
    "id": "car-bar-max",
    "name": "Restaurant & Car-Bar Max",
    "kurzname": "Car Bar Max",
-   "quartett": {
+   "karte": {
     "code": "D3",
     "kategorie": "Bauerntreff",
     "name": "Car Bar Max",
@@ -803,7 +803,7 @@
    "id": "doorzogli",
    "name": "Café La Suisse «Doorzögli»",
    "kurzname": "Doorzögli",
-   "quartett": {
+   "karte": {
     "code": "D4",
     "kategorie": "Bauerntreff",
     "name": "Doorzögli",
@@ -862,7 +862,7 @@
    "id": "bijou",
    "name": "Bijou",
    "kurzname": "Bijou",
-   "quartett": {
+   "karte": {
     "code": "E1",
     "kategorie": "Etablissement",
     "name": "Bijou",
@@ -893,7 +893,7 @@
    "highlights": [
     "Auf der Karte mit † (geschlossen) markiert"
    ],
-   "fazit": "Auf der Quartettkarte als geschlossen markiert – nur noch historischer Eintrag.",
+   "fazit": "Als geschlossen markiert (†) – nur noch historischer Eintrag.",
    "verifiziert": "niedrig",
    "quellen": [],
    "geo": null
@@ -902,7 +902,7 @@
    "id": "cafe-nizza",
    "name": "Café Nizza",
    "kurzname": "Café Nizza",
-   "quartett": {
+   "karte": {
     "code": "E2",
     "kategorie": "Etablissement",
     "name": "Café Nizza",
@@ -931,10 +931,10 @@
     "spaet"
    ],
    "highlights": [
-    "Nachtbar im «Etablissement»-Quartett",
+    "Nachtbar der Kategorie «Etablissement»",
     "Teure Getränke laut Karte"
    ],
-   "fazit": "Nachtbar nahe Bahnhof. Die Quartett-Kategorie «Etablissement» und Google-Bewertungen deuten auf ein Animierlokal hin – kein Ort für Date, Eltern oder Kollegenrunde.",
+   "fazit": "Nachtbar nahe Bahnhof. Die Kategorie «Etablissement» und Google-Bewertungen deuten auf ein Animierlokal hin – kein Ort für Date, Eltern oder Kollegenrunde.",
    "verifiziert": "mittel",
    "quellen": [
     "https://www.google.com/maps/search/Bar+Nizza+Luzern"
@@ -949,7 +949,7 @@
    "id": "milano-bar",
    "name": "Milano Bar",
    "kurzname": "Milano Bar",
-   "quartett": {
+   "karte": {
     "code": "E3",
     "kategorie": "Etablissement",
     "name": "Milano Bar",
@@ -981,7 +981,7 @@
     "Kleine L-förmige Nachtbar",
     "Teure Getränke laut Karte"
    ],
-   "fazit": "Kleine Nachtbar in der Neustadt. Quartett-Kategorie «Etablissement» und Bewertungen weisen auf ein Animierlokal hin; Rechnung im Auge behalten.",
+   "fazit": "Kleine Nachtbar in der Neustadt. Kategorie «Etablissement» und Bewertungen weisen auf ein Animierlokal hin; Rechnung im Auge behalten.",
    "verifiziert": "mittel",
    "quellen": [
     "https://www.google.com/maps/search/Milano+Bar+Luzern",
@@ -997,7 +997,7 @@
    "id": "krienbruggli",
    "name": "Bistro Krienbrüggli",
    "kurzname": "Krienbrüggli",
-   "quartett": {
+   "karte": {
     "code": "E4",
     "kategorie": "Etablissement",
     "name": "Krienbrüggli",
@@ -1053,7 +1053,7 @@
    "id": "down-town",
    "name": "Down Town",
    "kurzname": "Down Town",
-   "quartett": {
+   "karte": {
     "code": "F1",
     "kategorie": "Rockspelunke",
     "name": "Down Town",
@@ -1093,7 +1093,7 @@
     "Offen, wenn alles andere zu ist",
     "Rock-DJs"
    ],
-   "fazit": "Verrauchte Kult-Rockbar in der Altstadt und Referenzpunkt des Quartetts («Down Town Distanz»). Für späte, wilde Nächte.",
+   "fazit": "Verrauchte Kult-Rockbar in der Altstadt und Referenzpunkt des Kartens («Down Town Distanz»). Für späte, wilde Nächte.",
    "verifiziert": "hoch",
    "quellen": [
     "https://inyourpocket.com/lucerne/down-town_139384v",
@@ -1109,7 +1109,7 @@
    "id": "bruch-brothers",
    "name": "The Bruch Brothers",
    "kurzname": "Bruch Brothers",
-   "quartett": {
+   "karte": {
     "code": "F2",
     "kategorie": "Rockspelunke",
     "name": "Bruch Brothers",
@@ -1166,7 +1166,7 @@
    "id": "madeleine",
    "name": "Madeleine",
    "kurzname": "Madeleine",
-   "quartett": {
+   "karte": {
     "code": "F3",
     "kategorie": "Rockspelunke",
     "name": "Madeleine",
@@ -1222,7 +1222,7 @@
    "id": "bar-58",
    "name": "Bar 58",
    "kurzname": "Bar 58",
-   "quartett": {
+   "karte": {
     "code": "F4",
     "kategorie": "Rockspelunke",
     "name": "Bar 58",
@@ -1278,7 +1278,7 @@
    "id": "el-cartel",
    "name": "El Cartel (est. 1968)",
    "kurzname": "El Cartel",
-   "quartett": {
+   "karte": {
     "code": "G1",
     "kategorie": "Schöneclub",
     "name": "El Cartel",
@@ -1330,7 +1330,7 @@
    "id": "penthouse",
    "name": "Penthouse Roof Top Bar (Hotel Astoria)",
    "kurzname": "Penthouse",
-   "quartett": {
+   "karte": {
     "code": "G2",
     "kategorie": "Schöneclub",
     "name": "Penthouse",
@@ -1385,7 +1385,7 @@
    "id": "princess",
    "name": "Princesse The Club",
    "kurzname": "Princess",
-   "quartett": {
+   "karte": {
     "code": "G3",
     "kategorie": "Schöneclub",
     "name": "Princess",
@@ -1436,7 +1436,7 @@
    "id": "suite",
    "name": "Suite Rooftop Lounge & Bar",
    "kurzname": "Suite",
-   "quartett": {
+   "karte": {
     "code": "G4",
     "kategorie": "Schöneclub",
     "name": "Suite",
@@ -1490,7 +1490,7 @@
    "id": "sedel",
    "name": "Sedel",
    "kurzname": "Sedel",
-   "quartett": {
+   "karte": {
     "code": "H1",
     "kategorie": "Opiumhöhle",
     "name": "Sedel",
@@ -1541,7 +1541,7 @@
    "id": "kegelbahn",
    "name": "Klub Kegelbahn",
    "kurzname": "Kegelbahn",
-   "quartett": {
+   "karte": {
     "code": "H2",
     "kategorie": "Opiumhöhle",
     "name": "Kegelbahn",
@@ -1592,7 +1592,7 @@
    "id": "uferlos",
    "name": "Uferlos",
    "kurzname": "Uferlos",
-   "quartett": {
+   "karte": {
     "code": "H3",
     "kategorie": "Opiumhöhle",
     "name": "Uferlos",
@@ -1625,7 +1625,7 @@
     "Auf der Karte mit † (geschlossen) markiert",
     "Früher queere Partys (Kopfkino)"
    ],
-   "fazit": "Auf der Quartettkarte als geschlossen markiert – nur noch historischer Eintrag.",
+   "fazit": "Als geschlossen markiert (†) – nur noch historischer Eintrag.",
    "verifiziert": "mittel",
    "quellen": [
     "https://www.inyourpocket.com/lucerne/queer-lucerne/cafes-bars-parties"
@@ -1636,7 +1636,7 @@
    "id": "kiosk",
    "name": "Kiosk Club",
    "kurzname": "Kiosk",
-   "quartett": {
+   "karte": {
     "code": "H4",
     "kategorie": "Opiumhöhle",
     "name": "Kiosk",
@@ -1687,7 +1687,7 @@
    "id": "neubad",
    "name": "Neubad (Bistro & Kulturzentrum)",
    "kurzname": "Neubad",
-   "quartett": {
+   "karte": {
     "code": "I1",
     "kategorie": "Subventionsburg",
     "name": "Neubad",
@@ -1745,7 +1745,7 @@
    "id": "schuur",
    "name": "Konzerthaus Schüür",
    "kurzname": "Schüür",
-   "quartett": {
+   "karte": {
     "code": "I2",
     "kategorie": "Subventionsburg",
     "name": "Schüür",
@@ -1797,7 +1797,7 @@
    "id": "treibhaus",
    "name": "Jugendkulturhaus Treibhaus",
    "kurzname": "Treibhaus",
-   "quartett": {
+   "karte": {
     "code": "I3",
     "kategorie": "Subventionsburg",
     "name": "Treibhaus",
@@ -1849,7 +1849,7 @@
    "id": "sudpol",
    "name": "Südpol",
    "kurzname": "Südpol",
-   "quartett": {
+   "karte": {
     "code": "I4",
     "kategorie": "Subventionsburg",
     "name": "Südpol",
@@ -1901,7 +1901,7 @@
    "id": "storchen",
    "name": "Storchen Restaurant & Weinbar",
    "kurzname": "Storchen",
-   "quartett": {
+   "karte": {
     "code": "J1",
     "kategorie": "Güügelkabinett",
     "name": "Storchen",
@@ -1959,7 +1959,7 @@
    "id": "la-bonne-cave",
    "name": "La Bonne Cave (Schuler Weinbar)",
    "kurzname": "La Bonne Cave",
-   "quartett": {
+   "karte": {
     "code": "J2",
     "kategorie": "Güügelkabinett",
     "name": "La Bonne Cave",
@@ -2016,7 +2016,7 @@
    "id": "gardist",
    "name": "GARDIST Weinbar",
    "kurzname": "Gardist",
-   "quartett": {
+   "karte": {
     "code": "J3",
     "kategorie": "Güügelkabinett",
     "name": "Gardist",
@@ -2067,7 +2067,7 @@
    "id": "liebenau",
    "name": "Liebenau • Bar • Fein • Wein",
    "kurzname": "Liebenau",
-   "quartett": {
+   "karte": {
     "code": "J4",
     "kategorie": "Güügelkabinett",
     "name": "Liebenau",
@@ -2121,7 +2121,7 @@
    "id": "rathaus-brauerei",
    "name": "Rathaus Brauerei",
    "kurzname": "Rathaus Brauerei",
-   "quartett": {
+   "karte": {
     "code": "K1",
     "kategorie": "Wampenhalle",
     "name": "Rathaus Brauerei",
@@ -2178,7 +2178,7 @@
    "id": "mr-pickwick-pub",
    "name": "Mr. Pickwick Pub",
    "kurzname": "Mr. Pickwick Pub",
-   "quartett": {
+   "karte": {
     "code": "K2",
     "kategorie": "Wampenhalle",
     "name": "Mr. Pickwick Pub",
@@ -2234,7 +2234,7 @@
    "id": "shamrock",
    "name": "Shamrock Irish Pub",
    "kurzname": "Shamrock",
-   "quartett": {
+   "karte": {
     "code": "K3",
     "kategorie": "Wampenhalle",
     "name": "Shamrock",
@@ -2289,7 +2289,7 @@
    "id": "bierliebe-friends",
    "name": "Bierliebe & Friends",
    "kurzname": "Bierliebe & Friends",
-   "quartett": {
+   "karte": {
     "code": "K4",
     "kategorie": "Wampenhalle",
     "name": "Bierliebe & Friends",
@@ -2346,7 +2346,7 @@
    "id": "houdini",
    "name": "Houdini",
    "kurzname": "Houdini",
-   "quartett": {
+   "karte": {
     "code": "L1",
     "kategorie": "Onkolounge",
     "name": "Houdini",
@@ -2399,7 +2399,7 @@
    "id": "haifish-bar",
    "name": "Haifish Bar",
    "kurzname": "Haifish Bar",
-   "quartett": {
+   "karte": {
     "code": "L2",
     "kategorie": "Onkolounge",
     "name": "Haifish Bar",
@@ -2450,7 +2450,7 @@
    "id": "helvetia-bar",
    "name": "Helvetia (Bar/Restaurant)",
    "kurzname": "Helvetia Bar",
-   "quartett": {
+   "karte": {
     "code": "L3",
     "kategorie": "Onkolounge",
     "name": "Helvetia Bar",
@@ -2485,7 +2485,7 @@
     "Historisches Lokal (seit 1899)",
     "Ruhig laut Karte"
    ],
-   "fazit": "Traditionsreiches, ruhiges Lokal laut Quartettkarte. Adresse und Details online nicht sicher verifiziert.",
+   "fazit": "Traditionsreiches, ruhiges Lokal laut Kartenkarte. Adresse und Details online nicht sicher verifiziert.",
    "verifiziert": "niedrig",
    "quellen": [],
    "geo": {
@@ -2498,7 +2498,7 @@
    "id": "bar-berlin",
    "name": "Bar Berlin",
    "kurzname": "Bar Berlin",
-   "quartett": {
+   "karte": {
     "code": "L4",
     "kategorie": "Onkolounge",
     "name": "Bar Berlin",
@@ -2552,7 +2552,7 @@
    "id": "stadtkeller",
    "name": "Stadtkeller",
    "kurzname": "Stadtkeller",
-   "quartett": {
+   "karte": {
     "code": "M1",
     "kategorie": "Boomerzentrale",
     "name": "Stadtkeller",
@@ -2606,7 +2606,7 @@
    "id": "tschuppi-s",
    "name": "Tschuppi's Wonderbar",
    "kurzname": "Tschuppi's",
-   "quartett": {
+   "karte": {
     "code": "M2",
     "kategorie": "Boomerzentrale",
     "name": "Tschuppi's",
@@ -2660,7 +2660,7 @@
    "id": "magdi",
    "name": "St. Magdalena «Magdi» – Beiz & Bar",
    "kurzname": "Magdi",
-   "quartett": {
+   "karte": {
     "code": "M3",
     "kategorie": "Boomerzentrale",
     "name": "Magdi",
@@ -2718,7 +2718,7 @@
    "id": "ravioli-bar",
    "name": "Raviolibar",
    "kurzname": "Ravioli Bar",
-   "quartett": {
+   "karte": {
     "code": "M4",
     "kategorie": "Boomerzentrale",
     "name": "Ravioli Bar",
@@ -2772,7 +2772,7 @@
    "id": "bei-miguel",
    "name": "Bar bei Miguel",
    "kurzname": "bei Miguel",
-   "quartett": {
+   "karte": {
     "code": "N2",
     "kategorie": "Diasporataverne",
     "name": "bei Miguel",
@@ -2825,7 +2825,7 @@
    "id": "momona-club",
    "name": "Momona Club",
    "kurzname": "Momona Club",
-   "quartett": {
+   "karte": {
     "code": "N3",
     "kategorie": "Diasporataverne",
     "name": "Momona Club",
@@ -2876,7 +2876,7 @@
    "id": "orient-hookah-bar",
    "name": "Orient Hookah Bar",
    "kurzname": "Orient Hookah Bar",
-   "quartett": {
+   "karte": {
     "code": "N4",
     "kategorie": "Diasporataverne",
     "name": "Orient Hookah Bar",
@@ -2926,7 +2926,7 @@
    "id": "rok-klub",
    "name": "ROK Klub",
    "kurzname": "Rok Klub",
-   "quartett": {
+   "karte": {
     "code": "O1",
     "kategorie": "Filmrissarena",
     "name": "Rok Klub",
@@ -2974,7 +2974,7 @@
    "id": "neubad-klub",
    "name": "Neubad Klub",
    "kurzname": "Neubad Klub",
-   "quartett": {
+   "karte": {
     "code": "O2",
     "kategorie": "Filmrissarena",
     "name": "Neubad Klub",
@@ -3024,7 +3024,7 @@
    "id": "das-schwarze-schaf",
    "name": "Das Schwarze Schaf (& Das Weisse Schaf)",
    "kurzname": "Das Schwarze Schaf",
-   "quartett": {
+   "karte": {
     "code": "O3",
     "kategorie": "Filmrissarena",
     "name": "Das Schwarze Schaf",
@@ -3079,7 +3079,7 @@
    "id": "moderne",
    "name": "Moderne Bar & Karussell",
    "kurzname": "Moderne",
-   "quartett": {
+   "karte": {
     "code": "O4",
     "kategorie": "Filmrissarena",
     "name": "Moderne",
@@ -3136,7 +3136,7 @@
    "id": "l-arbre",
    "name": "L'arbre Luzern",
    "kurzname": "L'arbre",
-   "quartett": {
+   "karte": {
     "code": "P2",
     "kategorie": "Luxusproblem",
     "name": "L'arbre",
@@ -3192,7 +3192,7 @@
    "id": "kaspar",
    "name": "Kaspar | Café – Spielplatz – Bar",
    "kurzname": "Kaspar",
-   "quartett": {
+   "karte": {
     "code": "P3",
     "kategorie": "Luxusproblem",
     "name": "Kaspar",
@@ -3251,7 +3251,7 @@
    "id": "hanky-panky",
    "name": "Hanky Panky Bar & Lounge",
    "kurzname": "Hanky Panky",
-   "quartett": {
+   "karte": {
     "code": "P4",
     "kategorie": "Luxusproblem",
     "name": "Hanky Panky",
@@ -3306,8 +3306,8 @@
    "name": "FLORA – Music & Social Club",
    "kurzname": "FLORA",
    "aka": "früher ROK Klub (Karte O1)",
-   "quartett": null,
-   "quartettRef": "O1",
+   "karte": null,
+   "karteRef": "O1",
    "status": "offen",
    "kategorie": "Club/Bar",
    "kueche": "Drinks",
@@ -3354,8 +3354,8 @@
    "name": "BAR 59",
    "kurzname": "BAR 59",
    "aka": null,
-   "quartett": null,
-   "quartettRef": null,
+   "karte": null,
+   "karteRef": null,
    "status": "offen",
    "kategorie": "Musikbar/Club",
    "kueche": "Snacks, Burger, Bier, Whisky",
