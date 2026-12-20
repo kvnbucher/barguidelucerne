@@ -73,7 +73,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/brooklyn-bar-absacker-stuebli/"
-   ]
+   ],
+   "geo": {
+    "lat": 47.053077,
+    "lng": 8.295616,
+    "genau": true
+   }
   },
   {
    "id": "caffe-spettacolo",
@@ -121,7 +126,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.luzern.com/de/gastro/caffe-spettacolo"
-   ]
+   ],
+   "geo": {
+    "lat": 47.049931,
+    "lng": 8.309464,
+    "genau": true
+   }
   },
   {
    "id": "weggismatt",
@@ -172,7 +182,12 @@
    "quellen": [
     "https://ubereats.com/ch/store/rotsee-weggismatt/E98vKdKrSFqtNEGvLYmebQ",
     "https://wanderlog.com/place/details/3273488"
-   ]
+   ],
+   "geo": {
+    "lat": 47.064312,
+    "lng": 8.310631,
+    "genau": true
+   }
   },
   {
    "id": "smash",
@@ -212,7 +227,8 @@
    ],
    "fazit": "Konnte online nicht eindeutig zugeordnet werden (evtl. Restaurant einer Sportanlage). Angaben stammen nur von der Quartettkarte.",
    "verifiziert": "niedrig",
-   "quellen": []
+   "quellen": [],
+   "geo": null
   },
   {
    "id": "alpineum",
@@ -267,7 +283,12 @@
    "quellen": [
     "https://www.luzern.com/de/gastro/alpineum",
     "https://www.myswitzerland.com/en-se/experiences/food-wine/restaurant/alpineum-kaffehaus-bar/"
-   ]
+   ],
+   "geo": {
+    "lat": 47.057934,
+    "lng": 8.310465,
+    "genau": true
+   }
   },
   {
    "id": "kaffee-kind",
@@ -320,7 +341,12 @@
    "quellen": [
     "https://inyourpocket.com/switzerland/lucerne/venues/kaffee-kind",
     "https://speisekarte.menu/restaurants/luzern/kaffee-kind"
-   ]
+   ],
+   "geo": {
+    "lat": 47.052406,
+    "lng": 8.296339,
+    "genau": true
+   }
   },
   {
    "id": "hafenbar-zur-metzgerhalle",
@@ -373,7 +399,12 @@
    "quellen": [
     "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/hafenbar-zur-metzgerhalle",
     "https://www.barnews.ch/en/bars-lokale/hafenbar-zur-metzgerhalle/3410/"
-   ]
+   ],
+   "geo": {
+    "lat": 47.051491,
+    "lng": 8.299831,
+    "genau": true
+   }
   },
   {
    "id": "fritz",
@@ -420,7 +451,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.barnews.ch/en/bars-lokale/fritz-bar-luzern/13067/"
-   ]
+   ],
+   "geo": {
+    "lat": 47.053463,
+    "lng": 8.294992,
+    "genau": true
+   }
   },
   {
    "id": "anfield",
@@ -468,7 +504,12 @@
    "verifiziert": "mittel",
    "quellen": [
     "https://www.local.ch/de/q/lucerne/bar"
-   ]
+   ],
+   "geo": {
+    "lat": 47.054153,
+    "lng": 8.309199,
+    "genau": true
+   }
   },
   {
    "id": "tresor",
@@ -511,7 +552,8 @@
    "verifiziert": "mittel",
    "quellen": [
     "https://www.local.ch/fr/q/luzern/getraenke"
-   ]
+   ],
+   "geo": null
   },
   {
    "id": "casino",
@@ -564,7 +606,12 @@
    "quellen": [
     "https://www.local.ch/en/q/lucerna/bar",
     "https://www.luzern.com/de/event/all-that-she-wants"
-   ]
+   ],
+   "geo": {
+    "lat": 47.055046,
+    "lng": 8.316538,
+    "genau": true
+   }
   },
   {
    "id": "gameorama",
@@ -618,7 +665,12 @@
    "quellen": [
     "https://www.luzern.com/de/poi/gameorama",
     "https://www.museums.ch/de/museumsbesuch/museen/museen/gameorama-3015.html"
-   ]
+   ],
+   "geo": {
+    "lat": 47.050564,
+    "lng": 8.300895,
+    "genau": true
+   }
   },
   {
    "id": "jodlerwirt",
@@ -670,7 +722,12 @@
    "quellen": [
     "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/jodlerwirt-die-schlagerbeiz-1/",
     "https://www.eventlocations.com/it/venues/jodlerwirt-rutlisaal-lucerne"
-   ]
+   ],
+   "geo": {
+    "lat": 47.050201,
+    "lng": 8.302073,
+    "genau": true
+   }
   },
   {
    "id": "roadhouse",
@@ -723,7 +780,12 @@
    "quellen": [
     "https://www.luzern.com/de/gastro/roadhouse",
     "https://farm.myswitzerland.com/en/kulturschaffende/roadhouse-luzern-luzern_AWjFv9y"
-   ]
+   ],
+   "geo": {
+    "lat": 47.049831,
+    "lng": 8.309022,
+    "genau": true
+   }
   },
   {
    "id": "car-bar-max",
@@ -771,7 +833,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.luzern.com/de/gastro/restaurant-car-bar-max"
-   ]
+   ],
+   "geo": {
+    "lat": 47.048996,
+    "lng": 8.307313,
+    "genau": true
+   }
   },
   {
    "id": "doorzogli",
@@ -825,7 +892,12 @@
    "quellen": [
     "https://www.guidle.com/en/restaurants/lucerne/cafe-la-suisse-luzern-doorzoegli_AQTUBkn",
     "https://speisekarte.menu/restaurants/luzern/suisse-2"
-   ]
+   ],
+   "geo": {
+    "lat": 47.053043,
+    "lng": 8.307819,
+    "genau": true
+   }
   },
   {
    "id": "bijou",
@@ -864,7 +936,8 @@
    ],
    "fazit": "Auf der Quartettkarte als geschlossen markiert – nur noch historischer Eintrag.",
    "verifiziert": "niedrig",
-   "quellen": []
+   "quellen": [],
+   "geo": null
   },
   {
    "id": "cafe-nizza",
@@ -907,7 +980,8 @@
    "verifiziert": "niedrig",
    "quellen": [
     "https://restaurantguru.it/Milano-Bar-Lucerne"
-   ]
+   ],
+   "geo": null
   },
   {
    "id": "milano-bar",
@@ -951,7 +1025,8 @@
    "verifiziert": "niedrig",
    "quellen": [
     "https://restaurantguru.it/Milano-Bar-Lucerne"
-   ]
+   ],
+   "geo": null
   },
   {
    "id": "krienbruggli",
@@ -1002,7 +1077,12 @@
    "quellen": [
     "https://www.inyourpocket.com/switzerland/lucerne/venues/bistro-krienbruggli",
     "https://www.swipein.restaurant/en/restaurant/bistro-krienbruggli-luzern-luzern"
-   ]
+   ],
+   "geo": {
+    "lat": 47.050579,
+    "lng": 8.302863,
+    "genau": true
+   }
   },
   {
    "id": "down-town",
@@ -1053,7 +1133,12 @@
    "quellen": [
     "https://inyourpocket.com/lucerne/down-town_139384v",
     "https://www.myswitzerland.com/en-sg/experiences/food-wine/restaurant/downtown-bar/"
-   ]
+   ],
+   "geo": {
+    "lat": 47.052738,
+    "lng": 8.30622,
+    "genau": true
+   }
   },
   {
    "id": "bruch-brothers",
@@ -1105,7 +1190,12 @@
    "quellen": [
     "https://www.inyourpocket.com/lucerne/the-bruch-brothers_135109v",
     "https://freizeitmonster.de/blog/bars-luzern"
-   ]
+   ],
+   "geo": {
+    "lat": 47.051601,
+    "lng": 8.299449,
+    "genau": true
+   }
   },
   {
    "id": "madeleine",
@@ -1156,7 +1246,12 @@
    "quellen": [
     "https://freizeitmonster.de/blog/bars-luzern",
     "https://theculturetrip.com/europe/switzerland/articles/the-10-best-bars-in-lucerne-switzerland"
-   ]
+   ],
+   "geo": {
+    "lat": 47.051807,
+    "lng": 8.298289,
+    "genau": true
+   }
   },
   {
    "id": "bar-58",
@@ -1207,7 +1302,12 @@
    "quellen": [
     "https://www.luzern.com/de/gastro/bar-58",
     "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/bar-58/"
-   ]
+   ],
+   "geo": {
+    "lat": 47.04961,
+    "lng": 8.301341,
+    "genau": true
+   }
   },
   {
    "id": "el-cartel",
@@ -1254,7 +1354,12 @@
    "quellen": [
     "https://luzern.com/en/poi/el-cartel-est-1968",
     "https://www.inyourpocket.com/lucerne/frigay-night-at-el-cartel_125926v"
-   ]
+   ],
+   "geo": {
+    "lat": 47.073582,
+    "lng": 8.274669,
+    "genau": true
+   }
   },
   {
    "id": "penthouse",
@@ -1304,7 +1409,12 @@
    "quellen": [
     "https://wanderlog.com/list/geoCategory/151724",
     "https://www.falstaff.com/en/restaurants/daniele-winebar-restaurant-lounge-luzern"
-   ]
+   ],
+   "geo": {
+    "lat": 47.04821,
+    "lng": 8.305416,
+    "genau": true
+   }
   },
   {
    "id": "princess",
@@ -1350,7 +1460,12 @@
    "verifiziert": "mittel",
    "quellen": [
     "https://www.airbnb.com/things-to-do/places/2dad61aa-f780-450c-bf47-c1ccafdd8075"
-   ]
+   ],
+   "geo": {
+    "lat": 47.048225,
+    "lng": 8.302781,
+    "genau": true
+   }
   },
   {
    "id": "suite",
@@ -1399,7 +1514,12 @@
    "quellen": [
     "https://www.falstaff.com/de/listings/die-besten-bars-in-luzern",
     "https://www.local.ch/it/q/lucerna/bar-caffe"
-   ]
+   ],
+   "geo": {
+    "lat": 47.0499,
+    "lng": 8.30915,
+    "genau": true
+   }
   },
   {
    "id": "sedel",
@@ -1445,7 +1565,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.luzern.com/en/poi/sedel"
-   ]
+   ],
+   "geo": {
+    "lat": 47.060524,
+    "lng": 8.301495,
+    "genau": false
+   }
   },
   {
    "id": "kegelbahn",
@@ -1491,7 +1616,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.inyourpocket.com/klub-kegelbahn_125907v"
-   ]
+   ],
+   "geo": {
+    "lat": 47.05291,
+    "lng": 8.296031,
+    "genau": true
+   }
   },
   {
    "id": "uferlos",
@@ -1534,7 +1664,8 @@
    "verifiziert": "mittel",
    "quellen": [
     "https://www.inyourpocket.com/lucerne/queer-lucerne/cafes-bars-parties"
-   ]
+   ],
+   "geo": null
   },
   {
    "id": "kiosk",
@@ -1580,7 +1711,12 @@
    "quellen": [
     "https://eventfrog.at/en/p/party/electro/lunatica-im-kiosk-7300153496896061006.html",
     "https://eventfrog.at/en/p/party/house-techno/groove-all-night-long-7398768541942424551.html"
-   ]
+   ],
+   "geo": {
+    "lat": 47.0534,
+    "lng": 8.2951,
+    "genau": true
+   }
   },
   {
    "id": "neubad",
@@ -1633,7 +1769,12 @@
    "quellen": [
     "https://freizeitmonster.de/blog/weinlokale-horw",
     "https://www.airbnb.com/things-to-do/places/a9944cee-60ab-41e4-962f-f9ccd79169b8"
-   ]
+   ],
+   "geo": {
+    "lat": 47.041458,
+    "lng": 8.306971,
+    "genau": true
+   }
   },
   {
    "id": "schuur",
@@ -1680,7 +1821,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.inyourpocket.com/lucerne/Nightlife/live-music-venues"
-   ]
+   ],
+   "geo": {
+    "lat": 47.044514,
+    "lng": 8.311311,
+    "genau": true
+   }
   },
   {
    "id": "treibhaus",
@@ -1727,7 +1873,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://freizeitmonster.de/blog/weinlokale-horw"
-   ]
+   ],
+   "geo": {
+    "lat": 47.042439,
+    "lng": 8.319307,
+    "genau": true
+   }
   },
   {
    "id": "sudpol",
@@ -1774,7 +1925,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.inyourpocket.com/lucerne/Nightlife/live-music-venues"
-   ]
+   ],
+   "geo": {
+    "lat": 47.033386,
+    "lng": 8.296551,
+    "genau": true
+   }
   },
   {
    "id": "storchen",
@@ -1827,7 +1983,12 @@
    "quellen": [
     "https://www.luzern.com/de/gastro/storchen-restaurant-weinbar-luzern",
     "https://www.falstaff.com/en/winebars/storchen-weinbar"
-   ]
+   ],
+   "geo": {
+    "lat": 47.052189,
+    "lng": 8.305629,
+    "genau": true
+   }
   },
   {
    "id": "la-bonne-cave",
@@ -1879,7 +2040,12 @@
    "quellen": [
     "https://starwinelist.com/wine-place/la-bonne-cave",
     "https://www.enprimeurclub.com/bars/la-bonne-cave-luzern-lucerne-bar"
-   ]
+   ],
+   "geo": {
+    "lat": 47.0519,
+    "lng": 8.3067,
+    "genau": true
+   }
   },
   {
    "id": "gardist",
@@ -1925,7 +2091,12 @@
    "quellen": [
     "https://inyourpocket.com/lucerne/gardist_159435v",
     "https://tripaligner.com/countries/switzerland-14/destinations/luzern-1187/places/gardist-13129904"
-   ]
+   ],
+   "geo": {
+    "lat": 47.041927,
+    "lng": 8.305397,
+    "genau": true
+   }
   },
   {
    "id": "liebenau",
@@ -1974,7 +2145,8 @@
    "quellen": [
     "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/liebenau-bar/",
     "https://wanderlog.com/place/details/8166781/liebenau--bar--fein--wein"
-   ]
+   ],
+   "geo": null
   },
   {
    "id": "rathaus-brauerei",
@@ -2026,7 +2198,12 @@
    "quellen": [
     "https://www.inyourpocket.com/73822f",
     "https://www.falstaff.com/en/winebars/storchen-weinbar"
-   ]
+   ],
+   "geo": {
+    "lat": 47.05205,
+    "lng": 8.30615,
+    "genau": false
+   }
   },
   {
    "id": "mr-pickwick-pub",
@@ -2077,7 +2254,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.luzern.com/de/gastro/mr-pickwick-pub"
-   ]
+   ],
+   "geo": {
+    "lat": 47.052078,
+    "lng": 8.307274,
+    "genau": true
+   }
   },
   {
    "id": "shamrock",
@@ -2127,7 +2309,8 @@
    "verifiziert": "mittel",
    "quellen": [
     "https://www.luzern.com/de/gastro/shamrock-irish-pub"
-   ]
+   ],
+   "geo": null
   },
   {
    "id": "bierliebe-friends",
@@ -2179,7 +2362,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.luzern.com/de/gastro/bierliebe-friends"
-   ]
+   ],
+   "geo": {
+    "lat": 47.051964,
+    "lng": 8.306862,
+    "genau": true
+   }
   },
   {
    "id": "houdini",
@@ -2227,7 +2415,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://inyourpocket.com/lucerne/houdini_162013v"
-   ]
+   ],
+   "geo": {
+    "lat": 47.045849,
+    "lng": 8.30766,
+    "genau": true
+   }
   },
   {
    "id": "haifish-bar",
@@ -2273,7 +2466,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.inyourpocket.com/lucerne/haifish-bar_143516v"
-   ]
+   ],
+   "geo": {
+    "lat": 47.046432,
+    "lng": 8.304333,
+    "genau": true
+   }
   },
   {
    "id": "helvetia-bar",
@@ -2316,7 +2514,12 @@
    ],
    "fazit": "Traditionsreiches, ruhiges Lokal laut Quartettkarte. Adresse und Details online nicht sicher verifiziert.",
    "verifiziert": "niedrig",
-   "quellen": []
+   "quellen": [],
+   "geo": {
+    "lat": 47.045925,
+    "lng": 8.306821,
+    "genau": true
+   }
   },
   {
    "id": "bar-berlin",
@@ -2365,7 +2568,12 @@
    "quellen": [
     "https://www.inyourpocket.com/Switzerland/lucerne/venues/bar-berlin",
     "https://www.inyourpocket.com/73822f"
-   ]
+   ],
+   "geo": {
+    "lat": 47.043972,
+    "lng": 8.308523,
+    "genau": true
+   }
   },
   {
    "id": "stadtkeller",
@@ -2414,7 +2622,12 @@
    "verifiziert": "mittel",
    "quellen": [
     "https://www.inyourpocket.com/switzerland/lucerne/nightlife"
-   ]
+   ],
+   "geo": {
+    "lat": 47.052998,
+    "lng": 8.307147,
+    "genau": true
+   }
   },
   {
    "id": "tschuppi-s",
@@ -2463,7 +2676,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/tschuppis-wonderbar/"
-   ]
+   ],
+   "geo": {
+    "lat": 47.05,
+    "lng": 8.303,
+    "genau": false
+   }
   },
   {
    "id": "magdi",
@@ -2516,7 +2734,12 @@
    "quellen": [
     "https://www.inyourpocket.com/lucerne/stmagdalena_124856v",
     "https://www.myswitzerland.com/en-au/experiences/food-wine/restaurant/magdi-beiz/"
-   ]
+   ],
+   "geo": {
+    "lat": 47.052555,
+    "lng": 8.306317,
+    "genau": true
+   }
   },
   {
    "id": "ravioli-bar",
@@ -2565,7 +2788,12 @@
    "quellen": [
     "https://www.inyourpocket.com/73827f",
     "https://www.local.ch/fr/q/luzern/getraenke"
-   ]
+   ],
+   "geo": {
+    "lat": 47.04866,
+    "lng": 8.306581,
+    "genau": true
+   }
   },
   {
    "id": "bruch-bar",
@@ -2607,7 +2835,8 @@
    ],
    "fazit": "Günstige Quartierbar im Bruch; online nur wenig verifizierbar.",
    "verifiziert": "niedrig",
-   "quellen": []
+   "quellen": [],
+   "geo": null
   },
   {
    "id": "bei-miguel",
@@ -2655,7 +2884,12 @@
    "quellen": [
     "https://www.local.ch/de/q/lucerna/bar",
     "https://freizeitmonster.de/blog/cocktails-luzern"
-   ]
+   ],
+   "geo": {
+    "lat": 47.047516,
+    "lng": 8.302293,
+    "genau": true
+   }
   },
   {
    "id": "momona-club",
@@ -2696,7 +2930,8 @@
    ],
    "fazit": "Club mit Diaspora-Community-Charakter; Details online nicht sicher verifizierbar.",
    "verifiziert": "niedrig",
-   "quellen": []
+   "quellen": [],
+   "geo": null
   },
   {
    "id": "orient-hookah-bar",
@@ -2738,7 +2973,8 @@
    ],
    "fazit": "Shisha-Bar; genaue Angaben online nicht sicher verifizierbar.",
    "verifiziert": "niedrig",
-   "quellen": []
+   "quellen": [],
+   "geo": null
   },
   {
    "id": "rok-klub",
@@ -2781,6 +3017,11 @@
    "quellen": [
     "https://meetz.ch/de/openings/flora"
    ],
+   "geo": {
+    "lat": 47.050102,
+    "lng": 8.30767,
+    "genau": true
+   },
    "ersetztDurch": "flora"
   },
   {
@@ -2826,7 +3067,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://eventfrog.at/en/p/party/house-techno/groove-all-night-long-7398768541942424551.html"
-   ]
+   ],
+   "geo": {
+    "lat": 47.0414,
+    "lng": 8.3069,
+    "genau": true
+   }
   },
   {
    "id": "das-schwarze-schaf",
@@ -2876,7 +3122,12 @@
    "quellen": [
     "https://www.myswitzerland.com/de/erlebnisse/essen-trinken/restaurant/das-schwarze-schaf/",
     "https://www.inyourpocket.com/Switzerland/lucerne/venues/das-schwarze-schaf-das-weisse-schaf"
-   ]
+   ],
+   "geo": {
+    "lat": 47.049473,
+    "lng": 8.308971,
+    "genau": true
+   }
   },
   {
    "id": "moderne",
@@ -2928,7 +3179,12 @@
    "verifiziert": "hoch",
    "quellen": [
     "https://www.guidle.com/de/restaurants/luzern/moderne-bar-und-karussell_A9gHCYc"
-   ]
+   ],
+   "geo": {
+    "lat": 47.048485,
+    "lng": 8.306013,
+    "genau": true
+   }
   },
   {
    "id": "maison-bardot",
@@ -2974,7 +3230,8 @@
    "verifiziert": "mittel",
    "quellen": [
     "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/maison-bardot"
-   ]
+   ],
+   "geo": null
   },
   {
    "id": "l-arbre",
@@ -3025,7 +3282,12 @@
    "verifiziert": "mittel",
    "quellen": [
     "https://tripaligner.com/countries/switzerland-14/destinations/luzern-1187/places/l-arbre-luzern-19382089"
-   ]
+   ],
+   "geo": {
+    "lat": 47.047283,
+    "lng": 8.306663,
+    "genau": true
+   }
   },
   {
    "id": "kaspar",
@@ -3079,7 +3341,12 @@
    "quellen": [
     "https://joinpearl.co/bars/luzern/kaspar-cafe-spielplatz-bar",
     "https://world-architects.com/de/projects/view/convertible-bar-and-cafe-design"
-   ]
+   ],
+   "geo": {
+    "lat": 47.048424,
+    "lng": 8.306318,
+    "genau": true
+   }
   },
   {
    "id": "hanky-panky",
@@ -3128,7 +3395,12 @@
    "quellen": [
     "https://www.barnews.ch/en/bars-lokale/zeitreise-in-die-roaring-twenties/11924/",
     "https://joinpearl.co/bars/luzern/hanky-panky-bar-and-lounge"
-   ]
+   ],
+   "geo": {
+    "lat": 47.04789,
+    "lng": 8.308008,
+    "genau": true
+   }
   },
   {
    "id": "flora",
@@ -3171,6 +3443,11 @@
     "https://www.tanznacht40.ch/locations/Flora",
     "https://www.flora-luzern.ch/event.php?e=bouge-bouge-2026-10-03"
    ],
+   "geo": {
+    "lat": 47.050102,
+    "lng": 8.30767,
+    "genau": true
+   },
    "manuellErgaenzt": true
   },
   {
@@ -3216,6 +3493,11 @@
     "https://www.inyourpocket.com/lucerne/bar-59_125220v",
     "https://travelm.de/en-US/place/chij2c-flkx7j0crksq-nxzoteg-en-bar-59"
    ],
+   "geo": {
+    "lat": 47.041866,
+    "lng": 8.310901,
+    "genau": true
+   },
    "manuellErgaenzt": true
   }
  ]

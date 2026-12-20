@@ -4,18 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Luzern Gastro-Finder</title>
-  <meta name="claude:search" content="Mobile app listing bars, cafés and clubs in Lucerne as searchable index cards. Search by name, neighbourhood or cuisine, filter by type, price and occasion, and open a detail sheet with address, hours, phone and map link. Calm, minimal design with light and dark mode; a city nightlife guide based on a bar quartet card game.">
+  <meta name="claude:search" content="Mobile app listing bars, cafés and clubs in Lucerne as searchable index cards. Search by name, neighbourhood or cuisine, filter by type, price and occasion, switch to a map of Lucerne with pins for every venue, and open a detail sheet with address, hours, phone and map link. Calm, minimal design with light and dark mode; a city nightlife guide based on a bar quartet card game.">
   <meta name="description" content="Alle Lokale des Luzerner Bar-Quartetts als durchsuchbare Karteikarten mit Filtern.">
   <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icons/icon-192.png" type="image/png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="top">
     <h1>Luzern <span>Gastro-Finder</span></h1>
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tab-list" aria-selected="true" aria-controls="list-results">Liste</button>
+      <button role="tab" id="tab-map" aria-selected="false" aria-controls="map">Karte</button>
+    </nav>
   </header>
 
   <main>
@@ -35,6 +40,10 @@
       </div>
       <p class="hint" id="list-count"></p>
       <ul class="grid" id="list-results"></ul>
+      <div id="map-wrap" hidden>
+        <div id="map" role="application" aria-label="Karte von Luzern mit Lokalen"></div>
+        <p class="hint" id="map-missing"></p>
+      </div>
     </section>
   </main>
 
@@ -47,6 +56,7 @@
 
   <footer class="foot">Quelle: Luzerner Bar-Quartett + Web-Recherche (Stand Dez. 2026). Angaben ohne Gewähr.</footer>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

@@ -81,6 +81,61 @@ function renderList() {
       <div class="tagline">${l.status !== 'offen' ? `<span class="tag closed">${l.status === 'umbenannt' ? 'umbenannt' : 'geschlossen'}</span>` : ''}${
         l.tags.filter((t) => FILTERS.anlass.some(([v]) => v === t)).slice(0, 4).map((t) => `<span class="tag">${esc(FILTERS.anlass.find(([v]) => v === t)[1])}</span>`).join('')}</div>
     </li>`).join('') || '<li class="empty">Keine Treffer – Filter lockern?</li>';
+  renderMap(list);
+}
+
+/* ---------- Karte ---------- */
+const ART_COLOR = { 'Café': '#c98a2b', 'Bar': '#2f5d50', 'Weinbar': '#8e3b5a', 'Pub': '#5b6f2a', 'Essen': '#b5532e', 'Club': '#5a4fa3', 'Kultur & Erlebnis': '#2f6fa3' };
+let map = null, layer = null, lastList = [], view = 'list', fitted = false;
+
+function initMap() {
+  if (map || !window.L) return;
+  const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+  map = L.map('map', { zoomControl: true, attributionControl: true }).setView([47.0505, 8.3045], 15);
+  L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark ? 'dark_all' : 'light_all'}/{z}/{x}/{y}{r}.png`, {
+    maxZoom: 19, subdomains: 'abcd',
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+  }).addTo(map);
+  layer = L.layerGroup().addTo(map);
+  const legend = document.createElement('div');
+  legend.className = 'legend';
+  legend.innerHTML = Object.entries(ART_COLOR).map(([k, c]) => `<span><i style="background:${c}"></i>${esc(k)}</span>`).join('');
+  $('#map-wrap').insertBefore(legend, $('#map-missing'));
+  $('#map').addEventListener('click', (e) => { const b = e.target.closest('[data-open]'); if (b) openDetail(b.dataset.open); });
+}
+
+function renderMap(list) {
+  lastList = list;
+  const missing = list.filter((l) => !l.geo);
+  $('#map-missing').textContent = missing.length ? `Ohne genauen Standort (nicht auf der Karte): ${missing.map((l) => l.kurzname).join(', ')}.` : '';
+  if (!map || view !== 'map') return;
+  layer.clearLayers();
+  const pts = [];
+  for (const l of list) {
+    if (!l.geo) continue;
+    const off = l.status !== 'offen';
+    const m = L.circleMarker([l.geo.lat, l.geo.lng], {
+      radius: 8, weight: 2, color: '#fff', fillColor: off ? '#999' : ART_COLOR[ART(l.kategorie)], fillOpacity: off ? 0.5 : 0.95,
+    });
+    m.bindTooltip(l.kurzname, { direction: 'top', offset: [0, -6] });
+    m.bindPopup(`<div class="pop"><strong>${esc(l.name)}</strong><p class="meta">${metaLine(l)}${l.geo.genau ? '' : ' · Standort ungefähr'}</p><button type="button" data-open="${esc(l.id)}">Details</button></div>`);
+    m.addTo(layer); pts.push([l.geo.lat, l.geo.lng]);
+  }
+  const filtered = state.q || state.art.size || state.preis.size || state.anlass.size;
+  if (pts.length && filtered) map.fitBounds(pts, { padding: [30, 30], maxZoom: 16 });
+  else if (!fitted) map.setView([47.0495, 8.3045], 15);
+  fitted = true;
+}
+
+function setView(v) {
+  view = v;
+  $('#tab-list').setAttribute('aria-selected', v === 'list'); $('#tab-map').setAttribute('aria-selected', v === 'map');
+  $('#list-results').hidden = v !== 'list'; $('#map-wrap').hidden = v !== 'map';
+  history.replaceState(null, '', v === 'map' ? '#karte' : '#liste');
+  if (v === 'map') {
+    if (!window.L) { $('#map-missing').textContent = 'Die Karte braucht eine Internetverbindung.'; return; }
+    initMap(); map.invalidateSize(); renderMap(lastList);
+  }
 }
 
 /* ---------- Detail ---------- */
@@ -127,6 +182,9 @@ function openDetail(id) {
 
 /* ---------- Events ---------- */
 function bind() {
+  $('#tab-list').onclick = () => setView('list');
+  $('#tab-map').onclick = () => setView('map');
+  window.addEventListener('hashchange', () => setView(location.hash === '#karte' ? 'map' : 'list'));
   $('#list-search').oninput = (e) => { state.q = e.target.value; renderList(); };
   $('#filter-toggle').onclick = () => { const f = $('#filters'); f.hidden = !f.hidden; $('#filter-toggle').setAttribute('aria-expanded', !f.hidden); };
   $('#filters').onclick = (e) => {
@@ -160,6 +218,7 @@ async function init() {
     return;
   }
   bind(); buildFilters(); renderList();
+  if (location.hash === '#karte') setView('map');
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('service-worker.js').catch(() => {});
 }
 init();

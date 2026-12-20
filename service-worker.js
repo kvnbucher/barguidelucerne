@@ -1,5 +1,5 @@
 /* Offline-Cache: App-Shell cache-first, Daten stale-while-revalidate. */
-const VERSION = 'gf-v2';
+const VERSION = 'gf-v3';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'data/locations.json', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -13,7 +13,15 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (e.request.method !== 'GET') return;
+  if (url.hostname === 'cdnjs.cloudflare.com') {
+    e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((r) => {
+      if (r.ok) { const copy = r.clone(); caches.open(VERSION).then((c) => c.put(e.request, copy)); }
+      return r;
+    })));
+    return;
+  }
+  if (url.origin !== location.origin) return;
   if (url.pathname.endsWith('/data/locations.json')) {
     e.respondWith(caches.open(VERSION).then(async (c) => {
       const cached = await c.match(e.request);
@@ -23,7 +31,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((hit) => hit || fetch(e.request).then((r) => {
-    if (r.ok && e.request.mode !== 'navigate') caches.open(VERSION).then((c) => c.put(e.request, r.clone()));
+    if (r.ok && e.request.mode !== 'navigate') { const copy = r.clone(); caches.open(VERSION).then((c) => c.put(e.request, copy)); }
     return r;
   }).catch(() => caches.match('index.html'))));
 });
