@@ -956,32 +956,35 @@
     "alsGeschlossenMarkiert": false
    },
    "status": "offen",
-   "kategorie": "Bar",
-   "kueche": null,
-   "quartier": "Zentrum (nähe Bahnhof/Jesuitenkirche)",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Nizza%2C%20Luzern",
-   "website": null,
-   "telefon": null,
+   "kategorie": "Nachtbar",
+   "kueche": "Getränke",
+   "quartier": "Hirschmatt / Winkelriedstrasse",
+   "adresse": "Winkelriedstrasse 21, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Nizza%2C%20Winkelriedstrasse%2021%2C%206003%20Luzern",
+   "website": "https://www.cafenizza.ch",
+   "telefon": "+41 41 210 92 17",
    "preisniveau": 4,
-   "oeffnungszeiten": null,
-   "reservation": null,
+   "oeffnungszeiten": "ab ca. 16:30 (laut Google Maps)",
+   "reservation": "nein",
    "tags": [
-    "cocktails",
     "gehoben",
     "ruhig",
-    "schick",
     "spaet"
    ],
    "highlights": [
-    "Laut Gästen etwas grösser als die Milano Bar"
+    "Nachtbar im «Etablissement»-Quartett",
+    "Teure Getränke laut Karte"
    ],
-   "fazit": "Klassische Bar im Zentrum, laut Karte teuer, aber friedlich. Genaue Adresse konnte nicht sicher verifiziert werden.",
-   "verifiziert": "niedrig",
+   "fazit": "Nachtbar nahe Bahnhof. Die Quartett-Kategorie «Etablissement» und Google-Bewertungen deuten auf ein Animierlokal hin – kein Ort für Date, Eltern oder Kollegenrunde.",
+   "verifiziert": "mittel",
    "quellen": [
-    "https://restaurantguru.it/Milano-Bar-Lucerne"
+    "https://www.google.com/maps/search/Bar+Nizza+Luzern"
    ],
-   "geo": null
+   "geo": {
+    "lat": 47.04821,
+    "lng": 8.305847,
+    "genau": true
+   }
   },
   {
    "id": "milano-bar",
@@ -1000,33 +1003,36 @@
     "alsGeschlossenMarkiert": false
    },
    "status": "offen",
-   "kategorie": "Bar",
-   "kueche": null,
-   "quartier": "Zentrum (nähe Jesuitenkirche)",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Milano%20Bar%2C%20Luzern",
-   "website": null,
-   "telefon": null,
+   "kategorie": "Nachtbar",
+   "kueche": "Getränke",
+   "quartier": "Hirschmatt / Winkelriedstrasse",
+   "adresse": "Winkelriedstrasse 13, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Milano%20Bar%2C%20Winkelriedstrasse%2013%2C%206003%20Luzern",
+   "website": "https://www.milanobar.ch",
+   "telefon": "+41 41 210 54 90",
    "preisniveau": 4,
-   "oeffnungszeiten": "ab ca. 16:30 (laut Restaurantguru)",
-   "reservation": null,
+   "oeffnungszeiten": "ab ca. 16:30 (laut Google Maps)",
+   "reservation": "nein",
    "tags": [
-    "cocktails",
     "gehoben",
     "ruhig",
-    "solo",
     "spaet"
    ],
    "highlights": [
-    "Ruhige Atmosphäre",
-    "Kompetentes Personal laut Gästen"
+    "Kleine L-förmige Nachtbar",
+    "Teure Getränke laut Karte"
    ],
-   "fazit": "Kleine, ruhige Bar in Zentrumsnähe – eher für einen Drink zu zweit. Adresse nicht sicher verifiziert.",
-   "verifiziert": "niedrig",
+   "fazit": "Kleine Nachtbar in der Neustadt. Quartett-Kategorie «Etablissement» und Bewertungen weisen auf ein Animierlokal hin; Rechnung im Auge behalten.",
+   "verifiziert": "mittel",
    "quellen": [
+    "https://www.google.com/maps/search/Milano+Bar+Luzern",
     "https://restaurantguru.it/Milano-Bar-Lucerne"
    ],
-   "geo": null
+   "geo": {
+    "lat": 47.048927,
+    "lng": 8.30535,
+    "genau": true
+   }
   },
   {
    "id": "krienbruggli",
@@ -1156,16 +1162,16 @@
     "absturz": 5,
     "alsGeschlossenMarkiert": false
    },
-   "status": "offen",
+   "status": "geschlossen",
    "kategorie": "Rockbar/Pub",
    "kueche": "Getränke",
    "quartier": "Baselstrasse / Untergrund",
-   "adresse": "Baselstrasse 7, 6003 Luzern (nicht sicher)",
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Bruch%20Brothers%2C%20Baselstrasse%207%2C%206003%20Luzern%20%28nicht%20sicher%29",
+   "adresse": "Baselstrasse 7, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Bruch%20Brothers%2C%20Baselstrasse%207%2C%206003%20Luzern",
    "website": null,
    "telefon": null,
    "preisniveau": 2,
-   "oeffnungszeiten": "Unbekannt",
+   "oeffnungszeiten": "Laut Google Maps dauerhaft geschlossen",
    "reservation": "nein",
    "tags": [
     "bier",
@@ -1185,8 +1191,8 @@
     "Danach Rock-DJs, Konzerte, Open Mic",
     "Eintritt frei"
    ],
-   "fazit": "Erst Fussball, dann Rock: lange Theke, Konzerte und Karaoke – gut für eine Gruppe, die es laut mag.",
-   "verifiziert": "mittel",
+   "fazit": "Laut Google Maps dauerhaft geschlossen. Früher: erst Fussball, dann Rock mit Konzerten und Karaoke.",
+   "verifiziert": "hoch",
    "quellen": [
     "https://www.inyourpocket.com/lucerne/the-bruch-brothers_135109v",
     "https://freizeitmonster.de/blog/bars-luzern"
@@ -2117,11 +2123,11 @@
    "status": "offen",
    "kategorie": "Weinbar",
    "kueche": "Kleine Küche, lokales Bier",
-   "quartier": "Zentrum (an ruhigem Platz)",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Liebenau%20%E2%80%A2%20Bar%20%E2%80%A2%20Fein%20%E2%80%A2%20Wein%2C%20Luzern",
-   "website": null,
-   "telefon": null,
+   "quartier": "Altstadt-Rand (Franziskanerplatz)",
+   "adresse": "Franziskanerplatz 14, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Liebenau%20%E2%80%A2%20Bar%20%E2%80%A2%20Fein%20%E2%80%A2%20Wein%2C%20Franziskanerplatz%2014%2C%206003%20Luzern",
+   "website": "https://liebenaubar.ch",
+   "telefon": "+41 41 322 00 00",
    "preisniveau": 2,
    "oeffnungszeiten": "Di–Do 16–22, Fr 16–00:30, Sa 14–00:30",
    "reservation": "Unbekannt",
@@ -2140,13 +2146,17 @@
     "Sehr herzlicher Gastgeber",
     "Terrasse"
    ],
-   "fazit": "Versteckte Weinbar an einem ruhigen Platz mit herzlicher Gastgeberschaft – entspannt für Date oder Apéro.",
-   "verifiziert": "mittel",
+   "fazit": "Versteckte Weinbar am ruhigen Franziskanerplatz mit herzlicher Gastgeberschaft – entspannt für Date oder Apéro.",
+   "verifiziert": "hoch",
    "quellen": [
     "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/liebenau-bar/",
     "https://wanderlog.com/place/details/8166781/liebenau--bar--fein--wein"
    ],
-   "geo": null
+   "geo": {
+    "lat": 47.050007,
+    "lng": 8.303044,
+    "genau": true
+   }
   },
   {
    "id": "rathaus-brauerei",
@@ -2279,14 +2289,14 @@
    },
    "status": "offen",
    "kategorie": "Pub",
-   "kueche": "International",
-   "quartier": "Altstadt (ca. 270 m vom Down Town)",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shamrock%20Irish%20Pub%2C%20Luzern",
+   "kueche": "Irish Pub-Food (Guinness Stew, Fish & Chips)",
+   "quartier": "Altstadt (Wagenbachgasse)",
+   "adresse": "Wagenbachgasse 3, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shamrock%20Irish%20Pub%2C%20Wagenbachgasse%203%2C%206004%20Luzern",
    "website": null,
-   "telefon": null,
+   "telefon": "+41 41 410 63 25",
    "preisniveau": 2,
-   "oeffnungszeiten": "Unbekannt",
+   "oeffnungszeiten": "So–Do 12–24, Fr–Sa 12–02",
    "reservation": "nein",
    "tags": [
     "altstadt",
@@ -2301,16 +2311,20 @@
     "terrasse"
    ],
    "highlights": [
-    "Pub-Quiz",
-    "Live-Musik",
-    "Sportübertragungen"
+    "Pub-Quiz am Sonntag",
+    "Irish Session am Donnerstag",
+    "Terrasse mit Bergblick"
    ],
-   "fazit": "Irish Pub mit Quiz, Livemusik und Sport – gesellig für Gruppen.",
-   "verifiziert": "mittel",
+   "fazit": "Irish Pub mit Guinness, Quiz, Livemusik und Sport – gesellig für Gruppen, mit Terrasse.",
+   "verifiziert": "hoch",
    "quellen": [
     "https://www.luzern.com/de/gastro/shamrock-irish-pub"
    ],
-   "geo": null
+   "geo": {
+    "lat": 47.054131,
+    "lng": 8.308403,
+    "genau": true
+   }
   },
   {
    "id": "bierliebe-friends",
@@ -2908,30 +2922,39 @@
     "alsGeschlossenMarkiert": false
    },
    "status": "offen",
-   "kategorie": "Club",
+   "kategorie": "Bar/Club",
    "kueche": "Drinks",
-   "quartier": "Zentrum (ca. 1 km vom Down Town)",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Momona%20Club%2C%20Luzern",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 25, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Momona%20Club%2C%20Baselstrasse%2025%2C%206003%20Luzern",
    "website": null,
    "telefon": null,
    "preisniveau": 2,
-   "oeffnungszeiten": null,
-   "reservation": null,
+   "oeffnungszeiten": "u. a. abends bis 24 Uhr, am Wochenende länger (laut Google Maps/Karte)",
+   "reservation": "nein",
    "tags": [
+    "afrobeats",
+    "freunde",
     "guenstig",
-    "laut",
     "party",
+    "raucher",
     "spaet",
     "tanzen"
    ],
    "highlights": [
-    "Club bis in die Morgenstunden laut Karte"
+    "Afrobeats & Live-Auftritte",
+    "Fumoir"
    ],
-   "fazit": "Club mit Diaspora-Community-Charakter; Details online nicht sicher verifizierbar.",
-   "verifiziert": "niedrig",
-   "quellen": [],
-   "geo": null
+   "fazit": "Kleine, entspannte Bar mit Club-Charakter an der Baselstrasse – Afrobeats und gelegentlich Live-Auftritte.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.google.com/maps/search/Momona+Club+Luzern"
+   ],
+   "geo": {
+    "lat": 47.052105,
+    "lng": 8.296641,
+    "genau": true
+   }
   },
   {
    "id": "orient-hookah-bar",
@@ -2952,29 +2975,36 @@
    "status": "offen",
    "kategorie": "Shisha-Bar",
    "kueche": "Shisha, Drinks",
-   "quartier": "Zentrum (ca. 1,2 km vom Down Town)",
-   "adresse": null,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Orient%20Hookah%20Bar%2C%20Luzern",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 50, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Orient%20Hookah%20Bar%2C%20Baselstrasse%2050%2C%206003%20Luzern",
    "website": null,
-   "telefon": null,
+   "telefon": "+41 41 241 04 18",
    "preisniveau": 1,
-   "oeffnungszeiten": null,
-   "reservation": null,
+   "oeffnungszeiten": "abends bis ca. 00:30 (laut Google Maps)",
+   "reservation": "nein",
    "tags": [
     "freunde",
     "guenstig",
     "party",
     "raucher",
-    "shisha"
+    "shisha",
+    "spaet"
    ],
    "highlights": [
     "Shisha",
-    "Günstig laut Karte"
+    "Viele Stammgäste, freundlicher Wirt"
    ],
-   "fazit": "Shisha-Bar; genaue Angaben online nicht sicher verifizierbar.",
-   "verifiziert": "niedrig",
-   "quellen": [],
-   "geo": null
+   "fazit": "Shisha-Bar mit Stammpublikum an der Baselstrasse – günstig, eher laut.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.google.com/maps/search/Orient+Hookah+Bar+Luzern"
+   ],
+   "geo": {
+    "lat": 47.053444,
+    "lng": 8.294558,
+    "genau": true
+   }
   },
   {
    "id": "rok-klub",
