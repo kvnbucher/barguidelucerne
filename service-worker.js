@@ -1,5 +1,5 @@
 /* Offline-Cache: App-Shell cache-first, Daten stale-while-revalidate. */
-const VERSION = 'gf-v5';
+const VERSION = 'gf-v6';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'data/locations.json', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
