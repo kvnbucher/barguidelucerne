@@ -1,4 +1,4 @@
-/* Luzern Gastro-Finder – Vanilla JS, kein Backend. */
+/* Luzern Gastro-Finder – Karteikarten, Vanilla JS, kein Backend. */
 'use strict';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -21,136 +21,10 @@ const TAG_TEXT = {
   lebendig: 'lebendige Stimmung', gehoben: 'gehobenes Niveau', kultur: 'Kulturprogramm', raucher: 'Raucherlokal', dj: 'DJs',
 };
 
-/* ---------- Intents für die Szenario-Suche ---------- */
-const INTENTS = [
-  { id: 'kollegen', label: 'Kollegen/Team', kw: ['kolleg', 'team', 'arbeit', 'buro', 'gschaft', 'geschaft', 'firma', 'afterwork', 'feierabend', 'apero mit'],
-    w: { kollegen: 3, gruppe: 2, afterwork: 2, essen: 0.5 } },
-  { id: 'freunde', label: 'Freunde', kw: ['freunde', 'kumpel', 'jungs', 'madels', 'frauen', 'gspane', 'kollegen'], w: { freunde: 2, gruppe: 1 } },
-  { id: 'eltern', label: 'Eltern/Familie (ruhig)', kw: ['eltern', 'mutter', 'vater', 'mami', 'papi', 'mama', 'papa', 'grossel', 'oma', 'opa', 'schwieger', 'tante', 'onkel'],
-    w: { eltern: 4, ruhig: 3, gemuetlich: 2, kaffee: 0.5 }, neg: { laut: 4, party: 3, raucher: 4, tanzen: 3, techno: 3, sport_tv: 2 }, calm: true },
-  { id: 'kinder', label: 'Mit Kindern', kw: ['kind', 'kinder', 'baby', 'kids', 'familie', 'tochter', 'sohn'],
-    w: { kinder: 5, familie: 4, tagsueber: 1 }, neg: { raucher: 6, party: 4, laut: 3, spaet: 1 }, calm: true, day: true },
-  { id: 'date', label: 'Date', kw: ['date', 'romant', 'zu zweit', 'freundin', 'partnerin', 'partner', 'verabred', 'kennenlernen', 'tinder', 'jahrestag', 'liebe'],
-    w: { date: 4, cocktails: 1, wein: 1, gemuetlich: 1.5, ruhig: 1, schick: 1 }, neg: { sport_tv: 3, laut: 2, raucher: 1.5, stammtisch: 2 } },
-  { id: 'kaffee', label: 'Kaffee', kw: ['kaffee', 'kafi', 'cafe', 'espresso', 'cappuccino', 'latte', 'kuchen', 'zmorge', 'fruhstuck', 'brunch', 'tee'],
-    w: { kaffee: 5, tagsueber: 2, brunch: 1 }, neg: { party: 3 }, day: true },
-  { id: 'essen', label: 'Essen', kw: ['essen', 'hunger', 'znacht', 'zmittag', 'abendessen', 'mittagessen', 'dinner', 'lunch', 'pizza', 'fondue', 'burger', 'tapas', 'futtern'],
-    w: { essen: 5 } },
-  { id: 'trinken', label: 'Drinks', kw: ['trinken', 'drink', 'drinks', 'anstossen', 'apero', 'feiern'], w: { bier: 1, cocktails: 1, wein: 1, apero: 1 } },
-  { id: 'bier', label: 'Bier', kw: ['bier', 'pint', 'stange', 'craft'], w: { bier: 4 } },
-  { id: 'wein', label: 'Wein', kw: ['wein', 'vino', 'weinbar', 'glas rot', 'glas weiss'], w: { wein: 5 } },
-  { id: 'cocktails', label: 'Cocktails', kw: ['cocktail', 'gin', 'negroni', 'spritz', 'champagner', 'drinks'], w: { cocktails: 4, schick: 1 } },
-  { id: 'gemuetlich', label: 'gemütlich', kw: ['gemutlich', 'gmuetlich', 'gmutlich', 'entspannt', 'chillig', 'gemuetlich', 'locker', 'kuschelig'], w: { gemuetlich: 3, ruhig: 1 }, neg: { party: 1.5 } },
-  { id: 'ruhig', label: 'ruhig', kw: ['ruhig', 'leise', 'reden', 'gesprach', 'unterhalten', 'quatschen'], w: { ruhig: 4 }, neg: { laut: 4, party: 3, tanzen: 2 }, calm: true },
-  { id: 'party', label: 'Party/Tanzen', kw: ['party', 'tanzen', 'feiern', 'club', 'disco', 'abgehen', 'eskal', 'ausgang', 'techno', 'house'],
-    w: { tanzen: 4, party: 3, spaet: 1, dj: 1 }, neg: { ruhig: 1 } },
-  { id: 'live', label: 'Live-Musik', kw: ['live', 'konzert', 'band', 'jazz', 'musik'], w: { live_musik: 5 } },
-  { id: 'sport', label: 'Sport schauen', kw: ['match', 'fussball', 'spiel schauen', 'sport', 'fcl', 'hockey', 'champions league'], w: { sport_tv: 5, bier: 1 } },
-  { id: 'spaet', label: 'spät', kw: ['spat', 'lange', 'nach mitternacht', 'afterhour', 'morgengrauen', 'durchmachen', 'absacker'], w: { spaet: 4 } },
-  { id: 'guenstig', label: 'günstig', kw: ['gunstig', 'billig', 'budget', 'student', 'pleite', 'preiswert'], w: { guenstig: 3 }, neg: { gehoben: 2 } },
-  { id: 'schick', label: 'schick', kw: ['schick', 'edel', 'stilvoll', 'besonder', 'luxus', 'fein', 'elegant', 'geburtstag', 'jubil'], w: { schick: 3, gehoben: 2, cocktails: 1 } },
-  { id: 'draussen', label: 'draussen', kw: ['draussen', 'terrasse', 'sonne', 'garten', 'sommer', 'aussicht', 'see', 'rooftop', 'dach'], w: { terrasse: 3, aussicht: 3, seesicht: 3 } },
-  { id: 'spiele', label: 'Spielen', kw: ['spiel', 'games', 'flipper', 'arcade', 'quiz', 'karaoke', 'darts', 'casino'], w: { spiele: 4, quiz: 3, karaoke: 3 } },
-  { id: 'laptop', label: 'Arbeiten', kw: ['laptop', 'arbeiten am', 'lernen', 'homeoffice', 'remote'], w: { laptop: 5, ruhig: 2, kaffee: 2 }, day: true },
-  { id: 'vegan', label: 'vegan/vegi', kw: ['vegan', 'vegi', 'vegetar'], w: { vegan: 4 } },
-];
-const NUMWORDS = { zwei: 2, drei: 3, vier: 4, funf: 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, elf: 11, zwolf: 12, zwanzig: 20 };
-
-const QUICK = [
-  { label: 'Mit Kollegen essen & trinken', q: 'mit 6 Kollegen gemütlich etwas essen und trinken' },
-  { label: 'Kaffee mit den Eltern', q: 'mit den Eltern ruhig einen Kaffee trinken' },
-  { label: 'Erstes Date', q: 'erstes Date, gemütlich mit guten Drinks' },
-  { label: 'Apéro mit Aussicht', q: 'Apéro draussen mit Aussicht' },
-  { label: 'Tanzen bis spät', q: 'mit Freunden tanzen und feiern bis spät' },
-];
-
-function parseQuery(text) {
-  const t = ' ' + norm(text).replace(/[^\p{L}\p{N}\s]/gu, ' ') + ' ';
-  const hits = INTENTS.filter((it) => it.kw.some((k) => t.includes(norm(k))));
-  // Gruppengrösse
-  let size = null;
-  const m = t.match(/(\d{1,2})\s*(personen|leute|leuten|kollegen|freunde|freundinnen|pers|p\b|gaste|stuck)?/);
-  if (m && +m[1] >= 2 && +m[1] <= 60) size = +m[1];
-  for (const [w, n] of Object.entries(NUMWORDS)) if (new RegExp(`\\b${w}\\b`).test(t)) size = size ?? n;
-  if (/\bzu zweit\b|\bzu zwei\b/.test(t)) size = 2;
-  // Tageszeit
-  let time = null;
-  if (/morgen|vormittag|fruh|zmorge|mittag|zmittag|nachmittag|tagsuber/.test(t)) time = 'tag';
-  if (/abend|znacht|nach der arbeit|feierabend/.test(t)) time = 'abend';
-  if (/nacht|spat|mitternacht|afterhour/.test(t)) time = 'nacht';
-  return { hits, size, time, raw: text };
-}
-
-function scoreLoc(loc, q) {
-  if (loc.status !== 'offen') return null;
-  const tags = new Set(loc.tags);
-  let s = 0; const matched = new Map();
-  const add = (tag, w) => { if (tags.has(tag)) { s += w; if (w > 0) matched.set(tag, (matched.get(tag) || 0) + w); } };
-  let calm = false, day = q.time === 'tag';
-  for (const it of q.hits) {
-    for (const [tag, w] of Object.entries(it.w)) add(tag, w);
-    for (const [tag, w] of Object.entries(it.neg || {})) if (tags.has(tag)) s -= w;
-    if (it.calm) calm = true; if (it.day) day = true;
-  }
-  const c = loc.quartett;
-  if (calm && c) s += (5 - c.schlaegerei) * 0.6 + (5 - c.absturz) * 0.4;
-  if (q.size) {
-    if (q.size >= 5) { add('gruppe', 3); if (/klein/i.test(loc.highlights.join(' ') + loc.fazit)) s -= 2; }
-    else if (q.size <= 2) { add('date', 0.5); }
-  }
-  const isClub = /club|klub|konzert/i.test(loc.kategorie);
-  if (day) { if (isClub) s -= 6; add('tagsueber', 2); add('kaffee', 0.5); }
-  if (q.time === 'nacht') add('spaet', 2);
-  if (q.time === 'abend' && /^café$/i.test(loc.kategorie)) s -= 2;
-  // essen gewünscht → Lokale ohne Essen leicht abwerten
-  if (q.hits.some((h) => h.id === 'essen') && !tags.has('essen')) s -= 2;
-  if (q.hits.some((h) => h.id === 'kaffee') && isClub) s -= 4;
-  // Verlässlichkeit
-  s += loc.verifiziert === 'hoch' ? 0.8 : loc.verifiziert === 'mittel' ? 0.3 : -1.5;
-  // Freitext-Treffer im Namen/Highlights
-  const words = norm(q.raw).split(/\s+/).filter((w) => w.length > 3);
-  const hay = norm([loc.name, loc.kueche, loc.highlights.join(' '), loc.quartier].join(' '));
-  for (const w of words) if (hay.includes(w)) s += 0.8;
-  return { loc, score: s, matched };
-}
-
-function reasonFor(r) {
-  const top = [...r.matched.entries()].sort((a, b) => b[1] - a[1]).map(([t]) => TAG_TEXT[t]).filter(Boolean).slice(0, 3);
-  const hl = r.loc.highlights[0];
-  let txt = top.length ? top.join(', ') : 'solider Allrounder';
-  txt = txt.charAt(0).toUpperCase() + txt.slice(1);
-  return hl ? `${txt} – ${hl}.` : `${txt}.`;
-}
-
-function recommend(text) {
-  const q = parseQuery(text);
-  const understood = [...q.hits.map((h) => h.label)];
-  if (q.size) understood.push(`${q.size} Personen`);
-  if (q.time) understood.push({ tag: 'tagsüber', abend: 'abends', nacht: 'spät/nachts' }[q.time]);
-  const ranked = DATA.map((l) => scoreLoc(l, q)).filter(Boolean).sort((a, b) => b.score - a.score);
-  const best = ranked.filter((r) => r.score > 0).slice(0, 5);
-  return { q, understood, best: best.length ? best : ranked.slice(0, 3) };
-}
-
-/* ---------- Rendering: Empfehlungen ---------- */
+/* ---------- Hilfsfunktionen ---------- */
 function priceStr(n) { return '●'.repeat(n) + '○'.repeat(4 - n); }
 function metaLine(l) {
   return [l.kategorie, l.quartier.split(' (')[0], `Preis ${priceStr(l.preisniveau)}`].filter(Boolean).map(esc).join(' · ');
-}
-
-function runReco(text) {
-  const box = $('#reco-results'); const hint = $('#reco-understood');
-  if (!text.trim()) { box.innerHTML = ''; hint.hidden = true; return; }
-  const { understood, best } = recommend(text);
-  hint.hidden = false;
-  hint.textContent = understood.length ? `Verstanden: ${understood.join(' · ')}` : 'Keine klaren Stichworte erkannt – hier allgemeine Tipps.';
-  box.innerHTML = best.map((r, i) => `
-    <li class="reco" tabindex="0" data-id="${esc(r.loc.id)}">
-      <span class="rank">${i + 1}</span>
-      <h3>${esc(r.loc.name)}</h3>
-      <p class="why">${esc(reasonFor(r))}</p>
-      <p class="meta">${metaLine(r.loc)}</p>
-    </li>`).join('') || '<li class="empty">Nichts gefunden.</li>';
 }
 
 /* ---------- Rendering: Karteikarten ---------- */
@@ -252,22 +126,7 @@ function openDetail(id) {
 }
 
 /* ---------- Events ---------- */
-function setTab(which) {
-  const reco = which === 'reco';
-  $('#tab-reco').setAttribute('aria-selected', reco); $('#tab-list').setAttribute('aria-selected', !reco);
-  $('#view-reco').hidden = !reco; $('#view-list').hidden = reco;
-  history.replaceState(null, '', reco ? '#empfehlung' : '#lokale');
-}
-
 function bind() {
-  $('#tab-reco').onclick = () => setTab('reco');
-  $('#tab-list').onclick = () => setTab('list');
-  const input = $('#reco-input');
-  $('#reco-form').onsubmit = (e) => { e.preventDefault(); runReco(input.value); input.blur(); };
-  input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('#reco-form').requestSubmit(); } });
-  $('#quick-chips').innerHTML = QUICK.map((c, i) => `<button type="button" class="chip" data-i="${i}">${esc(c.label)}</button>`).join('');
-  $('#quick-chips').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; input.value = QUICK[b.dataset.i].q; runReco(input.value); };
-
   $('#list-search').oninput = (e) => { state.q = e.target.value; renderList(); };
   $('#filter-toggle').onclick = () => { const f = $('#filters'); f.hidden = !f.hidden; $('#filter-toggle').setAttribute('aria-expanded', !f.hidden); };
   $('#filters').onclick = (e) => {
@@ -279,7 +138,7 @@ function bind() {
   $('#filter-reset').onclick = () => { state.art.clear(); state.preis.clear(); state.anlass.clear(); state.status = 'offen'; buildFilters(); renderList(); };
 
   const openFrom = (e) => { const el = e.target.closest('[data-id]'); if (el) openDetail(el.dataset.id); };
-  for (const sel of ['#reco-results', '#list-results']) {
+  for (const sel of ['#list-results']) {
     $(sel).addEventListener('click', openFrom);
     $(sel).addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openFrom(e); } });
   }
@@ -289,7 +148,6 @@ function bind() {
     if (e.target === d) d.close();
     const a = e.target.closest('[data-open]'); if (a) { e.preventDefault(); openDetail(a.dataset.open); }
   });
-  if (location.hash === '#lokale') setTab('list');
 }
 
 async function init() {
@@ -298,7 +156,7 @@ async function init() {
     const json = await res.json();
     DATA = json.locations; META = json.meta;
   } catch (err) {
-    $('#reco-results').innerHTML = '<li class="empty">Daten konnten nicht geladen werden.</li>';
+    $('#list-results').innerHTML = '<li class="empty">Daten konnten nicht geladen werden.</li>';
     return;
   }
   bind(); buildFilters(); renderList();
@@ -306,5 +164,3 @@ async function init() {
 }
 init();
 
-// Für Tests/Debugging in der Konsole
-window.GF = { recommend: (t) => recommend(t).best.map((r) => [r.loc.name, +r.score.toFixed(1), reasonFor(r)]), parseQuery };

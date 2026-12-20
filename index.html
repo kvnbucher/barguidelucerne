@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Luzern Gastro-Finder</title>
-  <meta name="claude:search" content="Mobile app to find a fitting bar, café or restaurant in Lucerne for an occasion. Type a situation like a date or dinner with colleagues and get three to five recommendations with a one-line reason, or browse all venues as filterable index cards with details. Calm, minimal design with light and dark mode; a city guide and nightlife finder based on a bar quartet card game.">
-  <meta name="description" content="Passendes Lokal in Luzern finden – Empfehlungen nach Anlass und alle Lokale des Luzerner Bar-Quartetts.">
+  <meta name="claude:search" content="Mobile app listing bars, cafés and clubs in Lucerne as searchable index cards. Search by name, neighbourhood or cuisine, filter by type, price and occasion, and open a detail sheet with address, hours, phone and map link. Calm, minimal design with light and dark mode; a city nightlife guide based on a bar quartet card game.">
+  <meta name="description" content="Alle Lokale des Luzerner Bar-Quartetts als durchsuchbare Karteikarten mit Filtern.">
   <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.json">
@@ -16,25 +16,11 @@
 <body>
   <header class="top">
     <h1>Luzern <span>Gastro-Finder</span></h1>
-    <nav class="tabs" role="tablist">
-      <button role="tab" id="tab-reco" aria-selected="true" aria-controls="view-reco">Empfehlung</button>
-      <button role="tab" id="tab-list" aria-selected="false" aria-controls="view-list">Alle Lokale</button>
-    </nav>
   </header>
 
   <main>
-    <section id="view-reco" role="tabpanel" aria-labelledby="tab-reco">
-      <form id="reco-form" class="ask" autocomplete="off">
-        <label for="reco-input" class="sr">Was hast du vor?</label>
-        <textarea id="reco-input" rows="2" placeholder="Was hast du vor? z. B. «mit 6 Kollegen gemütlich essen und trinken»"></textarea>
-        <button type="submit" class="primary">Finden</button>
-      </form>
-      <div class="chips" id="quick-chips"></div>
-      <p class="hint" id="reco-understood" hidden></p>
-      <ol class="results" id="reco-results"></ol>
-    </section>
 
-    <section id="view-list" role="tabpanel" aria-labelledby="tab-list" hidden>
+    <section id="view-list">
       <div class="searchrow">
         <label for="list-search" class="sr">Suchen</label>
         <input id="list-search" type="search" placeholder="Name, Quartier, Küche …" autocomplete="off">

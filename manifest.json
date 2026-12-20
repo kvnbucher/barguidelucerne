@@ -1,7 +1,7 @@
 {
   "name": "Luzern Gastro-Finder",
   "short_name": "Gastro LU",
-  "description": "Passendes Lokal in Luzern nach Anlass finden – basierend auf dem Luzerner Bar-Quartett.",
+  "description": "Alle Lokale des Luzerner Bar-Quartetts als durchsuchbare Karteikarten.",
   "lang": "de-CH",
   "start_url": "./",
   "scope": "./",
