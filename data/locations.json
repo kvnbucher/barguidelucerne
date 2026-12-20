@@ -1,0 +1,3222 @@
+{
+ "meta": {
+  "titel": "Luzern Gastro-Finder",
+  "quelle": "Luzerner Bar-Quartett (Video, 64 Karten A1–P4) + manuelle Ergänzungen",
+  "stand": "2026-12-20",
+  "anzahl": 66,
+  "hinweis": "Quartett-Werte stammen von den Karten (humoristisch). Felder mit null/«Unbekannt» konnten nicht sicher verifiziert werden.",
+  "kategorien": {
+   "A": "Alkibeiz",
+   "B": "Hipstermagnet",
+   "C": "Spielhölle",
+   "D": "Bauerntreff",
+   "E": "Etablissement",
+   "F": "Rockspelunke",
+   "G": "Schöneclub",
+   "H": "Opiumhöhle",
+   "I": "Subventionsburg",
+   "J": "Güügelkabinett",
+   "K": "Wampenhalle",
+   "L": "Onkolounge",
+   "M": "Boomerzentrale",
+   "N": "Diasporataverne",
+   "O": "Filmrissarena",
+   "P": "Luxusproblem"
+  }
+ },
+ "locations": [
+  {
+   "id": "absacker-stubli",
+   "name": "Brooklyn Bar – Absacker-Stübli",
+   "kurzname": "Absacker Stübli",
+   "quartett": {
+    "code": "A1",
+    "kategorie": "Alkibeiz",
+    "name": "Absacker Stübli",
+    "eroeffnung": 2022,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 1100,
+    "preis": 1,
+    "schlaegerei": 3,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Beiz/Bar",
+   "kueche": "Snacks, Apéro",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 30, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Brooklyn%20Bar%20%E2%80%93%20Absacker-St%C3%BCbli%2C%20Baselstrasse%2030%2C%206003%20Luzern",
+   "website": null,
+   "telefon": "+41 41 210 42 42",
+   "preisniveau": 1,
+   "oeffnungszeiten": "Mo–Do 10–24, Fr 10–03, Sa 11–03, So 11–24",
+   "reservation": "auf Anfrage",
+   "tags": [
+    "bier",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "laut",
+    "party",
+    "raucher",
+    "spaet",
+    "stammtisch",
+    "traditionell"
+   ],
+   "highlights": [
+    "Stammtisch-Kultur (Jassen, Politik)",
+    "Frühschoppen & Konzerte",
+    "Günstig"
+   ],
+   "fazit": "Klassische Quartierbeiz mit Stammtisch an der Baselstrasse – unkompliziert, günstig und lange offen. Eher Absacker als Date.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/brooklyn-bar-absacker-stuebli/"
+   ]
+  },
+  {
+   "id": "caffe-spettacolo",
+   "name": "Caffè Spettacolo (Bahnhof Luzern)",
+   "kurzname": "Caffè Spettacolo",
+   "quartett": {
+    "code": "A2",
+    "kategorie": "Alkibeiz",
+    "name": "Caffè Spettacolo",
+    "eroeffnung": 2002,
+    "letzteRunde": "21:15",
+    "distanzDowntownM": 650,
+    "preis": 2,
+    "schlaegerei": 1,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Café",
+   "kueche": "Kaffee, Gebäck, Snacks",
+   "quartier": "Bahnhof",
+   "adresse": "Zentralstrasse 1 (UG Bahnhof), 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caff%C3%A8%20Spettacolo%20%28Bahnhof%20Luzern%29%2C%20Zentralstrasse%201%20%28UG%20Bahnhof%29%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Täglich, Bahnhof-Öffnungszeiten (Unbekannt im Detail)",
+   "reservation": "nein",
+   "tags": [
+    "eltern",
+    "fruehstueck",
+    "guenstig",
+    "kaffee",
+    "ruhig",
+    "schnell",
+    "solo",
+    "tagsueber"
+   ],
+   "highlights": [
+    "Direkt im Bahnhof",
+    "Frühstück & Mittag",
+    "Ideal vor dem Zug"
+   ],
+   "fazit": "Praktische Kaffeebar im Bahnhof-Untergeschoss – gut für einen schnellen Kaffee vor oder nach der Zugfahrt, nicht für lange Abende.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/caffe-spettacolo"
+   ]
+  },
+  {
+   "id": "weggismatt",
+   "name": "Restaurant Weggismatt (Rotsee Weggismatt)",
+   "kurzname": "Weggismatt",
+   "quartett": {
+    "code": "A3",
+    "kategorie": "Alkibeiz",
+    "name": "Weggismatt",
+    "eroeffnung": 1979,
+    "letzteRunde": "22:45",
+    "distanzDowntownM": 1500,
+    "preis": 1,
+    "schlaegerei": 1,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Restaurant/Quartierbeiz",
+   "kueche": "Schweizer Küche (Cordon bleu, Schnitzel, Rösti, Raclette)",
+   "quartier": "Maihof",
+   "adresse": "Maihofstrasse 47, 6006 Luzern (laut Lieferplattform)",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Weggismatt%20%28Rotsee%20Weggismatt%29%2C%20Maihofstrasse%2047%2C%206006%20Luzern%20%28laut%20Lieferplattform%29",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 1,
+   "oeffnungszeiten": "Mittag & Abend (Details Unbekannt)",
+   "reservation": "empfohlen (Mittag)",
+   "tags": [
+    "eltern",
+    "essen",
+    "familie",
+    "gemuetlich",
+    "gruppe",
+    "guenstig",
+    "kollegen",
+    "mittag",
+    "ruhig",
+    "traditionell"
+   ],
+   "highlights": [
+    "Beliebter Mittagstisch",
+    "Cordon bleu & Rösti",
+    "Faire Preise"
+   ],
+   "fazit": "Bodenständige Quartierbeiz mit Schweizer Klassikern zu fairen Preisen – ideal für ein unkompliziertes Essen mit Familie oder Kollegen.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://ubereats.com/ch/store/rotsee-weggismatt/E98vKdKrSFqtNEGvLYmebQ",
+    "https://wanderlog.com/place/details/3273488"
+   ]
+  },
+  {
+   "id": "smash",
+   "name": "Smash",
+   "kurzname": "Smash",
+   "quartett": {
+    "code": "A4",
+    "kategorie": "Alkibeiz",
+    "name": "Smash",
+    "eroeffnung": 1985,
+    "letzteRunde": "22:45",
+    "distanzDowntownM": 2700,
+    "preis": 1,
+    "schlaegerei": 1,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Beiz/Bar",
+   "kueche": "Unbekannt",
+   "quartier": "Stadtrand (ca. 2,7 km vom Zentrum)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smash%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 1,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "bier",
+    "guenstig",
+    "ruhig"
+   ],
+   "highlights": [
+    "Laut Karte: früh Schluss (22:45)",
+    "Sehr günstig"
+   ],
+   "fazit": "Konnte online nicht eindeutig zugeordnet werden (evtl. Restaurant einer Sportanlage). Angaben stammen nur von der Quartettkarte.",
+   "verifiziert": "niedrig",
+   "quellen": []
+  },
+  {
+   "id": "alpineum",
+   "name": "Alpineum Kaffeehaus°Bistro°Bar",
+   "kurzname": "Alpineum",
+   "quartett": {
+    "code": "B1",
+    "kategorie": "Hipstermagnet",
+    "name": "Alpineum",
+    "eroeffnung": 2012,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 750,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Café/Bistro/Bar",
+   "kueche": "Kaffee, Patisserie, Bistro, vegane Optionen",
+   "quartier": "Wesemlin / Löwendenkmal",
+   "adresse": "Denkmalstrasse 11, 6006 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alpineum%20Kaffeehaus%C2%B0Bistro%C2%B0Bar%2C%20Denkmalstrasse%2011%2C%206006%20Luzern",
+   "website": "https://alpineum.lu",
+   "telefon": "+41 41 562 38 30",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Di–Mi 9–22, Do–Sa 9–00:30, So 10–18, Mo zu",
+   "reservation": "möglich",
+   "tags": [
+    "apero",
+    "brunch",
+    "cocktails",
+    "date",
+    "eltern",
+    "essen",
+    "gemuetlich",
+    "kaffee",
+    "laptop",
+    "rollstuhl",
+    "tagsueber",
+    "terrasse",
+    "vegan"
+   ],
+   "highlights": [
+    "Wohnzimmer-Atmosphäre beim Löwendenkmal",
+    "Hausgemachte Patisserie",
+    "Cocktails am Abend",
+    "Vegane Optionen"
+   ],
+   "fazit": "Lebendiges Kaffeehaus mit Wohnzimmer-Charme, das abends zur Cocktailbar wird. Passt vom Kaffee mit den Eltern bis zum entspannten Date.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/alpineum",
+    "https://www.myswitzerland.com/en-se/experiences/food-wine/restaurant/alpineum-kaffehaus-bar/"
+   ]
+  },
+  {
+   "id": "kaffee-kind",
+   "name": "Kaffee Kind",
+   "kurzname": "Kaffee Kind",
+   "quartett": {
+    "code": "B2",
+    "kategorie": "Hipstermagnet",
+    "name": "Kaffee Kind",
+    "eroeffnung": 2016,
+    "letzteRunde": "02:45",
+    "distanzDowntownM": 1000,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Café-Bar",
+   "kueche": "Pizza, Lasagne, Brezel mit Käse",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 27, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaffee%20Kind%2C%20Baselstrasse%2027%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "So–Do 17–02, Fr–Sa 17–03",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "bier",
+    "cocktails",
+    "dj",
+    "essen",
+    "freunde",
+    "gemuetlich",
+    "gruppe",
+    "guenstig",
+    "lebendig",
+    "raucher",
+    "spaet"
+   ],
+   "highlights": [
+    "Disco-Pizza & Lasagne",
+    "DJs am Wochenende",
+    "Raucherlokal"
+   ],
+   "fazit": "Unprätentiöse, alternative Quartierbar mit Pizza und DJs am Wochenende. Raucherlokal – nichts für Rauchempfindliche oder Kinder.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://inyourpocket.com/switzerland/lucerne/venues/kaffee-kind",
+    "https://speisekarte.menu/restaurants/luzern/kaffee-kind"
+   ]
+  },
+  {
+   "id": "hafenbar-zur-metzgerhalle",
+   "name": "Hafenbar zur Metzgerhalle",
+   "kurzname": "Hafenbar zur Metzgerhalle",
+   "quartett": {
+    "code": "B3",
+    "kategorie": "Hipstermagnet",
+    "name": "Hafenbar zur Metzgerhalle",
+    "eroeffnung": 1906,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 700,
+    "preis": 2,
+    "schlaegerei": 2,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Kleine Snacks, regionale Weine & Craft-Bier",
+   "quartier": "Baselstrasse / Kasernenplatz",
+   "adresse": "Baselstrasse 1, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hafenbar%20zur%20Metzgerhalle%2C%20Baselstrasse%201%2C%206003%20Luzern",
+   "website": "https://hafenbarluzern.ch",
+   "telefon": "+41 78 756 90 83",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Mi–Do 17–00:30, Fr–Sa 17–02 (1. Mo im Monat 18–00:30)",
+   "reservation": "nein",
+   "tags": [
+    "afterwork",
+    "alternativ",
+    "bier",
+    "freunde",
+    "garten",
+    "gemuetlich",
+    "gruppe",
+    "guenstig",
+    "kollegen",
+    "lebendig",
+    "terrasse",
+    "wein"
+   ],
+   "highlights": [
+    "Hamburger Hafenkneipen-Charme",
+    "Kleiner Biergarten",
+    "Hausgemachter Eistee, regionale Weine"
+   ],
+   "fazit": "Holzlastige Hafenkneipe mit Garten, in der sich alle möglichen Leute treffen – gut für Afterwork oder eine gemütliche Gruppe.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/hafenbar-zur-metzgerhalle",
+    "https://www.barnews.ch/en/bars-lokale/hafenbar-zur-metzgerhalle/3410/"
+   ]
+  },
+  {
+   "id": "fritz",
+   "name": "Fritz Bar",
+   "kurzname": "Fritz",
+   "quartett": {
+    "code": "B4",
+    "kategorie": "Hipstermagnet",
+    "name": "Fritz",
+    "eroeffnung": 2023,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 1100,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Cocktailbar",
+   "kueche": "Cocktail-Klassiker",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 42/44, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fritz%20Bar%2C%20Baselstrasse%2042/44%2C%206003%20Luzern",
+   "website": "https://fritzbar.ch",
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Mi–Do 17–01, Fr–Sa 17–02",
+   "reservation": "Unbekannt",
+   "tags": [
+    "cocktails",
+    "date",
+    "dj",
+    "freunde",
+    "gemuetlich",
+    "spaet",
+    "trendig"
+   ],
+   "highlights": [
+    "60er/70er-Wohnzimmer mit Sofas",
+    "Cocktail-Klassiker",
+    "Lokale DJs"
+   ],
+   "fazit": "Rote Wände, Sofas, Klassiker-Cocktails: stimmungsvolle Wohnzimmerbar, sehr gut für ein Date oder einen Drink zu zweit bis viert.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.barnews.ch/en/bars-lokale/fritz-bar-luzern/13067/"
+   ]
+  },
+  {
+   "id": "anfield",
+   "name": "Anfield Pub",
+   "kurzname": "Anfield",
+   "quartett": {
+    "code": "C1",
+    "kategorie": "Spielhölle",
+    "name": "Anfield",
+    "eroeffnung": 2000,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 350,
+    "preis": 2,
+    "schlaegerei": 4,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Pub/Sportbar",
+   "kueche": "Pub-Food",
+   "quartier": "Altstadt / Seehof",
+   "adresse": "Seehofstrasse 7, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anfield%20Pub%2C%20Seehofstrasse%207%2C%206004%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "für Matches empfohlen",
+   "tags": [
+    "bier",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "laut",
+    "lebendig",
+    "party",
+    "spiele",
+    "sport_tv"
+   ],
+   "highlights": [
+    "Fussball live",
+    "Darts/Pub-Atmosphäre"
+   ],
+   "fazit": "Fussball-Pub für Matchabende mit Freunden. Für ruhige Gespräche eher ungeeignet.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.local.ch/de/q/lucerne/bar"
+   ]
+  },
+  {
+   "id": "tresor",
+   "name": "Tresor",
+   "kurzname": "Tresor",
+   "quartett": {
+    "code": "C2",
+    "kategorie": "Spielhölle",
+    "name": "Tresor",
+    "eroeffnung": 2005,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 160,
+    "preis": 2,
+    "schlaegerei": 4,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": true
+   },
+   "status": "geschlossen",
+   "kategorie": "Bar",
+   "kueche": null,
+   "quartier": "Altstadt",
+   "adresse": "Löwengraben 14, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tresor%2C%20L%C3%B6wengraben%2014%2C%206004%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "altstadt",
+    "bier",
+    "guenstig",
+    "party",
+    "spaet"
+   ],
+   "highlights": [
+    "Auf der Karte mit † (geschlossen) markiert"
+   ],
+   "fazit": "Auf der Quartettkarte als geschlossen markiert – nur noch historischer Eintrag.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.local.ch/fr/q/luzern/getraenke"
+   ]
+  },
+  {
+   "id": "casino",
+   "name": "Grand Casino Luzern",
+   "kurzname": "Casino",
+   "quartett": {
+    "code": "C3",
+    "kategorie": "Spielhölle",
+    "name": "Casino",
+    "eroeffnung": 1882,
+    "letzteRunde": "04:45",
+    "distanzDowntownM": 900,
+    "preis": 4,
+    "schlaegerei": 2,
+    "absturz": 2,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Casino/Restaurant/Bar",
+   "kueche": "Mediterran (Olivo), Bistro",
+   "quartier": "Haldenstrasse / Seeufer",
+   "adresse": "Haldenstrasse 6, 6006 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grand%20Casino%20Luzern%2C%20Haldenstrasse%206%2C%206006%20Luzern",
+   "website": "https://www.grandcasinoluzern.ch",
+   "telefon": null,
+   "preisniveau": 3,
+   "oeffnungszeiten": "Täglich bis spät (Details auf Website)",
+   "reservation": "Restaurant: empfohlen",
+   "tags": [
+    "date",
+    "eltern",
+    "essen",
+    "events",
+    "gehoben",
+    "gruppe",
+    "ruhig",
+    "schick",
+    "seesicht",
+    "spaet",
+    "spiele",
+    "terrasse"
+   ],
+   "highlights": [
+    "Spielbank im Neobarock-Bau",
+    "Restaurant Olivo mit Seeterrasse",
+    "Casineum: Shows & Clubnächte"
+   ],
+   "fazit": "Gehobener Abend mit Spieltisch, Seeterrasse und Events – ein Erlebnis für besondere Anlässe (Spielbereich ab 18).",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.local.ch/en/q/lucerna/bar",
+    "https://www.luzern.com/de/event/all-that-she-wants"
+   ]
+  },
+  {
+   "id": "gameorama",
+   "name": "Gameorama Luzern",
+   "kurzname": "Gameorama",
+   "quartett": {
+    "code": "C4",
+    "kategorie": "Spielhölle",
+    "name": "Gameorama",
+    "eroeffnung": 2020,
+    "letzteRunde": "21:45",
+    "distanzDowntownM": 600,
+    "preis": 4,
+    "schlaegerei": 1,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Spielmuseum/Spielcafé",
+   "kueche": "Spielcafé",
+   "quartier": "Hirschengraben / Altstadt-Rand",
+   "adresse": "Hirschengraben 49, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gameorama%20Luzern%2C%20Hirschengraben%2049%2C%206003%20Luzern",
+   "website": "https://gameorama.ch",
+   "telefon": "+41 41 541 76 09",
+   "preisniveau": 3,
+   "oeffnungszeiten": "Museumszeiten, siehe Website",
+   "reservation": "empfohlen (max. ca. 50 Personen)",
+   "tags": [
+    "date",
+    "familie",
+    "freunde",
+    "gehoben",
+    "gruppe",
+    "kinder",
+    "kollegen",
+    "rollstuhl",
+    "ruhig",
+    "spiele",
+    "tagsueber",
+    "teamevent"
+   ],
+   "highlights": [
+    "Flipper & Arcade auf Freispiel",
+    "700+ Brettspiele im Spielcafé",
+    "Escape Games",
+    "Kinder- & familienfreundlich"
+   ],
+   "fazit": "Interaktives Spielmuseum mit Flippern, Arcades und Spielcafé – originell für Familie, Teamevent oder ein verspieltes Date.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/poi/gameorama",
+    "https://www.museums.ch/de/museumsbesuch/museen/museen/gameorama-3015.html"
+   ]
+  },
+  {
+   "id": "jodlerwirt",
+   "name": "Jodlerwirt – die Schlagerbeiz",
+   "kurzname": "Jodlerwirt",
+   "quartett": {
+    "code": "D1",
+    "kategorie": "Bauerntreff",
+    "name": "Jodlerwirt",
+    "eroeffnung": 2016,
+    "letzteRunde": "03:15",
+    "distanzDowntownM": 600,
+    "preis": 2,
+    "schlaegerei": 3,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Restaurant/Schlagerbar",
+   "kueche": "Schweizer Hausmannskost, Poulet",
+   "quartier": "Neustadt / Bahnhof",
+   "adresse": "Rütligasse 4, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jodlerwirt%20%E2%80%93%20die%20Schlagerbeiz%2C%20R%C3%BCtligasse%204%2C%206003%20Luzern",
+   "website": "https://luzern.jodlerwirt.ch",
+   "telefon": "+41 41 240 41 61",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Do–Sa ab 18 Uhr, So/Mo Ruhetag",
+   "reservation": "empfohlen für Gruppen",
+   "tags": [
+    "bier",
+    "essen",
+    "gruppe",
+    "guenstig",
+    "kollegen",
+    "laut",
+    "party",
+    "polterabend",
+    "spaet",
+    "tanzen",
+    "traditionell"
+   ],
+   "highlights": [
+    "Après-Ski in der Stadt",
+    "«Bestes Poulet der Stadt»",
+    "Rütlisaal für bis 120 Gäste"
+   ],
+   "fazit": "Schlager, Poulet und Après-Ski-Stimmung – ideal für feierfreudige Gruppen, Teamabende oder Polterabende.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/jodlerwirt-die-schlagerbeiz-1/",
+    "https://www.eventlocations.com/it/venues/jodlerwirt-rutlisaal-lucerne"
+   ]
+  },
+  {
+   "id": "roadhouse",
+   "name": "Roadhouse",
+   "kurzname": "Roadhouse",
+   "quartett": {
+    "code": "D2",
+    "kategorie": "Bauerntreff",
+    "name": "Roadhouse",
+    "eroeffnung": 2004,
+    "letzteRunde": "06:45",
+    "distanzDowntownM": 550,
+    "preis": 2,
+    "schlaegerei": 4,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar/Club",
+   "kueche": "Italienisch, Snacks",
+   "quartier": "Bahnhof",
+   "adresse": "Pilatusstrasse 1, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Roadhouse%2C%20Pilatusstrasse%201%2C%206003%20Luzern",
+   "website": "https://www.roadhouse.ch",
+   "telefon": "+41 41 220 27 27",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Täglich ab 11 Uhr bis mind. 04 Uhr",
+   "reservation": "nein",
+   "tags": [
+    "bier",
+    "cocktails",
+    "dj",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "laut",
+    "party",
+    "raucher",
+    "spaet",
+    "sport_tv",
+    "tanzen"
+   ],
+   "highlights": [
+    "7 Tage/Woche bis in die Morgenstunden",
+    "Bar, Galerie & Club im UG",
+    "Direkt beim Bahnhof"
+   ],
+   "fazit": "Die Anlaufstelle, wenn alles andere zu ist: Bar, Sport und Party 7 Tage die Woche – laut und lebendig.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/roadhouse",
+    "https://farm.myswitzerland.com/en/kulturschaffende/roadhouse-luzern-luzern_AWjFv9y"
+   ]
+  },
+  {
+   "id": "car-bar-max",
+   "name": "Restaurant & Car-Bar Max",
+   "kurzname": "Car Bar Max",
+   "quartett": {
+    "code": "D3",
+    "kategorie": "Bauerntreff",
+    "name": "Car Bar Max",
+    "eroeffnung": 1995,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 550,
+    "preis": 3,
+    "schlaegerei": 3,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Restaurant/Bar",
+   "kueche": "International, mediterran",
+   "quartier": "Hirschmatt / Neustadt",
+   "adresse": "Sempacherstrasse 3, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurant%20%26%20Car-Bar%20Max%2C%20Sempacherstrasse%203%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Ruhetage So & Mo",
+   "reservation": "empfohlen",
+   "tags": [
+    "cocktails",
+    "essen",
+    "gruppe",
+    "kollegen",
+    "kultig",
+    "lebendig",
+    "party",
+    "spaet"
+   ],
+   "highlights": [
+    "Cadillac in der Bar",
+    "Seit 1995 Essen & Party",
+    "Gruppentauglich"
+   ],
+   "fazit": "Restaurant mit Kult-Cadillac in der Bar: erst essen, dann feiern – gut für Gruppen und Geburtstage.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/restaurant-car-bar-max"
+   ]
+  },
+  {
+   "id": "doorzogli",
+   "name": "Café La Suisse «Doorzögli»",
+   "kurzname": "Doorzögli",
+   "quartett": {
+    "code": "D4",
+    "kategorie": "Bauerntreff",
+    "name": "Doorzögli",
+    "eroeffnung": 1849,
+    "letzteRunde": "23:45",
+    "distanzDowntownM": 130,
+    "preis": 1,
+    "schlaegerei": 2,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Beiz/Café",
+   "kueche": "Traditionell Schweizerisch, grosse Portionen",
+   "quartier": "Altstadt (Stiefelplatz)",
+   "adresse": "Gerbergasse 11, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20La%20Suisse%20%C2%ABDoorz%C3%B6gli%C2%BB%2C%20Gerbergasse%2011%2C%206004%20Luzern",
+   "website": null,
+   "telefon": "+41 41 410 33 32",
+   "preisniveau": 1,
+   "oeffnungszeiten": "Mo–Sa ab 9 Uhr, feiertags ab 14 Uhr",
+   "reservation": "Unbekannt",
+   "tags": [
+    "altstadt",
+    "bier",
+    "essen",
+    "gemuetlich",
+    "guenstig",
+    "kaffee",
+    "kultig",
+    "laut",
+    "party",
+    "raucher",
+    "stammtisch",
+    "terrasse",
+    "traditionell"
+   ],
+   "highlights": [
+    "Urige Altstadtbeiz mit ~40 Plätzen",
+    "Grosse Portionen",
+    "Terrasse am Stiefelplatz"
+   ],
+   "fazit": "Original Luzerner Altstadtbeiz: urig, herzlich, manchmal laut und rauchig – echte Beizenkultur statt Lifestyle.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.guidle.com/en/restaurants/lucerne/cafe-la-suisse-luzern-doorzoegli_AQTUBkn",
+    "https://speisekarte.menu/restaurants/luzern/suisse-2"
+   ]
+  },
+  {
+   "id": "bijou",
+   "name": "Bijou",
+   "kurzname": "Bijou",
+   "quartett": {
+    "code": "E1",
+    "kategorie": "Etablissement",
+    "name": "Bijou",
+    "eroeffnung": 2006,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 3,
+    "preis": 4,
+    "schlaegerei": 4,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": true
+   },
+   "status": "geschlossen",
+   "kategorie": "Bar",
+   "kueche": null,
+   "quartier": "Altstadt (direkt beim Down Town)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bijou%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 3,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "altstadt",
+    "gehoben",
+    "spaet"
+   ],
+   "highlights": [
+    "Auf der Karte mit † (geschlossen) markiert"
+   ],
+   "fazit": "Auf der Quartettkarte als geschlossen markiert – nur noch historischer Eintrag.",
+   "verifiziert": "niedrig",
+   "quellen": []
+  },
+  {
+   "id": "cafe-nizza",
+   "name": "Café Nizza",
+   "kurzname": "Café Nizza",
+   "quartett": {
+    "code": "E2",
+    "kategorie": "Etablissement",
+    "name": "Café Nizza",
+    "eroeffnung": 1994,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 650,
+    "preis": 5,
+    "schlaegerei": 2,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": null,
+   "quartier": "Zentrum (nähe Bahnhof/Jesuitenkirche)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Nizza%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 4,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "cocktails",
+    "gehoben",
+    "ruhig",
+    "schick",
+    "spaet"
+   ],
+   "highlights": [
+    "Laut Gästen etwas grösser als die Milano Bar"
+   ],
+   "fazit": "Klassische Bar im Zentrum, laut Karte teuer, aber friedlich. Genaue Adresse konnte nicht sicher verifiziert werden.",
+   "verifiziert": "niedrig",
+   "quellen": [
+    "https://restaurantguru.it/Milano-Bar-Lucerne"
+   ]
+  },
+  {
+   "id": "milano-bar",
+   "name": "Milano Bar",
+   "kurzname": "Milano Bar",
+   "quartett": {
+    "code": "E3",
+    "kategorie": "Etablissement",
+    "name": "Milano Bar",
+    "eroeffnung": 1998,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 550,
+    "preis": 5,
+    "schlaegerei": 1,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": null,
+   "quartier": "Zentrum (nähe Jesuitenkirche)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Milano%20Bar%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 4,
+   "oeffnungszeiten": "ab ca. 16:30 (laut Restaurantguru)",
+   "reservation": null,
+   "tags": [
+    "cocktails",
+    "gehoben",
+    "ruhig",
+    "solo",
+    "spaet"
+   ],
+   "highlights": [
+    "Ruhige Atmosphäre",
+    "Kompetentes Personal laut Gästen"
+   ],
+   "fazit": "Kleine, ruhige Bar in Zentrumsnähe – eher für einen Drink zu zweit. Adresse nicht sicher verifiziert.",
+   "verifiziert": "niedrig",
+   "quellen": [
+    "https://restaurantguru.it/Milano-Bar-Lucerne"
+   ]
+  },
+  {
+   "id": "krienbruggli",
+   "name": "Bistro Krienbrüggli",
+   "kurzname": "Krienbrüggli",
+   "quartett": {
+    "code": "E4",
+    "kategorie": "Etablissement",
+    "name": "Krienbrüggli",
+    "eroeffnung": 1988,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 500,
+    "preis": 4,
+    "schlaegerei": 2,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bistro/Bar",
+   "kueche": "Sandwiches, Salate, Quiche, Burger; Schweizer Craft-Bier",
+   "quartier": "Altstadt-Rand / Reuss",
+   "adresse": "Burgerstrasse 8, 6003 Luzern (nicht sicher)",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bistro%20Krienbr%C3%BCggli%2C%20Burgerstrasse%208%2C%206003%20Luzern%20%28nicht%20sicher%29",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 3,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": null,
+   "tags": [
+    "bier",
+    "date",
+    "eltern",
+    "essen",
+    "gehoben",
+    "gemuetlich",
+    "kaffee",
+    "ruhig",
+    "spaet",
+    "tagsueber"
+   ],
+   "highlights": [
+    "Ehemalige Rotlicht-Bar, heute Bistro",
+    "Ungewöhnliche Schweizer Biere",
+    "Nähe Reuss"
+   ],
+   "fazit": "Entspanntes Bistro mit Geschichte und ausgefallenem Schweizer Bier – gut für einen ruhigen Drink oder Lunch.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.inyourpocket.com/switzerland/lucerne/venues/bistro-krienbruggli",
+    "https://www.swipein.restaurant/en/restaurant/bistro-krienbruggli-luzern-luzern"
+   ]
+  },
+  {
+   "id": "down-town",
+   "name": "Down Town",
+   "kurzname": "Down Town",
+   "quartett": {
+    "code": "F1",
+    "kategorie": "Rockspelunke",
+    "name": "Down Town",
+    "eroeffnung": 1975,
+    "letzteRunde": "05:45",
+    "distanzDowntownM": 0,
+    "preis": 2,
+    "schlaegerei": 5,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Rockbar",
+   "kueche": "Getränke",
+   "quartier": "Altstadt (Eisengasse)",
+   "adresse": "Eisengasse 11, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Down%20Town%2C%20Eisengasse%2011%2C%206004%20Luzern",
+   "website": null,
+   "telefon": "+41 41 410 22 39",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Di–Mi 15–00:30, Do 15–02:30, Fr–Sa 15–06",
+   "reservation": "nein",
+   "tags": [
+    "altstadt",
+    "bier",
+    "freunde",
+    "guenstig",
+    "kultig",
+    "laut",
+    "party",
+    "raucher",
+    "rock",
+    "spaet"
+   ],
+   "highlights": [
+    "Legendäre Rockbar seit 1975",
+    "Offen, wenn alles andere zu ist",
+    "Rock-DJs"
+   ],
+   "fazit": "Verrauchte Kult-Rockbar in der Altstadt und Referenzpunkt des Quartetts («Down Town Distanz»). Für späte, wilde Nächte.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://inyourpocket.com/lucerne/down-town_139384v",
+    "https://www.myswitzerland.com/en-sg/experiences/food-wine/restaurant/downtown-bar/"
+   ]
+  },
+  {
+   "id": "bruch-brothers",
+   "name": "The Bruch Brothers",
+   "kurzname": "Bruch Brothers",
+   "quartett": {
+    "code": "F2",
+    "kategorie": "Rockspelunke",
+    "name": "Bruch Brothers",
+    "eroeffnung": 2008,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 700,
+    "preis": 2,
+    "schlaegerei": 3,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Rockbar/Pub",
+   "kueche": "Getränke",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 7, 6003 Luzern (nicht sicher)",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Bruch%20Brothers%2C%20Baselstrasse%207%2C%206003%20Luzern%20%28nicht%20sicher%29",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "bier",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "karaoke",
+    "laut",
+    "live_musik",
+    "party",
+    "rock",
+    "spaet",
+    "sport_tv"
+   ],
+   "highlights": [
+    "FC-Luzern-Spiele live",
+    "Danach Rock-DJs, Konzerte, Open Mic",
+    "Eintritt frei"
+   ],
+   "fazit": "Erst Fussball, dann Rock: lange Theke, Konzerte und Karaoke – gut für eine Gruppe, die es laut mag.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.inyourpocket.com/lucerne/the-bruch-brothers_135109v",
+    "https://freizeitmonster.de/blog/bars-luzern"
+   ]
+  },
+  {
+   "id": "madeleine",
+   "name": "Madeleine",
+   "kurzname": "Madeleine",
+   "quartett": {
+    "code": "F3",
+    "kategorie": "Rockspelunke",
+    "name": "Madeleine",
+    "eroeffnung": 2010,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 800,
+    "preis": 3,
+    "schlaegerei": 2,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar/Live-Musik",
+   "kueche": "Bar-Snacks",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 15, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madeleine%2C%20Baselstrasse%2015%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "bier",
+    "cocktails",
+    "date",
+    "freunde",
+    "kultig",
+    "live_musik",
+    "party",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Ehemaliges Erotikkino",
+    "Live-Musik & kleine Tanzfläche",
+    "Künstler- & Musikertreff"
+   ],
+   "fazit": "Charmante Musikbar in einem ehemaligen Kino – Konzerte und Tanzfläche für Leute, die Livemusik lieben.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://freizeitmonster.de/blog/bars-luzern",
+    "https://theculturetrip.com/europe/switzerland/articles/the-10-best-bars-in-lucerne-switzerland"
+   ]
+  },
+  {
+   "id": "bar-58",
+   "name": "Bar 58",
+   "kurzname": "Bar 58",
+   "quartett": {
+    "code": "F4",
+    "kategorie": "Rockspelunke",
+    "name": "Bar 58",
+    "eroeffnung": 2003,
+    "letzteRunde": "02:45",
+    "distanzDowntownM": 650,
+    "preis": 2,
+    "schlaegerei": 2,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Bier (saisonal, regional & international), Wein",
+   "quartier": "Klosterstrasse / Hirschmatt",
+   "adresse": "Klosterstrasse 5, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bar%2058%2C%20Klosterstrasse%205%2C%206003%20Luzern",
+   "website": "https://bar58.ch",
+   "telefon": "+41 76 246 11 82",
+   "preisniveau": 2,
+   "oeffnungszeiten": "So–Mi 20–02, Do–Fr 17–03, Sa 16–03",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "bier",
+    "freunde",
+    "gemuetlich",
+    "guenstig",
+    "kultig",
+    "live_musik",
+    "raucher",
+    "spaet",
+    "wein"
+   ],
+   "highlights": [
+    "Raucherbar mit Klavier & Kerzenlicht",
+    "Gute Bierkarte",
+    "Konzerte"
+   ],
+   "fazit": "Seit über 25 Jahren Wohnstube und Konzertlokal – kerzenbeleuchtet, verraucht, herzlich. Nicht barrierefrei.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/bar-58",
+    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/bar-58/"
+   ]
+  },
+  {
+   "id": "el-cartel",
+   "name": "El Cartel (est. 1968)",
+   "kurzname": "El Cartel",
+   "quartett": {
+    "code": "G1",
+    "kategorie": "Schöneclub",
+    "name": "El Cartel",
+    "eroeffnung": 1968,
+    "letzteRunde": "04:45",
+    "distanzDowntownM": 4200,
+    "preis": 4,
+    "schlaegerei": 4,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Club",
+   "kueche": "Drinks",
+   "quartier": "Emmenbrücke",
+   "adresse": "Emmenweidstrasse 20, 6020 Emmenbrücke",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Cartel%20%28est.%201968%29%2C%20Emmenweidstrasse%2020%2C%206020%20Emmenbr%C3%BCcke",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 3,
+   "oeffnungszeiten": "Wochenende (Details Unbekannt)",
+   "reservation": "nein",
+   "tags": [
+    "gehoben",
+    "gruppe",
+    "latin",
+    "laut",
+    "party",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Latino-Wochenenden",
+    "Früher an der Haldenstrasse (Frigay Night)"
+   ],
+   "fazit": "Partyclub mit Latin-Fokus, inzwischen in Emmenbrücke – für Tanzwütige, nicht für Gespräche.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://luzern.com/en/poi/el-cartel-est-1968",
+    "https://www.inyourpocket.com/lucerne/frigay-night-at-el-cartel_125926v"
+   ]
+  },
+  {
+   "id": "penthouse",
+   "name": "Penthouse Roof Top Bar (Hotel Astoria)",
+   "kurzname": "Penthouse",
+   "quartett": {
+    "code": "G2",
+    "kategorie": "Schöneclub",
+    "name": "Penthouse",
+    "eroeffnung": 1997,
+    "letzteRunde": "03:15",
+    "distanzDowntownM": 650,
+    "preis": 4,
+    "schlaegerei": 3,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Rooftop-Bar",
+   "kueche": "Cocktails",
+   "quartier": "Hirschmatt / Pilatusstrasse",
+   "adresse": "Pilatusstrasse 29, 6002 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Penthouse%20Roof%20Top%20Bar%20%28Hotel%20Astoria%29%2C%20Pilatusstrasse%2029%2C%206002%20Luzern",
+   "website": "https://www.penthouse-luzern.ch",
+   "telefon": "+41 41 226 88 88",
+   "preisniveau": 3,
+   "oeffnungszeiten": "Abends (Details auf Website)",
+   "reservation": "empfohlen",
+   "tags": [
+    "apero",
+    "aussicht",
+    "cocktails",
+    "date",
+    "dj",
+    "gehoben",
+    "gruppe",
+    "schick",
+    "spaet"
+   ],
+   "highlights": [
+    "360°-Blick über Luzern",
+    "Falstaff 89 Punkte",
+    "DJs am Wochenende"
+   ],
+   "fazit": "Rooftop-Bar mit 360°-Aussicht – starke Wahl für ein Date oder einen schicken Apéro.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://wanderlog.com/list/geoCategory/151724",
+    "https://www.falstaff.com/en/restaurants/daniele-winebar-restaurant-lounge-luzern"
+   ]
+  },
+  {
+   "id": "princess",
+   "name": "Princesse The Club",
+   "kurzname": "Princess",
+   "quartett": {
+    "code": "G3",
+    "kategorie": "Schöneclub",
+    "name": "Princess",
+    "eroeffnung": 2013,
+    "letzteRunde": "08:45",
+    "distanzDowntownM": 700,
+    "preis": 4,
+    "schlaegerei": 4,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Club",
+   "kueche": "Drinks",
+   "quartier": "Hirschmatt / Neustadt",
+   "adresse": "Hallwilerweg 14, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Princesse%20The%20Club%2C%20Hallwilerweg%2014%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 3,
+   "oeffnungszeiten": "Wochenende bis in den Morgen (laut Karte bis 08:45)",
+   "reservation": "nein",
+   "tags": [
+    "gehoben",
+    "guenstig",
+    "jung",
+    "laut",
+    "party",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Afterhour-Charakter",
+    "Junges Publikum"
+   ],
+   "fazit": "Club für sehr lange Nächte mit eher jungem Publikum.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.airbnb.com/things-to-do/places/2dad61aa-f780-450c-bf47-c1ccafdd8075"
+   ]
+  },
+  {
+   "id": "suite",
+   "name": "Suite Rooftop Lounge & Bar",
+   "kurzname": "Suite",
+   "quartett": {
+    "code": "G4",
+    "kategorie": "Schöneclub",
+    "name": "Suite",
+    "eroeffnung": 2008,
+    "letzteRunde": "02:45",
+    "distanzDowntownM": 650,
+    "preis": 5,
+    "schlaegerei": 2,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Rooftop-Lounge",
+   "kueche": "Cocktails, Lounge-Food",
+   "quartier": "Bahnhof",
+   "adresse": "Pilatusstrasse 1, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suite%20Rooftop%20Lounge%20%26%20Bar%2C%20Pilatusstrasse%201%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 4,
+   "oeffnungszeiten": "Abends (Details Unbekannt)",
+   "reservation": "empfohlen",
+   "tags": [
+    "apero",
+    "aussicht",
+    "cocktails",
+    "date",
+    "dj",
+    "gehoben",
+    "schick",
+    "seesicht",
+    "spaet"
+   ],
+   "highlights": [
+    "Aussicht über Stadt, See & Berge",
+    "Lounge-Atmosphäre"
+   ],
+   "fazit": "Elegante Rooftop-Lounge beim Bahnhof mit Blick auf See und Berge – für Apéro mit Aussicht oder ein schickes Date.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.falstaff.com/de/listings/die-besten-bars-in-luzern",
+    "https://www.local.ch/it/q/lucerna/bar-caffe"
+   ]
+  },
+  {
+   "id": "sedel",
+   "name": "Sedel",
+   "kurzname": "Sedel",
+   "quartett": {
+    "code": "H1",
+    "kategorie": "Opiumhöhle",
+    "name": "Sedel",
+    "eroeffnung": 1981,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 2100,
+    "preis": 1,
+    "schlaegerei": 1,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Club/Konzertlokal",
+   "kueche": "Getränke",
+   "quartier": "Sedel (Stadtrand, ~2 km)",
+   "adresse": "Sedelstrasse, 6006 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sedel%2C%20Sedelstrasse%2C%206006%20Luzern",
+   "website": "https://www.sedel.ch",
+   "telefon": null,
+   "preisniveau": 1,
+   "oeffnungszeiten": "Event-abhängig",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "guenstig",
+    "kultig",
+    "live_musik",
+    "party",
+    "rock",
+    "spaet"
+   ],
+   "highlights": [
+    "Ehemaliges Gefängnis/Bandräume",
+    "Treff der Luzerner Musikszene"
+   ],
+   "fazit": "Rohes Konzertlokal im Proberaumzentrum – Pflicht für Fans von Rock, Punk und Underground.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/en/poi/sedel"
+   ]
+  },
+  {
+   "id": "kegelbahn",
+   "name": "Klub Kegelbahn",
+   "kurzname": "Kegelbahn",
+   "quartett": {
+    "code": "H2",
+    "kategorie": "Opiumhöhle",
+    "name": "Kegelbahn",
+    "eroeffnung": 2013,
+    "letzteRunde": "05:45",
+    "distanzDowntownM": 1000,
+    "preis": 3,
+    "schlaegerei": 2,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Club",
+   "kueche": "Drinks",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 24, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Klub%20Kegelbahn%2C%20Baselstrasse%2024%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Wochenende (Details Unbekannt)",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "laut",
+    "party",
+    "spaet",
+    "tanzen",
+    "techno"
+   ],
+   "highlights": [
+    "Ehemalige Kegelhalle",
+    "Techno & House",
+    "Schwesterlokal des Kaffee Kind"
+   ],
+   "fazit": "Kleiner Elektro-Club in einer alten Kegelbahn – für Techno-Nächte an der Baselstrasse.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.inyourpocket.com/klub-kegelbahn_125907v"
+   ]
+  },
+  {
+   "id": "uferlos",
+   "name": "Uferlos",
+   "kurzname": "Uferlos",
+   "quartett": {
+    "code": "H3",
+    "kategorie": "Opiumhöhle",
+    "name": "Uferlos",
+    "eroeffnung": 1995,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 1700,
+    "preis": 2,
+    "schlaegerei": 2,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": true
+   },
+   "status": "geschlossen",
+   "kategorie": "Club",
+   "kueche": null,
+   "quartier": "Unbekannt",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uferlos%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "guenstig",
+    "party",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Auf der Karte mit † (geschlossen) markiert",
+    "Früher queere Partys (Kopfkino)"
+   ],
+   "fazit": "Auf der Quartettkarte als geschlossen markiert – nur noch historischer Eintrag.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.inyourpocket.com/lucerne/queer-lucerne/cafes-bars-parties"
+   ]
+  },
+  {
+   "id": "kiosk",
+   "name": "Kiosk Club",
+   "kurzname": "Kiosk",
+   "quartett": {
+    "code": "H4",
+    "kategorie": "Opiumhöhle",
+    "name": "Kiosk",
+    "eroeffnung": 2024,
+    "letzteRunde": "05:45",
+    "distanzDowntownM": 1100,
+    "preis": 2,
+    "schlaegerei": 2,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Club",
+   "kueche": "Drinks",
+   "quartier": "Baselstrasse / Untergrund",
+   "adresse": "Baselstrasse 42, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiosk%20Club%2C%20Baselstrasse%2042%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Event-abhängig",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "guenstig",
+    "party",
+    "spaet",
+    "tanzen",
+    "techno"
+   ],
+   "highlights": [
+    "Kuratierte Elektro-Partys",
+    "Betrieben von Uferlos-Urgestein Guy De Prà"
+   ],
+   "fazit": "Junger Elektro-Club (seit 2024) an der Baselstrasse mit sorgfältig kuratierten Partys.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://eventfrog.at/en/p/party/electro/lunatica-im-kiosk-7300153496896061006.html",
+    "https://eventfrog.at/en/p/party/house-techno/groove-all-night-long-7398768541942424551.html"
+   ]
+  },
+  {
+   "id": "neubad",
+   "name": "Neubad (Bistro & Kulturzentrum)",
+   "kurzname": "Neubad",
+   "quartett": {
+    "code": "I1",
+    "kategorie": "Subventionsburg",
+    "name": "Neubad",
+    "eroeffnung": 2013,
+    "letzteRunde": "00:15",
+    "distanzDowntownM": 1500,
+    "preis": 2,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Kulturzentrum/Bistro",
+   "kueche": "Bistro, vegetarisch",
+   "quartier": "Obergrund / Bireggstrasse",
+   "adresse": "Bireggstrasse 36, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Neubad%20%28Bistro%20%26%20Kulturzentrum%29%2C%20Bireggstrasse%2036%2C%206003%20Luzern",
+   "website": "https://neubad.org",
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt (Bistro tagsüber & abends)",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "brunch",
+    "essen",
+    "familie",
+    "gemuetlich",
+    "gruppe",
+    "guenstig",
+    "kaffee",
+    "kollegen",
+    "kultur",
+    "laptop",
+    "tagsueber"
+   ],
+   "highlights": [
+    "Ehemaliges Hallenbad",
+    "Bistro mit Brunch",
+    "Kultur & Coworking"
+   ],
+   "fazit": "Kulturzentrum im alten Hallenbad mit Bistro – entspannt für Brunch, Laptop-Nachmittag oder Gruppen.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://freizeitmonster.de/blog/weinlokale-horw",
+    "https://www.airbnb.com/things-to-do/places/a9944cee-60ab-41e4-962f-f9ccd79169b8"
+   ]
+  },
+  {
+   "id": "schuur",
+   "name": "Konzerthaus Schüür",
+   "kurzname": "Schüür",
+   "quartett": {
+    "code": "I2",
+    "kategorie": "Subventionsburg",
+    "name": "Schüür",
+    "eroeffnung": 1992,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 1200,
+    "preis": 2,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Konzerthaus",
+   "kueche": "Getränke",
+   "quartier": "Tribschen / Bahnhof Süd",
+   "adresse": "Tribschenstrasse 1, 6005 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Konzerthaus%20Sch%C3%BC%C3%BCr%2C%20Tribschenstrasse%201%2C%206005%20Luzern",
+   "website": "https://www.schuur.ch",
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Event-abhängig",
+   "reservation": "Tickets",
+   "tags": [
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "live_musik",
+    "party",
+    "rock",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Konzerte & Partys",
+    "Nähe Bahnhof"
+   ],
+   "fazit": "Luzerns Konzerthaus für Bands und Partys – Programm checken und Tickets sichern.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.inyourpocket.com/lucerne/Nightlife/live-music-venues"
+   ]
+  },
+  {
+   "id": "treibhaus",
+   "name": "Jugendkulturhaus Treibhaus",
+   "kurzname": "Treibhaus",
+   "quartett": {
+    "code": "I3",
+    "kategorie": "Subventionsburg",
+    "name": "Treibhaus",
+    "eroeffnung": 2004,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 1900,
+    "preis": 2,
+    "schlaegerei": 2,
+    "absturz": 2,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Kulturhaus/Bar",
+   "kueche": "Bar, Snacks",
+   "quartier": "Tribschen",
+   "adresse": "Spelteriniweg 4, 6005 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jugendkulturhaus%20Treibhaus%2C%20Spelteriniweg%204%2C%206005%20Luzern",
+   "website": "https://www.treibhausluzern.ch",
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Event-abhängig",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "cocktails",
+    "guenstig",
+    "jung",
+    "live_musik",
+    "ruhig",
+    "spaet",
+    "terrasse"
+   ],
+   "highlights": [
+    "Jugendkulturhaus",
+    "Konzerte & Bar"
+   ],
+   "fazit": "Junges Kulturhaus mit Konzerten und günstiger Bar.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://freizeitmonster.de/blog/weinlokale-horw"
+   ]
+  },
+  {
+   "id": "sudpol",
+   "name": "Südpol",
+   "kurzname": "Südpol",
+   "quartett": {
+    "code": "I4",
+    "kategorie": "Subventionsburg",
+    "name": "Südpol",
+    "eroeffnung": 2008,
+    "letzteRunde": "00:15",
+    "distanzDowntownM": 2500,
+    "preis": 2,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Kulturzentrum",
+   "kueche": "Restaurant/Bar",
+   "quartier": "Kriens",
+   "adresse": "Arsenalstrasse 28, 6010 Kriens",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=S%C3%BCdpol%2C%20Arsenalstrasse%2028%2C%206010%20Kriens",
+   "website": "https://www.sudpol.ch",
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Event-abhängig",
+   "reservation": "Tickets",
+   "tags": [
+    "alternativ",
+    "essen",
+    "familie",
+    "gruppe",
+    "guenstig",
+    "kultur",
+    "live_musik",
+    "tanzen"
+   ],
+   "highlights": [
+    "Theater, Tanz, Konzerte",
+    "Restaurant & Bar"
+   ],
+   "fazit": "Grosses Kulturzentrum in Kriens – Kultur-Abend mit Essen, auch mit Eltern möglich.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.inyourpocket.com/lucerne/Nightlife/live-music-venues"
+   ]
+  },
+  {
+   "id": "storchen",
+   "name": "Storchen Restaurant & Weinbar",
+   "kurzname": "Storchen",
+   "quartett": {
+    "code": "J1",
+    "kategorie": "Güügelkabinett",
+    "name": "Storchen",
+    "eroeffnung": 1873,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 110,
+    "preis": 4,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Weinbar/Restaurant",
+   "kueche": "Mediterrane Tapas, vegan/vegetarisch",
+   "quartier": "Altstadt (Kornmarkt)",
+   "adresse": "Kornmarkt 9, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Storchen%20Restaurant%20%26%20Weinbar%2C%20Kornmarkt%209%2C%206004%20Luzern",
+   "website": "https://storchen-weinbar.ch",
+   "telefon": "+41 41 410 60 20",
+   "preisniveau": 3,
+   "oeffnungszeiten": "Di 14–00:30, Mi–Fr 11:30–00:30, Sa 9–00:30",
+   "reservation": "empfohlen",
+   "tags": [
+    "altstadt",
+    "apero",
+    "date",
+    "eltern",
+    "essen",
+    "gehoben",
+    "gemuetlich",
+    "gruppe",
+    "kollegen",
+    "ruhig",
+    "vegan",
+    "wein"
+   ],
+   "highlights": [
+    "Falstaff 93 Punkte (Weinbar)",
+    "Tapas & Top-Weinsortiment",
+    "Mitten in der Altstadt"
+   ],
+   "fazit": "Herzliche Weinbar mit Tapas am Kornmarkt – stark für ein Date, Apéro mit Kollegen oder Wein mit den Eltern.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/storchen-restaurant-weinbar-luzern",
+    "https://www.falstaff.com/en/winebars/storchen-weinbar"
+   ]
+  },
+  {
+   "id": "la-bonne-cave",
+   "name": "La Bonne Cave (Schuler Weinbar)",
+   "kurzname": "La Bonne Cave",
+   "quartett": {
+    "code": "J2",
+    "kategorie": "Güügelkabinett",
+    "name": "La Bonne Cave",
+    "eroeffnung": 2022,
+    "letzteRunde": "00:15",
+    "distanzDowntownM": 190,
+    "preis": 4,
+    "schlaegerei": 1,
+    "absturz": 2,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Weinbar/Restaurant",
+   "kueche": "Weinbar-Küche, Platten, Pinsa",
+   "quartier": "Altstadt (Rathausquai)",
+   "adresse": "Rathausquai 1, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La%20Bonne%20Cave%20%28Schuler%20Weinbar%29%2C%20Rathausquai%201%2C%206004%20Luzern",
+   "website": null,
+   "telefon": "+41 41 410 45 16",
+   "preisniveau": 3,
+   "oeffnungszeiten": "Mo–Di 11:30–21:30, Mi–Do 11:30–22:30, Fr 11:30–23:30, Sa 9–23:30, So 11:30–20",
+   "reservation": "empfohlen",
+   "tags": [
+    "altstadt",
+    "date",
+    "eltern",
+    "essen",
+    "gehoben",
+    "gemuetlich",
+    "kollegen",
+    "mittag",
+    "ruhig",
+    "terrasse",
+    "wein"
+   ],
+   "highlights": [
+    "Mittelalterliches Gewölbe",
+    "Star Wine List White Star",
+    "Bei der Kapellbrücke"
+   ],
+   "fazit": "Gewölbekeller-Weinbar an der Kapellbrücke mit ruhiger Gesprächsatmosphäre – ideal für Eltern oder ein Date.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://starwinelist.com/wine-place/la-bonne-cave",
+    "https://www.enprimeurclub.com/bars/la-bonne-cave-luzern-lucerne-bar"
+   ]
+  },
+  {
+   "id": "gardist",
+   "name": "GARDIST Weinbar",
+   "kurzname": "Gardist",
+   "quartett": {
+    "code": "J3",
+    "kategorie": "Güügelkabinett",
+    "name": "Gardist",
+    "eroeffnung": 2017,
+    "letzteRunde": "00:15",
+    "distanzDowntownM": 1500,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Weinbar",
+   "kueche": "Antipasti, Aufschnitt, Schokolade",
+   "quartier": "Obergrund / Paulusplatz",
+   "adresse": "Bireggstrasse 20A, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=GARDIST%20Weinbar%2C%20Bireggstrasse%2020A%2C%206003%20Luzern",
+   "website": null,
+   "telefon": "+41 79 814 22 22",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "empfohlen (klein)",
+   "tags": [
+    "apero",
+    "date",
+    "eltern",
+    "gemuetlich",
+    "ruhig",
+    "wein"
+   ],
+   "highlights": [
+    "120+ ausgewählte Weine",
+    "Klein & charmant"
+   ],
+   "fazit": "Kleine, feine Weinbar mit über 120 Weinen – perfekt für ein ruhiges Date. Für Gruppen vorher anrufen.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://inyourpocket.com/lucerne/gardist_159435v",
+    "https://tripaligner.com/countries/switzerland-14/destinations/luzern-1187/places/gardist-13129904"
+   ]
+  },
+  {
+   "id": "liebenau",
+   "name": "Liebenau • Bar • Fein • Wein",
+   "kurzname": "Liebenau",
+   "quartett": {
+    "code": "J4",
+    "kategorie": "Güügelkabinett",
+    "name": "Liebenau",
+    "eroeffnung": 2020,
+    "letzteRunde": "00:15",
+    "distanzDowntownM": 500,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Weinbar",
+   "kueche": "Kleine Küche, lokales Bier",
+   "quartier": "Zentrum (an ruhigem Platz)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Liebenau%20%E2%80%A2%20Bar%20%E2%80%A2%20Fein%20%E2%80%A2%20Wein%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Di–Do 16–22, Fr 16–00:30, Sa 14–00:30",
+   "reservation": "Unbekannt",
+   "tags": [
+    "apero",
+    "bier",
+    "date",
+    "eltern",
+    "gemuetlich",
+    "ruhig",
+    "terrasse",
+    "wein"
+   ],
+   "highlights": [
+    "Ruhiger Platz mit Kirchenblick",
+    "Sehr herzlicher Gastgeber",
+    "Terrasse"
+   ],
+   "fazit": "Versteckte Weinbar an einem ruhigen Platz mit herzlicher Gastgeberschaft – entspannt für Date oder Apéro.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/liebenau-bar/",
+    "https://wanderlog.com/place/details/8166781/liebenau--bar--fein--wein"
+   ]
+  },
+  {
+   "id": "rathaus-brauerei",
+   "name": "Rathaus Brauerei",
+   "kurzname": "Rathaus Brauerei",
+   "quartett": {
+    "code": "K1",
+    "kategorie": "Wampenhalle",
+    "name": "Rathaus Brauerei",
+    "eroeffnung": 1998,
+    "letzteRunde": "23:15",
+    "distanzDowntownM": 120,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Brauereirestaurant",
+   "kueche": "Schweizer Küche, Hausbier",
+   "quartier": "Altstadt (Reuss)",
+   "adresse": "Unter der Egg 2, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rathaus%20Brauerei%2C%20Unter%20der%20Egg%202%2C%206004%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Täglich (Details Unbekannt)",
+   "reservation": "empfohlen",
+   "tags": [
+    "altstadt",
+    "bier",
+    "eltern",
+    "essen",
+    "familie",
+    "gemuetlich",
+    "gruppe",
+    "kollegen",
+    "terrasse",
+    "touristisch",
+    "traditionell"
+   ],
+   "highlights": [
+    "Hausgebrautes Bier",
+    "Gewölbe unter dem Rathaus",
+    "Terrasse an der Reuss"
+   ],
+   "fazit": "Hausbrauerei unter dem Rathaus mit grossen Tischen – sehr gut für Gruppen und Familienessen.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.inyourpocket.com/73822f",
+    "https://www.falstaff.com/en/winebars/storchen-weinbar"
+   ]
+  },
+  {
+   "id": "mr-pickwick-pub",
+   "name": "Mr. Pickwick Pub",
+   "kurzname": "Mr. Pickwick Pub",
+   "quartett": {
+    "code": "K2",
+    "kategorie": "Wampenhalle",
+    "name": "Mr. Pickwick Pub",
+    "eroeffnung": 1968,
+    "letzteRunde": "23:45",
+    "distanzDowntownM": 150,
+    "preis": 5,
+    "schlaegerei": 3,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Pub",
+   "kueche": "Pub-Food",
+   "quartier": "Altstadt (Rathausquai)",
+   "adresse": "Rathausquai 6, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mr.%20Pickwick%20Pub%2C%20Rathausquai%206%2C%206004%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 4,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "afterwork",
+    "altstadt",
+    "bier",
+    "freunde",
+    "gehoben",
+    "gruppe",
+    "kollegen",
+    "lebendig",
+    "seesicht",
+    "sport_tv",
+    "terrasse"
+   ],
+   "highlights": [
+    "British way of life",
+    "Terrasse am Wasser",
+    "Sport-TV"
+   ],
+   "fazit": "Britischer Pub direkt am Wasser – Pint, Sport und Terrasse für unkomplizierte Runden.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/mr-pickwick-pub"
+   ]
+  },
+  {
+   "id": "shamrock",
+   "name": "Shamrock Irish Pub",
+   "kurzname": "Shamrock",
+   "quartett": {
+    "code": "K3",
+    "kategorie": "Wampenhalle",
+    "name": "Shamrock",
+    "eroeffnung": 2009,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 270,
+    "preis": 3,
+    "schlaegerei": 2,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Pub",
+   "kueche": "International",
+   "quartier": "Altstadt (ca. 270 m vom Down Town)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shamrock%20Irish%20Pub%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "altstadt",
+    "bier",
+    "freunde",
+    "gruppe",
+    "lebendig",
+    "live_musik",
+    "party",
+    "quiz",
+    "sport_tv",
+    "terrasse"
+   ],
+   "highlights": [
+    "Pub-Quiz",
+    "Live-Musik",
+    "Sportübertragungen"
+   ],
+   "fazit": "Irish Pub mit Quiz, Livemusik und Sport – gesellig für Gruppen.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/shamrock-irish-pub"
+   ]
+  },
+  {
+   "id": "bierliebe-friends",
+   "name": "Bierliebe & Friends",
+   "kurzname": "Bierliebe & Friends",
+   "quartett": {
+    "code": "K4",
+    "kategorie": "Wampenhalle",
+    "name": "Bierliebe & Friends",
+    "eroeffnung": 2019,
+    "letzteRunde": "00:15",
+    "distanzDowntownM": 130,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 2,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar/Restaurant",
+   "kueche": "Craft-Bier, Burger/Grill, vegan & vegetarisch",
+   "quartier": "Altstadt (Rathausquai)",
+   "adresse": "Rathausquai 10, 6002 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bierliebe%20%26%20Friends%2C%20Rathausquai%2010%2C%206002%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "So–Mi 11:30–23, Do–Sa 11:30–00:30",
+   "reservation": "empfohlen für Gruppen",
+   "tags": [
+    "afterwork",
+    "altstadt",
+    "bier",
+    "eltern",
+    "essen",
+    "freunde",
+    "gemuetlich",
+    "gruppe",
+    "kollegen",
+    "ruhig",
+    "terrasse",
+    "vegan"
+   ],
+   "highlights": [
+    "Grosse Bierauswahl",
+    "Vegane & vegetarische Optionen",
+    "Mitten in der Altstadt"
+   ],
+   "fazit": "Craft-Bier-Bar mit guter Küche am Rathausquai – ideal für eine gemütliche Runde mit Kollegen oder Freunden.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/bierliebe-friends"
+   ]
+  },
+  {
+   "id": "houdini",
+   "name": "Houdini",
+   "kurzname": "Houdini",
+   "quartett": {
+    "code": "L1",
+    "kategorie": "Onkolounge",
+    "name": "Houdini",
+    "eroeffnung": 2014,
+    "letzteRunde": "23:45",
+    "distanzDowntownM": 950,
+    "preis": 2,
+    "schlaegerei": 1,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Café/Bar/Kultur",
+   "kueche": "Kleine Snacks",
+   "quartier": "Neustadt",
+   "adresse": "Winkelriedstrasse 64, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Houdini%2C%20Winkelriedstrasse%2064%2C%206003%20Luzern",
+   "website": null,
+   "telefon": "+41 41 210 06 81",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "date",
+    "eltern",
+    "gemuetlich",
+    "guenstig",
+    "kaffee",
+    "kultur",
+    "laptop",
+    "ruhig",
+    "terrasse"
+   ],
+   "highlights": [
+    "Bar, Café & Kulturlokal",
+    "Klein & freundlich"
+   ],
+   "fazit": "Kleines, freundliches Café-Bar-Kulturlokal in der Neustadt – ruhig genug für gute Gespräche.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://inyourpocket.com/lucerne/houdini_162013v"
+   ]
+  },
+  {
+   "id": "haifish-bar",
+   "name": "Haifish Bar",
+   "kurzname": "Haifish Bar",
+   "quartett": {
+    "code": "L2",
+    "kategorie": "Onkolounge",
+    "name": "Haifish Bar",
+    "eroeffnung": 1999,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 900,
+    "preis": 2,
+    "schlaegerei": 2,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Getränke",
+   "quartier": "Obergrund",
+   "adresse": "Obergrundstrasse 17, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Haifish%20Bar%2C%20Obergrundstrasse%2017%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "bier",
+    "freunde",
+    "gemuetlich",
+    "guenstig",
+    "kultig",
+    "solo",
+    "spaet"
+   ],
+   "highlights": [
+    "Entspannte Quartierbar",
+    "Plaudern an der Theke"
+   ],
+   "fazit": "Unprätentiöse Bar zum Plaudern mit Locals an der Theke.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.inyourpocket.com/lucerne/haifish-bar_143516v"
+   ]
+  },
+  {
+   "id": "helvetia-bar",
+   "name": "Helvetia (Bar/Restaurant)",
+   "kurzname": "Helvetia Bar",
+   "quartett": {
+    "code": "L3",
+    "kategorie": "Onkolounge",
+    "name": "Helvetia Bar",
+    "eroeffnung": 1899,
+    "letzteRunde": "23:45",
+    "distanzDowntownM": 1000,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 2,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar/Restaurant",
+   "kueche": "Unbekannt",
+   "quartier": "Hirschmatt (Helvetiaplatz)",
+   "adresse": "Waldstätterstrasse 9, 6003 Luzern (nicht verifiziert)",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Helvetia%20%28Bar/Restaurant%29%2C%20Waldst%C3%A4tterstrasse%209%2C%206003%20Luzern%20%28nicht%20verifiziert%29",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": null,
+   "tags": [
+    "bier",
+    "eltern",
+    "gemuetlich",
+    "ruhig",
+    "traditionell",
+    "wein"
+   ],
+   "highlights": [
+    "Historisches Lokal (seit 1899)",
+    "Ruhig laut Karte"
+   ],
+   "fazit": "Traditionsreiches, ruhiges Lokal laut Quartettkarte. Adresse und Details online nicht sicher verifiziert.",
+   "verifiziert": "niedrig",
+   "quellen": []
+  },
+  {
+   "id": "bar-berlin",
+   "name": "Bar Berlin",
+   "kurzname": "Bar Berlin",
+   "quartett": {
+    "code": "L4",
+    "kategorie": "Onkolounge",
+    "name": "Bar Berlin",
+    "eroeffnung": 2017,
+    "letzteRunde": "03:15",
+    "distanzDowntownM": 1200,
+    "preis": 2,
+    "schlaegerei": 3,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar/Pub",
+   "kueche": "Getränke",
+   "quartier": "Neustadt",
+   "adresse": "Neustadtstrasse 14, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bar%20Berlin%2C%20Neustadtstrasse%2014%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "bier",
+    "freunde",
+    "gemuetlich",
+    "gruppe",
+    "guenstig",
+    "party",
+    "spaet",
+    "terrasse"
+   ],
+   "highlights": [
+    "Lange Terrasse mit Giraffen-Statue",
+    "Gemütliches Interieur"
+   ],
+   "fazit": "Gemütliche Neustadt-Bar mit langer Terrasse – leicht, hier neue Leute kennenzulernen.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.inyourpocket.com/Switzerland/lucerne/venues/bar-berlin",
+    "https://www.inyourpocket.com/73822f"
+   ]
+  },
+  {
+   "id": "stadtkeller",
+   "name": "Stadtkeller",
+   "kurzname": "Stadtkeller",
+   "quartett": {
+    "code": "M1",
+    "kategorie": "Boomerzentrale",
+    "name": "Stadtkeller",
+    "eroeffnung": 1876,
+    "letzteRunde": "22:45",
+    "distanzDowntownM": 92,
+    "preis": 3,
+    "schlaegerei": 1,
+    "absturz": 2,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Restaurant/Folkloreshow",
+   "kueche": "Schweizer Küche, Fondue",
+   "quartier": "Altstadt (Sternenplatz)",
+   "adresse": "Sternenplatz 3, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stadtkeller%2C%20Sternenplatz%203%2C%206004%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "empfohlen",
+   "tags": [
+    "altstadt",
+    "eltern",
+    "essen",
+    "familie",
+    "gruppe",
+    "live_musik",
+    "ruhig",
+    "show",
+    "touristisch",
+    "traditionell"
+   ],
+   "highlights": [
+    "Folklore-Show mit Jodeln & Alphorn",
+    "Schweizer Spezialitäten"
+   ],
+   "fazit": "Swiss-Folklore-Dinner mitten in der Altstadt – touristisch, aber unterhaltsam mit Eltern oder Besuch.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.inyourpocket.com/switzerland/lucerne/nightlife"
+   ]
+  },
+  {
+   "id": "tschuppi-s",
+   "name": "Tschuppi's Wonderbar",
+   "kurzname": "Tschuppi's",
+   "quartett": {
+    "code": "M2",
+    "kategorie": "Boomerzentrale",
+    "name": "Tschuppi's",
+    "eroeffnung": 2003,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 550,
+    "preis": 2,
+    "schlaegerei": 4,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Getränke",
+   "quartier": "Hirschmatt / Burgerstrasse",
+   "adresse": "Burgerstrasse 21, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tschuppi%27s%20Wonderbar%2C%20Burgerstrasse%2021%2C%206003%20Luzern",
+   "website": "https://wonder-bar.ch",
+   "telefon": "+41 41 211 11 13",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Mo–Mi 17–00:30, Do 17–01, Fr 16–02, Sa 14–02, So 16–00:30",
+   "reservation": "nein",
+   "tags": [
+    "bier",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "kultig",
+    "laut",
+    "lebendig",
+    "party",
+    "spaet",
+    "sport_tv"
+   ],
+   "highlights": [
+    "Sport & Kultur",
+    "Alle Altersgruppen"
+   ],
+   "fazit": "Kultige Sport- und Quartierbar, in der sich alle Generationen treffen – laut und gesellig.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/tschuppis-wonderbar/"
+   ]
+  },
+  {
+   "id": "magdi",
+   "name": "St. Magdalena «Magdi» – Beiz & Bar",
+   "kurzname": "Magdi",
+   "quartett": {
+    "code": "M3",
+    "kategorie": "Boomerzentrale",
+    "name": "Magdi",
+    "eroeffnung": 1803,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 19,
+    "preis": 2,
+    "schlaegerei": 2,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Beiz/Bar",
+   "kueche": "Regional, Mittagsmenü, Charcuterie",
+   "quartier": "Altstadt (Eisengasse)",
+   "adresse": "Eisengasse 5/7, 6004 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=St.%20Magdalena%20%C2%ABMagdi%C2%BB%20%E2%80%93%20Beiz%20%26%20Bar%2C%20Eisengasse%205/7%2C%206004%20Luzern",
+   "website": "https://magdi-luzern.ch",
+   "telefon": "+41 41 410 42 78",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Beiz: Mi–Fr 11:30–14 & 18:15–23, Sa 18:15–23:30; Bar abends länger",
+   "reservation": "empfohlen (Beiz)",
+   "tags": [
+    "altstadt",
+    "bier",
+    "date",
+    "essen",
+    "freunde",
+    "gemuetlich",
+    "guenstig",
+    "kultig",
+    "party",
+    "raucher",
+    "traditionell",
+    "wein"
+   ],
+   "highlights": [
+    "Älteste Bar Luzerns (über 200 Jahre)",
+    "Beiz im 2. Stock",
+    "Filmabende & Ausstellungen"
+   ],
+   "fazit": "Über 200 Jahre alte Kultbar mit Beiz im Obergeschoss – Charakter pur, Reservation fürs Essen ratsam.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.inyourpocket.com/lucerne/stmagdalena_124856v",
+    "https://www.myswitzerland.com/en-au/experiences/food-wine/restaurant/magdi-beiz/"
+   ]
+  },
+  {
+   "id": "ravioli-bar",
+   "name": "Raviolibar",
+   "kurzname": "Ravioli Bar",
+   "quartett": {
+    "code": "M4",
+    "kategorie": "Boomerzentrale",
+    "name": "Ravioli Bar",
+    "eroeffnung": 2017,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 550,
+    "preis": 2,
+    "schlaegerei": 1,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Ravioli & Getränke",
+   "quartier": "Hirschmatt",
+   "adresse": "Hirschmattstrasse 13, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raviolibar%2C%20Hirschmattstrasse%2013%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "bier",
+    "essen",
+    "fasnacht",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "lebendig",
+    "party",
+    "spaet"
+   ],
+   "highlights": [
+    "Von Fasnachtsfreunden gegründet",
+    "Ravioli zum Drink"
+   ],
+   "fazit": "Bar von Fasnächtlern mit Ravioli – lockere Stimmung für Freunde.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.inyourpocket.com/73827f",
+    "https://www.local.ch/fr/q/luzern/getraenke"
+   ]
+  },
+  {
+   "id": "bruch-bar",
+   "name": "Bruch Bar",
+   "kurzname": "Bruch Bar",
+   "quartett": {
+    "code": "N1",
+    "kategorie": "Diasporataverne",
+    "name": "Bruch Bar",
+    "eroeffnung": 2008,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 750,
+    "preis": 1,
+    "schlaegerei": 2,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Unbekannt",
+   "quartier": "Bruchquartier",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bruch%20Bar%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 1,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "bier",
+    "freunde",
+    "guenstig",
+    "party",
+    "spaet",
+    "sport_tv"
+   ],
+   "highlights": [
+    "Sehr günstig laut Karte"
+   ],
+   "fazit": "Günstige Quartierbar im Bruch; online nur wenig verifizierbar.",
+   "verifiziert": "niedrig",
+   "quellen": []
+  },
+  {
+   "id": "bei-miguel",
+   "name": "Bar bei Miguel",
+   "kurzname": "bei Miguel",
+   "quartett": {
+    "code": "N2",
+    "kategorie": "Diasporataverne",
+    "name": "bei Miguel",
+    "eroeffnung": 2008,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 900,
+    "preis": 2,
+    "schlaegerei": 1,
+    "absturz": 2,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Getränke",
+   "quartier": "Bruchquartier",
+   "adresse": "Bruchstrasse 70, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bar%20bei%20Miguel%2C%20Bruchstrasse%2070%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Unbekannt",
+   "reservation": "nein",
+   "tags": [
+    "afterwork",
+    "bier",
+    "freunde",
+    "gemuetlich",
+    "gruppe",
+    "guenstig",
+    "kollegen",
+    "ruhig"
+   ],
+   "highlights": [
+    "Spanisch angehauchte Quartierbar",
+    "Afterwork-Bier"
+   ],
+   "fazit": "Entspannte Quartierbar für ein Afterwork-Bier oder einen geselligen Abend mit Freunden.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.local.ch/de/q/lucerna/bar",
+    "https://freizeitmonster.de/blog/cocktails-luzern"
+   ]
+  },
+  {
+   "id": "momona-club",
+   "name": "Momona Club",
+   "kurzname": "Momona Club",
+   "quartett": {
+    "code": "N3",
+    "kategorie": "Diasporataverne",
+    "name": "Momona Club",
+    "eroeffnung": 2017,
+    "letzteRunde": "04:45",
+    "distanzDowntownM": 950,
+    "preis": 2,
+    "schlaegerei": 4,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Club",
+   "kueche": "Drinks",
+   "quartier": "Zentrum (ca. 1 km vom Down Town)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Momona%20Club%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "guenstig",
+    "laut",
+    "party",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Club bis in die Morgenstunden laut Karte"
+   ],
+   "fazit": "Club mit Diaspora-Community-Charakter; Details online nicht sicher verifizierbar.",
+   "verifiziert": "niedrig",
+   "quellen": []
+  },
+  {
+   "id": "orient-hookah-bar",
+   "name": "Orient Hookah Bar",
+   "kurzname": "Orient Hookah Bar",
+   "quartett": {
+    "code": "N4",
+    "kategorie": "Diasporataverne",
+    "name": "Orient Hookah Bar",
+    "eroeffnung": 2019,
+    "letzteRunde": "00:15",
+    "distanzDowntownM": 1200,
+    "preis": 1,
+    "schlaegerei": 4,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Shisha-Bar",
+   "kueche": "Shisha, Drinks",
+   "quartier": "Zentrum (ca. 1,2 km vom Down Town)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Orient%20Hookah%20Bar%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 1,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "freunde",
+    "guenstig",
+    "party",
+    "raucher",
+    "shisha"
+   ],
+   "highlights": [
+    "Shisha",
+    "Günstig laut Karte"
+   ],
+   "fazit": "Shisha-Bar; genaue Angaben online nicht sicher verifizierbar.",
+   "verifiziert": "niedrig",
+   "quellen": []
+  },
+  {
+   "id": "rok-klub",
+   "name": "ROK Klub",
+   "kurzname": "Rok Klub",
+   "quartett": {
+    "code": "O1",
+    "kategorie": "Filmrissarena",
+    "name": "Rok Klub",
+    "eroeffnung": 2009,
+    "letzteRunde": "08:45",
+    "distanzDowntownM": 450,
+    "preis": 4,
+    "schlaegerei": 4,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "umbenannt",
+   "kategorie": "Club",
+   "kueche": null,
+   "quartier": "Bahnhof / Seidenhofstrasse",
+   "adresse": "Seidenhofstrasse 5, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ROK%20Klub%2C%20Seidenhofstrasse%205%2C%206003%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 3,
+   "oeffnungszeiten": null,
+   "reservation": null,
+   "tags": [
+    "gehoben",
+    "party",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Seit Sept. 2026 wieder «Flora»"
+   ],
+   "fazit": "Der ROK Klub heisst seit dem Umbau 2026 wieder Flora – siehe Eintrag «Flora».",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://meetz.ch/de/openings/flora"
+   ],
+   "ersetztDurch": "flora"
+  },
+  {
+   "id": "neubad-klub",
+   "name": "Neubad Klub",
+   "kurzname": "Neubad Klub",
+   "quartett": {
+    "code": "O2",
+    "kategorie": "Filmrissarena",
+    "name": "Neubad Klub",
+    "eroeffnung": 2017,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 1500,
+    "preis": 2,
+    "schlaegerei": 1,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Club",
+   "kueche": "Drinks",
+   "quartier": "Obergrund / Bireggstrasse",
+   "adresse": "Bireggstrasse 36, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Neubad%20Klub%2C%20Bireggstrasse%2036%2C%206003%20Luzern",
+   "website": "https://neubad.org",
+   "telefon": null,
+   "preisniveau": 2,
+   "oeffnungszeiten": "Event-abhängig",
+   "reservation": "Tickets",
+   "tags": [
+    "alternativ",
+    "guenstig",
+    "party",
+    "spaet",
+    "tanzen",
+    "techno"
+   ],
+   "highlights": [
+    "Club im ehemaligen Hallenbad-Becken",
+    "House & Techno"
+   ],
+   "fazit": "Club-Nächte im Untergrund des Neubads – alternativ, elektronisch, lang.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://eventfrog.at/en/p/party/house-techno/groove-all-night-long-7398768541942424551.html"
+   ]
+  },
+  {
+   "id": "das-schwarze-schaf",
+   "name": "Das Schwarze Schaf (& Das Weisse Schaf)",
+   "kurzname": "Das Schwarze Schaf",
+   "quartett": {
+    "code": "O3",
+    "kategorie": "Filmrissarena",
+    "name": "Das Schwarze Schaf",
+    "eroeffnung": 2002,
+    "letzteRunde": "04:45",
+    "distanzDowntownM": 650,
+    "preis": 2,
+    "schlaegerei": 5,
+    "absturz": 5,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Club/Bar",
+   "kueche": "Cocktails",
+   "quartier": "Hirschmatt / Frankenstrasse",
+   "adresse": "Frankenstrasse 2, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Das%20Schwarze%20Schaf%20%28%26%20Das%20Weisse%20Schaf%29%2C%20Frankenstrasse%202%2C%206003%20Luzern",
+   "website": "https://dasschwarzeschaf.ch",
+   "telefon": "+41 41 227 00 33",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Schwarzes Schaf: Fr–Sa 22–04; Weisses Schaf (Bar): täglich",
+   "reservation": "Lounge für bis 20 P. buchbar",
+   "tags": [
+    "apero",
+    "cocktails",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "laut",
+    "party",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Oben Cocktailbar (Weisses Schaf)",
+    "Unten Party-Club mit Kronleuchtern",
+    "Lounge für Gruppen buchbar"
+   ],
+   "fazit": "Oben Apéro, unten Party: zentrale Club-Bar-Kombination für Gruppen, die den Abend tanzend beenden wollen.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.myswitzerland.com/de/erlebnisse/essen-trinken/restaurant/das-schwarze-schaf/",
+    "https://www.inyourpocket.com/Switzerland/lucerne/venues/das-schwarze-schaf-das-weisse-schaf"
+   ]
+  },
+  {
+   "id": "moderne",
+   "name": "Moderne Bar & Karussell",
+   "kurzname": "Moderne",
+   "quartett": {
+    "code": "O4",
+    "kategorie": "Filmrissarena",
+    "name": "Moderne",
+    "eroeffnung": 2023,
+    "letzteRunde": "03:45",
+    "distanzDowntownM": 600,
+    "preis": 2,
+    "schlaegerei": 2,
+    "absturz": 4,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bar/Club",
+   "kueche": "Bier, Wein, Cocktails",
+   "quartier": "Bahnhof / Pilatusstrasse",
+   "adresse": "Pilatusstrasse 21, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moderne%20Bar%20%26%20Karussell%2C%20Pilatusstrasse%2021%2C%206003%20Luzern",
+   "website": "https://modernekarussell.ch",
+   "telefon": "+41 41 210 05 11",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Bar: Di–Do 17–00:30, Fr 17–03, Sa 17–04; Karussell (Club): Fr–Sa ab 21",
+   "reservation": "nein",
+   "tags": [
+    "afterwork",
+    "bier",
+    "cocktails",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "kollegen",
+    "lebendig",
+    "party",
+    "spaet",
+    "tanzen",
+    "terrasse"
+   ],
+   "highlights": [
+    "Kino-Flair & Pop-Art",
+    "Gedeckter Aussenbereich ganzjährig",
+    "Club «Karussell» am Wochenende"
+   ],
+   "fazit": "Ex-Kino mit Pop-Art: Afterwork-Bar mit gedecktem Aussenbereich und Club am Wochenende – flexibel für Gruppen.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.guidle.com/de/restaurants/luzern/moderne-bar-und-karussell_A9gHCYc"
+   ]
+  },
+  {
+   "id": "maison-bardot",
+   "name": "Maison Bardot",
+   "kurzname": "Maison Bardot",
+   "quartett": {
+    "code": "P1",
+    "kategorie": "Luxusproblem",
+    "name": "Maison Bardot",
+    "eroeffnung": 2022,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 800,
+    "preis": 5,
+    "schlaegerei": 2,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Champagner-/Cocktailbar",
+   "kueche": "Champagner & mehr",
+   "quartier": "Zentrum (ca. 800 m vom Down Town)",
+   "adresse": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maison%20Bardot%2C%20Luzern",
+   "website": null,
+   "telefon": null,
+   "preisniveau": 4,
+   "oeffnungszeiten": "Di–Do 16–00:30, Fr–Sa 16–02",
+   "reservation": "empfohlen",
+   "tags": [
+    "apero",
+    "champagner",
+    "cocktails",
+    "date",
+    "gehoben",
+    "ruhig",
+    "schick"
+   ],
+   "highlights": [
+    "Champagne & More",
+    "Glamouröses Interieur mit Discokugeln"
+   ],
+   "fazit": "Glamouröse Champagnerbar – teuer, aber friedlich und stilvoll: klassische Date- oder Feierlaune-Adresse.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/maison-bardot"
+   ]
+  },
+  {
+   "id": "l-arbre",
+   "name": "L'arbre Luzern",
+   "kurzname": "L'arbre",
+   "quartett": {
+    "code": "P2",
+    "kategorie": "Luxusproblem",
+    "name": "L'arbre",
+    "eroeffnung": 2018,
+    "letzteRunde": "01:15",
+    "distanzDowntownM": 750,
+    "preis": 4,
+    "schlaegerei": 1,
+    "absturz": 2,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Bistro/Bar/Boutique",
+   "kueche": "Bistro, Brunch, Wein & Spritz",
+   "quartier": "Neustadt",
+   "adresse": "Winkelriedstrasse 35, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=L%27arbre%20Luzern%2C%20Winkelriedstrasse%2035%2C%206003%20Luzern",
+   "website": null,
+   "telefon": "+41 41 521 01 33",
+   "preisniveau": 3,
+   "oeffnungszeiten": "u. a. abends ab 17 Uhr (Details Unbekannt)",
+   "reservation": "möglich",
+   "tags": [
+    "brunch",
+    "cocktails",
+    "date",
+    "eltern",
+    "essen",
+    "gehoben",
+    "gemuetlich",
+    "kinder",
+    "rollstuhl",
+    "ruhig",
+    "wein"
+   ],
+   "highlights": [
+    "Bistro, Bar & Boutique in einem",
+    "Kinderstühle vorhanden",
+    "Barrierefrei"
+   ],
+   "fazit": "Kreativer Neustadt-Treffpunkt aus Bistro, Bar und Boutique – ruhig, freundlich, auch mit Eltern gut.",
+   "verifiziert": "mittel",
+   "quellen": [
+    "https://tripaligner.com/countries/switzerland-14/destinations/luzern-1187/places/l-arbre-luzern-19382089"
+   ]
+  },
+  {
+   "id": "kaspar",
+   "name": "Kaspar | Café – Spielplatz – Bar",
+   "kurzname": "Kaspar",
+   "quartett": {
+    "code": "P3",
+    "kategorie": "Luxusproblem",
+    "name": "Kaspar",
+    "eroeffnung": 2018,
+    "letzteRunde": "01:45",
+    "distanzDowntownM": 600,
+    "preis": 4,
+    "schlaegerei": 1,
+    "absturz": 1,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Café/Bar",
+   "kueche": "Kaffee, Cocktails, Craft-Bier",
+   "quartier": "Hirschmatt / Neustadt",
+   "adresse": "Hirschmattstrasse 24, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaspar%20%7C%20Caf%C3%A9%20%E2%80%93%20Spielplatz%20%E2%80%93%20Bar%2C%20Hirschmattstrasse%2024%2C%206003%20Luzern",
+   "website": "https://kaspar-luzern.ch",
+   "telefon": "+41 41 211 11 66",
+   "preisniveau": 3,
+   "oeffnungszeiten": "Tagsüber Café, abends Bar (Details auf Website)",
+   "reservation": "empfohlen",
+   "tags": [
+    "bier",
+    "cocktails",
+    "date",
+    "dj",
+    "eltern",
+    "familie",
+    "gehoben",
+    "gemuetlich",
+    "gruppe",
+    "kaffee",
+    "kinder",
+    "ruhig",
+    "tagsueber"
+   ],
+   "highlights": [
+    "Tagsüber Café mit Kinder-Spielzimmer",
+    "Abends Cocktailbar mit DJ",
+    "Falstaff 89 Punkte"
+   ],
+   "fazit": "Tagsüber familienfreundliches Café mit Spielzimmer, abends Cocktailbar – einzigartig für Eltern mit Kindern und für Dates.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://joinpearl.co/bars/luzern/kaspar-cafe-spielplatz-bar",
+    "https://world-architects.com/de/projects/view/convertible-bar-and-cafe-design"
+   ]
+  },
+  {
+   "id": "hanky-panky",
+   "name": "Hanky Panky Bar & Lounge",
+   "kurzname": "Hanky Panky",
+   "quartett": {
+    "code": "P4",
+    "kategorie": "Luxusproblem",
+    "name": "Hanky Panky",
+    "eroeffnung": 2023,
+    "letzteRunde": "02:15",
+    "distanzDowntownM": 650,
+    "preis": 4,
+    "schlaegerei": 1,
+    "absturz": 3,
+    "alsGeschlossenMarkiert": false
+   },
+   "status": "offen",
+   "kategorie": "Cocktailbar",
+   "kueche": "Cocktails der 1920er/30er, Snacks",
+   "quartier": "Hirschmatt / Sempacherstrasse",
+   "adresse": "Sempacherstrasse 16, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hanky%20Panky%20Bar%20%26%20Lounge%2C%20Sempacherstrasse%2016%2C%206003%20Luzern",
+   "website": "https://hanky-panky.ch",
+   "telefon": "+41 41 211 26 26",
+   "preisniveau": 3,
+   "oeffnungszeiten": "Mo–Do 17–00:30, Fr–Sa 17–02:30",
+   "reservation": "empfohlen",
+   "tags": [
+    "apero",
+    "cocktails",
+    "date",
+    "gehoben",
+    "gemuetlich",
+    "ruhig",
+    "schick",
+    "spaet"
+   ],
+   "highlights": [
+    "Roaring-Twenties-Ambiente",
+    "Falstaff 90 Punkte",
+    "Smart Casual"
+   ],
+   "fazit": "Stilvolle 1920er-Cocktailbar mit Klassikern – eine der besten Date-Adressen der Stadt.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.barnews.ch/en/bars-lokale/zeitreise-in-die-roaring-twenties/11924/",
+    "https://joinpearl.co/bars/luzern/hanky-panky-bar-and-lounge"
+   ]
+  },
+  {
+   "id": "flora",
+   "name": "FLORA – Music & Social Club",
+   "kurzname": "FLORA",
+   "aka": "früher ROK Klub (Karte O1)",
+   "quartett": null,
+   "quartettRef": "O1",
+   "status": "offen",
+   "kategorie": "Club/Bar",
+   "kueche": "Drinks",
+   "quartier": "Bahnhof / Seidenhofstrasse",
+   "adresse": "Seidenhofstrasse 5, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=FLORA%20%E2%80%93%20Music%20%26%20Social%20Club%2C%20Seidenhofstrasse%205%2C%206003%20Luzern",
+   "website": "https://www.flora-luzern.ch",
+   "telefon": "+41 41 410 41 90",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Do 20–02, Fr–Sa 20–04",
+   "reservation": "Tickets je nach Event",
+   "tags": [
+    "dj",
+    "freunde",
+    "gruppe",
+    "latin",
+    "lebendig",
+    "party",
+    "quiz",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Seit 24.09.2026 wieder «Flora» (ex ROK)",
+    "Bar & Club in einem",
+    "Breites Programm: Latin, Studi-Partys, Ü40, Trivia"
+   ],
+   "fazit": "Wiedereröffneter Music & Social Club im Hotel Flora: breiteres Programm als das ROK, startet schon um 20 Uhr – auch für Gruppen ab 30+.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://meetz.ch/de/openings/flora",
+    "https://www.tanznacht40.ch/locations/Flora",
+    "https://www.flora-luzern.ch/event.php?e=bouge-bouge-2026-10-03"
+   ],
+   "manuellErgaenzt": true
+  },
+  {
+   "id": "bar-59",
+   "name": "BAR 59",
+   "kurzname": "BAR 59",
+   "aka": null,
+   "quartett": null,
+   "quartettRef": null,
+   "status": "offen",
+   "kategorie": "Musikbar/Club",
+   "kueche": "Snacks, Burger, Bier, Whisky",
+   "quartier": "Industriestrasse / Tribschen",
+   "adresse": "Industriestrasse 5, 6005 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BAR%2059%2C%20Industriestrasse%205%2C%206005%20Luzern",
+   "website": null,
+   "telefon": "+41 41 360 52 00",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Do 20–02:30, Fr–Sa 20–04 (laut Drittquelle)",
+   "reservation": "nein",
+   "tags": [
+    "alternativ",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "karaoke",
+    "kollegen",
+    "latin",
+    "live_musik",
+    "party",
+    "spaet",
+    "tanzen"
+   ],
+   "highlights": [
+    "Jazzclub-Ambiente, Bar-Eintritt gratis",
+    "Baraoke, Salsa, Rollschuh-Disco, 80s/90s",
+    "Bar + separater Club-Raum"
+   ],
+   "fazit": "Schöne Musikbar im Industriequartier mit kostenlosem Bar-Eintritt und Kult-Events wie Karaoke und Salsa – super für Gruppen.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.luzern.com/de/gastro/bar-59",
+    "https://www.inyourpocket.com/lucerne/bar-59_125220v",
+    "https://travelm.de/en-US/place/chij2c-flkx7j0crksq-nxzoteg-en-bar-59"
+   ],
+   "manuellErgaenzt": true
+  }
+ ]
+}

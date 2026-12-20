@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Luzern Gastro-Finder</title>
+  <meta name="description" content="Passendes Lokal in Luzern finden – Empfehlungen nach Anlass und alle Lokale des Luzerner Bar-Quartetts.">
+  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Luzern <span>Gastro-Finder</span></h1>
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tab-reco" aria-selected="true" aria-controls="view-reco">Empfehlung</button>
+      <button role="tab" id="tab-list" aria-selected="false" aria-controls="view-list">Alle Lokale</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-reco" role="tabpanel" aria-labelledby="tab-reco">
+      <form id="reco-form" class="ask" autocomplete="off">
+        <label for="reco-input" class="sr">Was hast du vor?</label>
+        <textarea id="reco-input" rows="2" placeholder="Was hast du vor? z. B. «mit 6 Kollegen gemütlich essen und trinken»"></textarea>
+        <button type="submit" class="primary">Finden</button>
+      </form>
+      <div class="chips" id="quick-chips"></div>
+      <p class="hint" id="reco-understood" hidden></p>
+      <ol class="results" id="reco-results"></ol>
+    </section>
+
+    <section id="view-list" role="tabpanel" aria-labelledby="tab-list" hidden>
+      <div class="searchrow">
+        <label for="list-search" class="sr">Suchen</label>
+        <input id="list-search" type="search" placeholder="Name, Quartier, Küche …" autocomplete="off">
+        <button id="filter-toggle" class="ghost" aria-expanded="false" aria-controls="filters">Filter <span id="filter-count"></span></button>
+      </div>
+      <div id="filters" class="filters" hidden>
+        <div class="fgroup"><span class="flabel">Art</span><div class="chips" data-filter="art"></div></div>
+        <div class="fgroup"><span class="flabel">Preis</span><div class="chips" data-filter="preis"></div></div>
+        <div class="fgroup"><span class="flabel">Anlass</span><div class="chips" data-filter="anlass"></div></div>
+        <div class="fgroup"><span class="flabel">Status</span><div class="chips" data-filter="status"></div></div>
+        <button id="filter-reset" class="link">Filter zurücksetzen</button>
+      </div>
+      <p class="hint" id="list-count"></p>
+      <ul class="grid" id="list-results"></ul>
+    </section>
+  </main>
+
+  <dialog id="detail" aria-labelledby="d-title">
+    <div class="sheet">
+      <button class="close" id="detail-close" aria-label="Schliessen">×</button>
+      <div id="detail-body"></div>
+    </div>
+  </dialog>
+
+  <footer class="foot">Quelle: Luzerner Bar-Quartett + Web-Recherche (Stand Dez. 2026). Angaben ohne Gewähr.</footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
