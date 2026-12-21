@@ -23,6 +23,15 @@ const TAG_TEXT = {
 
 /* ---------- Hilfsfunktionen ---------- */
 function priceStr(n) { return '●'.repeat(n) + '○'.repeat(4 - n); }
+/* Guinness: nur «ja», wenn durch aktuelle Karte oder Bewertung belegt. */
+const hasGuinness = (l) => l.guinness?.status === 'ja';
+function guinnessText(l) {
+  const g = l.guinness;
+  const base = { ja: 'Ja', nein: 'Nein' }[g?.status];
+  if (!base) return 'Nicht bestätigt';
+  const src = g.quelle ? ` (<a href="${esc(g.quelle)}" target="_blank" rel="noopener">Beleg</a>)` : '';
+  return `${base}${g.hinweis ? ' – ' + esc(g.hinweis) : ''}${src}`;
+}
 function metaLine(l) {
   return [l.kategorie, l.quartier.split(' (')[0], `Preis ${priceStr(l.preisniveau)}`].filter(Boolean).map(esc).join(' · ');
 }
@@ -42,9 +51,10 @@ const FILTERS = {
   preis: [['1', '●'], ['2', '●●'], ['3', '●●●'], ['4', '●●●●']],
   anlass: [['date', 'Date'], ['gruppe', 'Gruppe'], ['eltern', 'Eltern'], ['familie', 'Familie'], ['kollegen', 'Kollegen'], ['ruhig', 'Ruhig'],
     ['essen', 'Essen'], ['kaffee', 'Kaffee'], ['terrasse', 'Terrasse'], ['live_musik', 'Live-Musik'], ['tanzen', 'Tanzen'], ['spaet', 'Lange offen']],
+  drink: [['guinness', 'Guinness']],
   status: [['offen', 'Nur offene'], ['alle', 'Alle inkl. geschlossen']],
 };
-const state = { q: '', art: new Set(), preis: new Set(), anlass: new Set(), status: 'offen' };
+const state = { q: '', art: new Set(), preis: new Set(), anlass: new Set(), drink: new Set(), status: 'offen' };
 
 function buildFilters() {
   document.querySelectorAll('[data-filter]').forEach((box) => {
@@ -64,13 +74,14 @@ function renderList() {
     if (state.art.size && !state.art.has(ART(l.kategorie))) return false;
     if (state.preis.size && !state.preis.has(String(l.preisniveau))) return false;
     for (const a of state.anlass) if (!l.tags.includes(a)) return false;
+    if (state.drink.has('guinness') && !hasGuinness(l)) return false;
     if (words.length) {
-      const hay = norm([l.name, l.kurzname, l.aka, l.quartier, l.adresse, l.kueche, l.kategorie, l.highlights.join(' '), l.fazit, l.tags.join(' '), l.karte?.kategorie, l.karte?.code].join(' '));
+      const hay = norm([l.name, l.kurzname, l.aka, l.quartier, l.adresse, l.kueche, l.kategorie, l.highlights.join(' '), l.fazit, l.tags.join(' '), l.karte?.kategorie, l.karte?.code, hasGuinness(l) ? 'guinness' : ''].join(' '));
       if (!words.every((w) => hay.includes(w))) return false;
     }
     return true;
   }).sort((a, b) => (a.karte?.code || 'Z').localeCompare(b.karte?.code || 'Z') || a.name.localeCompare(b.name));
-  const nf = state.art.size + state.preis.size + state.anlass.size + (state.status !== 'offen' ? 1 : 0);
+  const nf = state.art.size + state.preis.size + state.anlass.size + state.drink.size + (state.status !== 'offen' ? 1 : 0);
   $('#filter-count').textContent = nf ? `(${nf})` : '';
   $('#list-count').textContent = `${list.length} Lokal${list.length === 1 ? '' : 'e'}`;
   $('#list-results').innerHTML = list.map((l) => `
@@ -79,6 +90,7 @@ function renderList() {
       <p class="meta">${metaLine(l)}</p>
       <p>${esc(l.fazit)}</p>
       <div class="tagline">${l.status !== 'offen' ? `<span class="tag closed">${l.status === 'umbenannt' ? 'umbenannt' : 'geschlossen'}</span>` : ''}${
+        hasGuinness(l) ? '<span class="tag drink">Guinness</span>' : ''}${
         l.tags.filter((t) => FILTERS.anlass.some(([v]) => v === t)).slice(0, 4).map((t) => `<span class="tag">${esc(FILTERS.anlass.find(([v]) => v === t)[1])}</span>`).join('')}</div>
     </li>`).join('') || '<li class="empty">Keine Treffer – Filter lockern?</li>';
   renderMap(list);
@@ -120,7 +132,7 @@ function renderMap(list) {
     m.bindPopup(`<div class="pop"><strong>${esc(l.name)}</strong><p class="meta">${metaLine(l)}${l.geo.genau ? '' : ' · Standort ungefähr'}</p><button type="button" data-open="${esc(l.id)}">Details</button></div>`);
     m.addTo(layer); pts.push([l.geo.lat, l.geo.lng]);
   }
-  const filtered = state.q || state.art.size || state.preis.size || state.anlass.size;
+  const filtered = state.q || state.art.size || state.preis.size || state.anlass.size || state.drink.size;
   if (pts.length && filtered) map.fitBounds(pts, { padding: [30, 30], maxZoom: 16 });
   else if (!fitted) map.setView([47.0495, 8.3045], 15);
   fitted = true;
@@ -158,6 +170,7 @@ function openDetail(id) {
       <dt>Adresse</dt><dd>${esc(l.adresse || 'Unbekannt')}</dd>
       <dt>Quartier</dt><dd>${esc(l.quartier)}</dd>
       <dt>Küche</dt><dd>${esc(l.kueche || 'Unbekannt')}</dd>
+      <dt>Guinness</dt><dd>${guinnessText(l)}</dd>
       <dt>Offen</dt><dd>${esc(l.oeffnungszeiten || 'Unbekannt')}</dd>
       <dt>Reservation</dt><dd>${esc(l.reservation || 'Unbekannt')}</dd>
       <dt>Telefon</dt><dd>${esc(l.telefon || 'Unbekannt')}</dd>
@@ -192,7 +205,7 @@ function bind() {
     if (key === 'status') state.status = val; else state[key].has(val) ? state[key].delete(val) : state[key].add(val);
     buildFilters(); renderList();
   };
-  $('#filter-reset').onclick = () => { state.art.clear(); state.preis.clear(); state.anlass.clear(); state.status = 'offen'; buildFilters(); renderList(); };
+  $('#filter-reset').onclick = () => { state.art.clear(); state.preis.clear(); state.anlass.clear(); state.drink.clear(); state.status = 'offen'; buildFilters(); renderList(); };
 
   const openFrom = (e) => { const el = e.target.closest('[data-id]'); if (el) openDetail(el.dataset.id); };
   for (const sel of ['#list-results']) {

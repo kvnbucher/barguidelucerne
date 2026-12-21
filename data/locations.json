@@ -2,8 +2,8 @@
  "meta": {
   "titel": "Luzern Bar-Finder",
   "quelle": "Luzerner Bar-Karten (Video, A1–P4) + Web-Recherche + manuelle Ergänzungen",
-  "stand": "2026-12-20",
-  "anzahl": 65,
+  "stand": "2026-12-21",
+  "anzahl": 69,
   "hinweis": "Werte wie Schlägereipotenzial oder Absturzgefahr stammen von den Karten (humoristisch). Felder mit null/«Unbekannt» konnten nicht sicher verifiziert werden.",
   "kategorien": {
    "A": "Alkibeiz",
@@ -78,6 +78,12 @@
     "lat": 47.053077,
     "lng": 8.295616,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -131,6 +137,12 @@
     "lat": 47.049931,
     "lng": 8.309464,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -187,6 +199,12 @@
     "lat": 47.064312,
     "lng": 8.310631,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -247,6 +265,12 @@
     "lat": 47.057934,
     "lng": 8.310465,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -305,6 +329,12 @@
     "lat": 47.052406,
     "lng": 8.296339,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -363,6 +393,12 @@
     "lat": 47.051491,
     "lng": 8.299831,
     "genau": true
+   },
+   "guinness": {
+    "status": "ja",
+    "hinweis": "Guinness Draught, 3 dl",
+    "quelle": "https://www.hafenbarluzern.ch/menu",
+    "geprueft": "2026-12-21"
    }
   },
   {
@@ -415,6 +451,12 @@
     "lat": 47.053463,
     "lng": 8.294992,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -468,6 +510,12 @@
     "lat": 47.054153,
     "lng": 8.309199,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -512,7 +560,13 @@
    "quellen": [
     "https://www.local.ch/fr/q/luzern/getraenke"
    ],
-   "geo": null
+   "geo": null,
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
   },
   {
    "id": "casino",
@@ -570,6 +624,12 @@
     "lat": 47.055046,
     "lng": 8.316538,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -629,6 +689,12 @@
     "lat": 47.050564,
     "lng": 8.300895,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -686,6 +752,12 @@
     "lat": 47.050201,
     "lng": 8.302073,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -744,6 +816,12 @@
     "lat": 47.049831,
     "lng": 8.309022,
     "genau": true
+   },
+   "guinness": {
+    "status": "nein",
+    "hinweis": "Laut Karte Murphy’s Irish Stout statt Guinness",
+    "quelle": "https://www.roadhouse.ch/drinks-food",
+    "geprueft": "2026-12-21"
    }
   },
   {
@@ -797,6 +875,12 @@
     "lat": 47.048996,
     "lng": 8.307313,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -856,6 +940,12 @@
     "lat": 47.053043,
     "lng": 8.307819,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -896,7 +986,13 @@
    "fazit": "Als geschlossen markiert (†) – nur noch historischer Eintrag.",
    "verifiziert": "niedrig",
    "quellen": [],
-   "geo": null
+   "geo": null,
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
   },
   {
    "id": "cafe-nizza",
@@ -943,6 +1039,12 @@
     "lat": 47.04821,
     "lng": 8.305847,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -991,6 +1093,12 @@
     "lat": 47.048927,
     "lng": 8.30535,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1047,6 +1155,12 @@
     "lat": 47.050579,
     "lng": 8.302863,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1103,6 +1217,12 @@
     "lat": 47.052738,
     "lng": 8.30622,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1160,6 +1280,12 @@
     "lat": 47.051601,
     "lng": 8.299449,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1216,6 +1342,12 @@
     "lat": 47.051807,
     "lng": 8.298289,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1272,6 +1404,12 @@
     "lat": 47.04961,
     "lng": 8.301341,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1324,6 +1462,12 @@
     "lat": 47.073582,
     "lng": 8.274669,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1379,6 +1523,12 @@
     "lat": 47.04821,
     "lng": 8.305416,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1430,6 +1580,12 @@
     "lat": 47.048225,
     "lng": 8.302781,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1484,6 +1640,12 @@
     "lat": 47.0499,
     "lng": 8.30915,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1535,6 +1697,12 @@
     "lat": 47.060524,
     "lng": 8.301495,
     "genau": false
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1586,6 +1754,12 @@
     "lat": 47.05291,
     "lng": 8.296031,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1630,7 +1804,13 @@
    "quellen": [
     "https://www.inyourpocket.com/lucerne/queer-lucerne/cafes-bars-parties"
    ],
-   "geo": null
+   "geo": null,
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
   },
   {
    "id": "kiosk",
@@ -1681,6 +1861,12 @@
     "lat": 47.0534,
     "lng": 8.2951,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1739,6 +1925,12 @@
     "lat": 47.041458,
     "lng": 8.306971,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1791,6 +1983,12 @@
     "lat": 47.044514,
     "lng": 8.311311,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1843,6 +2041,12 @@
     "lat": 47.042439,
     "lng": 8.319307,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1895,6 +2099,12 @@
     "lat": 47.033386,
     "lng": 8.296551,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -1953,6 +2163,12 @@
     "lat": 47.052189,
     "lng": 8.305629,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2010,6 +2226,12 @@
     "lat": 47.0519,
     "lng": 8.3067,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2061,6 +2283,12 @@
     "lat": 47.041927,
     "lng": 8.305397,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2115,6 +2343,12 @@
     "lat": 47.050007,
     "lng": 8.303044,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2172,6 +2406,12 @@
     "lat": 47.05205,
     "lng": 8.30615,
     "genau": false
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2228,6 +2468,12 @@
     "lat": 47.052078,
     "lng": 8.307274,
     "genau": true
+   },
+   "guinness": {
+    "status": "ja",
+    "hinweis": "Vom Fass",
+    "quelle": "https://www.pickwick.ch/drinks/",
+    "geprueft": "2026-12-21"
    }
   },
   {
@@ -2283,6 +2529,12 @@
     "lat": 47.054131,
     "lng": 8.308403,
     "genau": true
+   },
+   "guinness": {
+    "status": "ja",
+    "hinweis": "Vom Fass",
+    "quelle": "https://www.tripadvisor.com/Restaurant_Review-g188064-d1893909-Reviews-Shamrock_Irish_Pub-Lucerne.html",
+    "geprueft": "2026-12-21"
    }
   },
   {
@@ -2340,6 +2592,12 @@
     "lat": 47.051964,
     "lng": 8.306862,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2393,6 +2651,12 @@
     "lat": 47.045849,
     "lng": 8.30766,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2444,6 +2708,12 @@
     "lat": 47.046432,
     "lng": 8.304333,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2492,6 +2762,12 @@
     "lat": 47.045925,
     "lng": 8.306821,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2546,6 +2822,12 @@
     "lat": 47.043972,
     "lng": 8.308523,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2600,6 +2882,12 @@
     "lat": 47.052998,
     "lng": 8.307147,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2618,7 +2906,7 @@
     "absturz": 5,
     "alsGeschlossenMarkiert": false
    },
-   "status": "offen",
+   "status": "geschlossen",
    "kategorie": "Bar",
    "kueche": "Getränke",
    "quartier": "Hirschmatt / Burgerstrasse",
@@ -2627,7 +2915,7 @@
    "website": "https://wonder-bar.ch",
    "telefon": "+41 41 211 11 13",
    "preisniveau": 2,
-   "oeffnungszeiten": "Mo–Mi 17–00:30, Do 17–01, Fr 16–02, Sa 14–02, So 16–00:30",
+   "oeffnungszeiten": "Geschlossen – nur noch Events «im Exil» (siehe Website)",
    "reservation": "nein",
    "tags": [
     "bier",
@@ -2645,15 +2933,22 @@
     "Sport & Kultur",
     "Alle Altersgruppen"
    ],
-   "fazit": "Kultige Sport- und Quartierbar, in der sich alle Generationen treffen – laut und gesellig.",
+   "fazit": "Die Bar ist geschlossen. Als «tschuppi’s wonderbar im Exil» finden weiterhin Konzerte und Partys an anderen Orten statt.",
    "verifiziert": "hoch",
    "quellen": [
-    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/tschuppis-wonderbar/"
+    "https://www.myswitzerland.com/en/experiences/food-wine/restaurant/tschuppis-wonderbar/",
+    "https://wonder-bar.ch"
    ],
    "geo": {
     "lat": 47.05,
     "lng": 8.303,
     "genau": false
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2712,6 +3007,12 @@
     "lat": 47.052555,
     "lng": 8.306317,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2766,6 +3067,12 @@
     "lat": 47.04866,
     "lng": 8.306581,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2819,6 +3126,12 @@
     "lat": 47.047516,
     "lng": 8.302293,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2870,6 +3183,12 @@
     "lat": 47.052105,
     "lng": 8.296641,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2920,6 +3239,12 @@
     "lat": 47.053444,
     "lng": 8.294558,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -2968,7 +3293,13 @@
     "lng": 8.30767,
     "genau": true
    },
-   "ersetztDurch": "flora"
+   "ersetztDurch": "flora",
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
   },
   {
    "id": "neubad-klub",
@@ -3018,6 +3349,12 @@
     "lat": 47.0414,
     "lng": 8.3069,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -3073,6 +3410,12 @@
     "lat": 47.049473,
     "lng": 8.308971,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -3130,6 +3473,12 @@
     "lat": 47.048485,
     "lng": 8.306013,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -3186,6 +3535,12 @@
     "lat": 47.047283,
     "lng": 8.306663,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -3245,6 +3600,12 @@
     "lat": 47.048424,
     "lng": 8.306318,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -3299,6 +3660,12 @@
     "lat": 47.04789,
     "lng": 8.308008,
     "genau": true
+   },
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
    }
   },
   {
@@ -3346,7 +3713,13 @@
     "lng": 8.307389,
     "genau": true
    },
-   "manuellErgaenzt": true
+   "manuellErgaenzt": true,
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
   },
   {
    "id": "la-bestia",
@@ -3396,7 +3769,13 @@
     "lng": 8.30838,
     "genau": true
    },
-   "manuellErgaenzt": true
+   "manuellErgaenzt": true,
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
   },
   {
    "id": "flora",
@@ -3444,7 +3823,13 @@
     "lng": 8.30767,
     "genau": true
    },
-   "manuellErgaenzt": true
+   "manuellErgaenzt": true,
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
   },
   {
    "id": "bar-59",
@@ -3494,7 +3879,230 @@
     "lng": 8.310901,
     "genau": true
    },
-   "manuellErgaenzt": true
+   "manuellErgaenzt": true,
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
+  },
+  {
+   "id": "parterre",
+   "name": "Parterre",
+   "kurzname": "Parterre",
+   "aka": null,
+   "karte": null,
+   "karteRef": null,
+   "status": "offen",
+   "kategorie": "Café/Bar",
+   "kueche": "Tagesteller, Burger, Panini, Brunch",
+   "quartier": "Neustadt",
+   "adresse": "Mythenstrasse 7, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parterre%2C%20Mythenstrasse%207%2C%206003%20Luzern",
+   "website": "https://parterre-luzern.ch",
+   "telefon": "+41 41 220 20 43",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Mo–Mi 11–23, Do–Fr 11–00:30, Sa 9–00:30, So 9–23",
+   "reservation": "möglich (online)",
+   "tags": [
+    "bier",
+    "brunch",
+    "essen",
+    "freunde",
+    "gruppe",
+    "guenstig",
+    "kaffee",
+    "kollegen",
+    "kultig",
+    "lebendig",
+    "spiele",
+    "sport_tv",
+    "tagsueber",
+    "terrasse",
+    "vegan"
+   ],
+   "highlights": [
+    "Grosse Bierauswahl vom Fass, inkl. Guinness",
+    "Brunch am Wochenende",
+    "Billard, Töggelikasten & Sportübertragungen"
+   ],
+   "fazit": "Beliebtes Quartierlokal in der Neustadt: tagsüber Café, abends Beiz und Bar – unkompliziert und fair im Preis.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://parterre-luzern.ch/",
+    "https://www.myswitzerland.com/en-in/experiences/food-wine/restaurant/parterre/"
+   ],
+   "geo": {
+    "lat": 47.044727,
+    "lng": 8.30791,
+    "genau": true
+   },
+   "manuellErgaenzt": true,
+   "guinness": {
+    "status": "ja",
+    "hinweis": "Vom Fass, 2 / 3 / 5 dl",
+    "quelle": "https://parterre-luzern.ch/wp-content/uploads/2026/10/261023_Parterre_Winter-Speisekarte_web.pdf",
+    "geprueft": "2026-12-21"
+   }
+  },
+  {
+   "id": "stern-bar",
+   "name": "Stern Bar (Hotel Stern)",
+   "kurzname": "Stern Bar",
+   "aka": "Hotel Goldener Stern",
+   "karte": null,
+   "karteRef": null,
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Highballs, Wein, Bier",
+   "quartier": "Altstadt-Rand (Franziskanerplatz)",
+   "adresse": "Burgerstrasse 35, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stern%20Bar%20%28Hotel%20Stern%29%2C%20Burgerstrasse%2035%2C%206003%20Luzern",
+   "website": "https://www.sternluzern.swiss/bar",
+   "telefon": "+41 41 210 99 99",
+   "preisniveau": 2,
+   "oeffnungszeiten": "Di–Mi 16–23, Do 16–24, Fr 16–00:30, Sa 15–00:30",
+   "reservation": "möglich",
+   "tags": [
+    "afterwork",
+    "apero",
+    "cocktails",
+    "date",
+    "freunde",
+    "kollegen",
+    "spiele",
+    "terrasse",
+    "wein"
+   ],
+   "highlights": [
+    "Erste Highball-Bar der Stadt",
+    "Am Franziskanerplatz",
+    "Für Anlässe mietbar"
+   ],
+   "fazit": "Highball-Bar im Hotel Goldener Stern am Franziskanerplatz – leichte Longdrinks, gut für Apéro und Feierabend.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.sternluzern.swiss/bar",
+    "https://www.myswitzerland.com/en-us/experiences/food-wine/restaurant/stern-bar/"
+   ],
+   "geo": {
+    "lat": 47.049328,
+    "lng": 8.302859,
+    "genau": true
+   },
+   "manuellErgaenzt": true,
+   "guinness": {
+    "status": "nein",
+    "hinweis": "Nicht auf der Getränkekarte",
+    "quelle": "https://oddmenu.com/de/p/stern-bar/clqntp0ut70634kaoe09q9ri5z",
+    "geprueft": "2026-12-21"
+   }
+  },
+  {
+   "id": "capitol-bar",
+   "name": "Capitol Bar",
+   "kurzname": "Capitol Bar",
+   "aka": "Bar Capitol",
+   "karte": null,
+   "karteRef": null,
+   "status": "offen",
+   "kategorie": "Cocktailbar",
+   "kueche": "Cocktails, Spirituosen, Baguettes",
+   "quartier": "Neustadt / Bahnhof",
+   "adresse": "Zentralstrasse 45a, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Capitol%20Bar%2C%20Zentralstrasse%2045a%2C%206003%20Luzern",
+   "website": "https://www.barcapitol.ch",
+   "telefon": "+41 41 210 96 36",
+   "preisniveau": 3,
+   "oeffnungszeiten": "So–Mi 16–24, Do–Sa 16–02",
+   "reservation": null,
+   "tags": [
+    "afterwork",
+    "bier",
+    "cocktails",
+    "date",
+    "freunde",
+    "gemuetlich",
+    "kollegen",
+    "spaet"
+   ],
+   "highlights": [
+    "Rund 150 Spirituosen",
+    "92 Falstaff-Punkte (Bar Guide 2026)",
+    "Täglich offen"
+   ],
+   "fazit": "Gemütliche Cocktailbar beim Kino Capitol mit sorgfältigen Drinks und grosser Spirituosenauswahl.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://barcapitol.ch/",
+    "https://www.falstaff.com/en/bars/bar-capitol"
+   ],
+   "geo": {
+    "lat": 47.045734,
+    "lng": 8.309964,
+    "genau": true
+   },
+   "manuellErgaenzt": true,
+   "guinness": {
+    "status": "nein",
+    "hinweis": "Nicht auf der Getränkekarte",
+    "quelle": "https://cdn.prod.website-files.com/6145af81cca9b1bff3784c40/67fd1aa470a8c0be19158fdb_Grosse%20Karte%20Neu.pdf",
+    "geprueft": "2026-12-21"
+   }
+  },
+  {
+   "id": "bettstatt-bar",
+   "name": "Bettstatt Bar",
+   "kurzname": "Bettstatt Bar",
+   "aka": null,
+   "karte": null,
+   "karteRef": null,
+   "status": "offen",
+   "kategorie": "Bar",
+   "kueche": "Hausbier, Wein, Spirituosen",
+   "quartier": "Neustadt",
+   "adresse": "Neustadtstrasse 10, 6003 Luzern",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bettstatt%20Bar%2C%20Neustadtstrasse%2010%2C%206003%20Luzern",
+   "website": "https://bettstatt.ch",
+   "telefon": "+41 41 210 43 09",
+   "preisniveau": 1,
+   "oeffnungszeiten": "Mi–Sa 17–24 (laut Facebook bis 00:30)",
+   "reservation": "auf Anfrage",
+   "tags": [
+    "alternativ",
+    "bier",
+    "freunde",
+    "gemuetlich",
+    "gruppe",
+    "guenstig",
+    "kultur",
+    "spiele",
+    "wein"
+   ],
+   "highlights": [
+    "Hauseigenes Bier «Stadtpfütze» aus dem Keller",
+    "Töggelikasten, Darts & Brettspiele",
+    "Konzerte, Lesungen, Ausstellungen"
+   ],
+   "fazit": "Originelle kleine Bar im B&B Bettstatt mit selbst gebrautem Bier und vielen Spielen – entspannt und persönlich.",
+   "verifiziert": "hoch",
+   "quellen": [
+    "https://www.stadtpfuetze.ch/bettstatt-bar.html",
+    "https://www.facebook.com/bettstattbar/"
+   ],
+   "geo": {
+    "lat": 47.044235,
+    "lng": 8.308493,
+    "genau": true
+   },
+   "manuellErgaenzt": true,
+   "guinness": {
+    "status": "unbestaetigt",
+    "hinweis": null,
+    "quelle": null,
+    "geprueft": null
+   }
   }
  ]
 }
